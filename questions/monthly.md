@@ -8801,3 +8801,1713 @@ Review: [W20/D3](#W20-D3), [W19/D5](#W19-D5), [W19/D1](#W19-D1)
 Review: [W20/D2](#W20-D2), [W20/D5](#W20-D5), [W20/D4](#W20-D4), [W21/D1](#W21-D1)
 
 </details>
+
+
+## Monthly review – May (Sat 29 May 2027)
+
+**1.** A 72-year-old on bisoprolol falls 4 m from a ladder. HR is 88/min, BP 112/68 mmHg, RR 26/min and his peripheries are cool. Venous gas shows a base deficit of −7 mmol/L and Hb 132 g/L. Which interpretation is most appropriate?
+
+- A. The normal Hb excludes significant haemorrhage
+- B. The base deficit suggests class III haemorrhage despite near-normal vital signs; prepare blood products and find the source
+- C. A heart rate below 100/min excludes major blood loss
+- D. He is a "rapid responder" and needs no further investigation
+- E. The base deficit is explained by beta-blockade and can be ignored
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** In the ATLS classification a base deficit of −6 to −10 mmol/L corresponds to class III loss (31–40 %). Tachycardia is blunted by beta-blockers and age, and hypotension is a late sign. The European guideline (1B) recommends lactate or base deficit as sensitive markers of bleeding and shock.
+
+**Why not the others:**
+- A – Initial Hb is unreliable: it falls only after haemodilution. Serial measurements are recommended (1B).
+- C – Beta-blockers, pacemakers, age and fitness blunt tachycardia.
+- D – No fluid challenge has been given, and the metabolic picture shows hypoperfusion.
+- E – Beta-blockers do not cause a metabolic acidosis; the deficit reflects hypoperfusion.
+
+**Ref:** Rossaint R, et al. European trauma guideline 2023. *Crit Care* 2023;27:80; ATLS 11th ed. 2025.
+
+Review: [W23/D1](#W23-D1)
+
+</details>
+
+**2.** Regarding damage-control resuscitation of a bleeding trauma patient without brain injury (European guideline 2023):
+
+- A. Until major bleeding is controlled, the target systolic BP is 80–90 mmHg (MAP 50–60 mmHg). — T / F
+- B. Noradrenaline may be added to fluids if the target pressure is not reached. — T / F
+- C. Fibrinogen is replaced when the plasma level is ≤ 1.5 g/L or there is a functional deficit on viscoelastic testing. — T / F
+- D. Ionised calcium should be kept above 1.5 mmol/L because citrate binds calcium. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Permissive hypotension (1B) applies only without TBI. With severe TBI (GCS ≤ 8) the target is MAP ≥ 80 mmHg (1C).
+- B (True) – Noradrenaline recruits unstressed venous volume and maintains perfusion pressure (1C). Dobutamine is for myocardial dysfunction.
+- C (True) – Give an initial 3–4 g of fibrinogen concentrate or 15–20 single-donor units of cryoprecipitate (2C). Fibrinogen is the first factor to reach critical levels.
+- D (False) – The target is the normal range, 1.1–1.3 mmol/L, using calcium chloride (1C). An ionised Ca²⁺ below 1.0 mmol/L on admission predicts death.
+
+**Ref:** Rossaint R, et al. *Crit Care* 2023;27:80.
+
+Review: [W23/D1](#W23-D1), [W23/D2](#W23-D2)
+
+</details>
+
+**3.** A 34-year-old cyclist is brought in 2 hours after a fall. GCS is 11 and CT shows a small acute subdural haematoma and contusions. He has no extracranial bleeding and BP is 138/80 mmHg. Based on CRASH-3, what is the most appropriate use of tranexamic acid?
+
+- A. Do not give TXA: CRASH-3 showed harm in TBI
+- B. Give TXA only if ROTEM shows hyperfibrinolysis
+- C. Give TXA only if the GCS falls to 8 or below
+- D. Give 1 g IV over 10 min, then 1 g over 8 h, now
+- E. Give TXA only after a repeat CT confirms haematoma expansion
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** CRASH-3 (n = 12,737, treated within 3 h) was neutral for the primary outcome (head-injury death 18.5 vs 19.8 %). In mild–moderate TBI (GCS 9–15), however, head-injury death fell from 7.5 to 5.8 % (RR 0.78), and earlier treatment worked better. Vascular occlusive events were not increased (1.6 % in both groups). This patient has GCS 11 and is within 3 h.
+
+**Why not the others:**
+- A – No harm was seen. Harm (more bleeding deaths) was seen in CRASH-2 when TXA was given > 3 h after injury.
+- B – Do not wait for viscoelastic results before giving TXA (European 2023, 1B).
+- C – No benefit was shown in severe TBI (GCS 3–8) or with bilateral unreactive pupils.
+- E – Waiting loses the time-dependent benefit.
+
+**Ref:** CRASH-3 collaborators. *Lancet* 2019;394:1713–1723.
+
+Review: [W23/D2](#W23-D2)
+
+</details>
+
+**4.** Regarding trials of tranexamic acid in bleeding:
+
+- A. In CRASH-2, TXA reduced all-cause 28-day mortality but increased vascular occlusive events. — T / F
+- B. In PATCH-Trauma, prehospital TXA did not increase survival with a favourable functional outcome at 6 months, although 24-h and 28-day mortality were lower. — T / F
+- C. In an individual patient meta-analysis of trauma and PPH trials, the benefit of TXA fell by about 10 % for every 15 minutes of delay. — T / F
+- D. HALT-IT showed that TXA reduces death from bleeding in upper GI haemorrhage. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – T, D – F.**
+
+- A (False) – Mortality fell (14.5 vs 16.0 %, RR 0.91), and vascular occlusive events were *not* increased (1.7 vs 2.0 %). Transfusion needs were unchanged.
+- B (True) – Survival with GOS-E ≥ 5 was 53.7 vs 53.5 %. Mortality at 24 h was 9.7 vs 14.1 % and at 28 days 17.3 vs 21.8 %. More survivors had severe disability.
+- C (True) – Gayet-Ageron (n = 40,138): the benefit is lost after about 3 h.
+- D (False) – HALT-IT found no effect on death from bleeding and more VTE. TXA is not used in GI bleeding.
+
+**Ref:** CRASH-2. *Lancet* 2010;376:23–32; PATCH-Trauma. *N Engl J Med* 2023;389:127–136; Gayet-Ageron A, et al. *Lancet* 2018;391:125–132; HALT-IT. *Lancet* 2020;395:1927–1936.
+
+Review: [W23/D2](#W23-D2)
+
+</details>
+
+**5.** A 45-year-old had a 28 Fr chest drain inserted for a traumatic haemothorax 4 days ago. He is stable. Drainage has stopped, but CT shows about 600 mL of loculated blood remaining in the pleural space. What is the most appropriate management?
+
+- A. Remove the drain and repeat the chest X-ray in 2 weeks
+- B. Insert a second large-bore drain and apply high suction for 72 h
+- C. Emergency thoracotomy
+- D. Prophylactic antibiotics alone, and observe
+- E. Early video-assisted thoracoscopic surgery (VATS)
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** A retained haemothorax (> 300–500 mL on CT despite a drain) should be evacuated by early VATS, within about 3–7 days. This reduces empyema and fibrothorax. Intrapleural fibrinolysis is an alternative.
+
+**Why not the others:**
+- A – Leaving clot in place risks empyema and a trapped lung.
+- B – A further drain rarely clears organised, loculated clot.
+- C – Thoracotomy is for massive haemothorax (≥ 1,500 mL on insertion or > 200 mL/h for 2–4 h) or instability. This patient is stable and the bleeding has stopped.
+- D – Antibiotics do not remove the clot, which is the problem.
+
+**Ref:** EAST practice management guidelines; Mowery NT, et al. *J Trauma* 2011;70:510–518.
+
+Review: [W23/D3](#W23-D3)
+
+</details>
+
+**6.** A 50-year-old driver has a frontal high-speed crash with a sternal fracture. CXR shows a mediastinum of 9 cm with loss of the aortic knob. He is haemodynamically stable. All of the following are appropriate EXCEPT:
+
+- A. CT angiography of the thoracic aorta
+- B. A 12-lead ECG and troponin I to screen for blunt cardiac injury
+- C. Open surgical repair, preferred to endovascular repair, if a grade III injury is found
+- D. Esmolol to keep HR below about 80–100/min and SBP about 100–120 mmHg while awaiting repair
+- E. Delaying repair until his other injuries are stabilised, if he remains stable
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** EAST 2015 prefers endovascular repair (TEVAR) to open repair for blunt thoracic aortic injury. Grades II–IV (intramural haematoma, pseudoaneurysm, rupture) need repair; grade I (intimal tear) is observed.
+
+**Why not the others:**
+- A – CTA is the diagnostic test. The injury is usually at the isthmus, just distal to the left subclavian artery.
+- B – If both the ECG and troponin I are normal, blunt cardiac injury is ruled out. A sternal fracture alone does not predict BCI.
+- D – Anti-impulse therapy lowers wall stress while awaiting repair, if TBI and bleeding allow.
+- E – EAST suggests delayed repair in stable patients.
+
+**Ref:** Fox N, et al. EAST BTAI. *J Trauma Acute Care Surg* 2015;78:136–146; Clancy K, et al. EAST BCI. *J Trauma* 2012;73:S301–S306.
+
+Review: [W23/D3](#W23-D3)
+
+</details>
+
+**7.** Regarding blunt abdominal trauma:
+
+- A. The spleen is the most commonly injured organ in blunt abdominal trauma. — T / F
+- B. In a haemodynamically stable patient, non-operative management of a liver or spleen injury is chosen on haemodynamic stability rather than CT grade, if monitoring, angiography and theatre are immediately available. — T / F
+- C. A contrast blush on CT in a stable patient is an indication for angioembolisation. — T / F
+- D. A zone 3 (pelvic) retroperitoneal haematoma found at laparotomy for blunt trauma should not be opened. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – The liver is the largest and the most often injured solid organ overall.
+- B (True) – WSES: NOM is the standard for stable patients regardless of grade, unless there is peritonitis or hollow-viscus injury. Success is > 90 % for liver and ~ 80–90 % for spleen.
+- C (True) – Blush, pseudoaneurysm or AV fistula → angioembolisation. Instability (WSES class IV) → surgery.
+- D (True) – Pack or embolise zone 3 haematomas in blunt trauma. Zone 1 (central) is always explored. Penetrating zone 3 is explored.
+
+**Ref:** Coccolini F, et al. WSES spleen and liver trauma. *World J Emerg Surg* 2017;12:40 and 2020;15:24.
+
+Review: [W23/D3](#W23-D3)
+
+</details>
+
+**8.** A 60-year-old pedestrian has a lateral compression pelvic fracture. A pelvic binder was applied by paramedics over the iliac crests. BP is 96/58 mmHg after 1 unit of red cells, and there is blood at the urethral meatus. What is the most appropriate next step?
+
+- A. Reposition the binder over the greater trochanters and avoid urethral catheterisation until urethrography
+- B. Insert a urinary catheter to monitor urine output, then reassess the binder
+- C. Remove the binder and examine the pelvis for stability by springing
+- D. Send him for whole-body CT before any other action
+- E. Proceed straight to laparotomy
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** A binder works only when centred over the greater trochanters, not the iliac crests. Blood at the meatus suggests a urethral injury, so no catheter is passed before urethrography. About 85 % of pelvic bleeding is venous or from bone and is controlled by closing the pelvic volume.
+
+**Why not the others:**
+- B – Blind catheterisation can turn a partial urethral tear into a complete one.
+- C – Repeated "springing" of the pelvis dislodges clot and is avoided.
+- D – He is responding to treatment, so CT may follow, but correcting the binder takes seconds and comes first.
+- E – There is no positive FAST or other indication for laparotomy.
+
+**Ref:** Coccolini F, et al. WSES pelvic trauma. *World J Emerg Surg* 2017;12:5; Rossaint R, et al. *Crit Care* 2023;27:80.
+
+Review: [W23/D3](#W23-D3)
+
+</details>
+
+**9.** A 70 kg man with a 30 % TBSA flame burn was started on Ringer's lactate at 2 mL/kg/%TBSA/24 h, as suggested by the ABA 2024 guideline. Three hours after the burn his urine output is 12 mL/h for the last 2 hours. He is warm, with no myoglobinuria. What is the most appropriate change?
+
+- A. Give 20 % albumin 100 mL and halve the crystalloid rate
+- B. Give furosemide 20 mg IV
+- C. Increase the crystalloid rate by about 20–30 % and reassess hourly
+- D. Switch to the full Parkland volume and give the 8-hour deficit as a bolus over 1 h
+- E. Insert a PiCCO catheter and titrate fluids to extravascular lung water
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The formula only sets the starting rate. The rate is then titrated hourly to a urine output of 0.5 mL/kg/h (~ 35 mL/h here), adjusting it by about 20–30 % at a time. Starting at 2 mL/kg/%TBSA reduces total volume and "fluid creep".
+
+**Why not the others:**
+- A – Albumin may be considered in the first 24 h or as rescue, but cutting crystalloid in an oliguric patient is illogical.
+- B – Diuretics do not treat hypovolaemic burn shock and invalidate urine output as an end-point.
+- D – Large boluses drive fluid creep (Ivy index > 250 mL/kg → abdominal compartment syndrome).
+- E – ABA 2024 makes no recommendation for invasive or semi-invasive monitoring.
+
+**Ref:** Cartotto R, et al. ABA burn resuscitation guideline. *J Burn Care Res* 2024;45:565–589.
+
+Review: [W23/D4](#W23-D4)
+
+</details>
+
+**10.** Regarding the assessment and early care of burns:
+
+- A. Areas of simple erythema are included when calculating %TBSA. — T / F
+- B. The patient's palm including the fingers is about 1 % TBSA. — T / F
+- C. The ABA 2024 guideline recommends routine FFP during burn resuscitation. — T / F
+- D. The ABA 2024 guideline recommends high-dose vitamin C (66 mg/kg/h) to reduce fluid requirements. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – F, D – F.**
+
+- A (False) – Only partial- and full-thickness burns count. Over-estimating TBSA is common and leads to over-resuscitation.
+- B (True) – Useful for small or patchy burns. The Lund–Browder chart is the most accurate method, especially in children.
+- C (False) – Routine FFP is recommended against (insufficient benefit, TRALI risk). Albumin may be considered.
+- D (False) – No recommendation is made: benefit is uncertain, it can cause oxalate nephropathy, and osmotic diuresis falsely raises urine output.
+
+**Ref:** Cartotto R, et al. *J Burn Care Res* 2024;45:565–589.
+
+Review: [W23/D4](#W23-D4)
+
+</details>
+
+**11.** A 38-year-old is found confused in a garage with a running car engine. SpO₂ by pulse oximetry is 99 % on room air and PaO₂ is 12.5 kPa. Which statement is correct?
+
+- A. The normal SpO₂ excludes significant carbon monoxide poisoning
+- B. COHb should be measured by co-oximetry and 100 % oxygen given at once
+- C. Oxygen should be withheld until COHb is known, to avoid masking the diagnosis
+- D. A normal PaO₂ shows that tissue oxygen delivery is adequate
+- E. The COHb level reliably predicts delayed neurological sequelae
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** COHb absorbs light like oxyhaemoglobin, so standard pulse oximetry reads falsely normal, and PaO₂ is normal. Diagnosis needs co-oximetry (venous is adequate). 100 % oxygen shortens the COHb half-life from about 4–6 h on air to about 60–90 min.
+
+**Why not the others:**
+- A – This is the classic pitfall.
+- C – Treatment must never wait for the result.
+- D – CO lowers O₂ content and shifts the dissociation curve to the left (impaired unloading). It also binds cytochrome c oxidase.
+- E – COHb correlates poorly with severity and outcome, because it depends on timing and on oxygen already given.
+
+**Ref:** Weaver LK. *N Engl J Med* 2009;360:1217–1225; Hampson NB, et al. *Am J Respir Crit Care Med* 2012;186:1095–1101.
+
+Review: [W23/D4](#W23-D4)
+
+</details>
+
+**12.** A 46-year-old is rescued from a burning sofa factory. GCS is 9, BP 85/50 mmHg, lactate 12 mmol/L and COHb 18 %. Which of the following is the LEAST appropriate?
+
+- A. Intubation with an uncut tube of at least 7.5 mm and 100 % oxygen
+- B. Hydroxocobalamin 5 g IV over 15 min
+- C. Warning the laboratory and dialysis staff about colour interference from hydroxocobalamin
+- D. Sodium nitrite 300 mg IV as the first-line cyanide antidote
+- E. Bronchoscopy to confirm and grade inhalation injury
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Nitrites induce methaemoglobinaemia, which further reduces O₂ carriage in a patient who already has carboxyhaemoglobinaemia. They are avoided in fire victims. A lactate > 10 mmol/L in smoke inhalation strongly suggests toxic cyanide levels (Baud: sensitivity 87 %, specificity 94 %).
+
+**Why not the others:**
+- A – Coma and likely airway injury mean early intubation with a large tube for bronchoscopy and toilet.
+- B – Hydroxocobalamin forms cyanocobalamin and is safe with CO. It can be repeated once.
+- C – It colours skin, urine and plasma red. It interferes with colorimetric assays and can trigger haemodialysis blood-leak alarms.
+- E – Bronchoscopy confirms the diagnosis (soot, erythema, sloughing).
+
+**Ref:** Baud FJ, et al. *N Engl J Med* 1991;325:1761–1766.
+
+Review: [W23/D4](#W23-D4), [W24/D4](#W24-D4)
+
+</details>
+
+**13.** Regarding inhalation injury and the ICU care of major burns:
+
+- A. Suxamethonium is safe for intubation in the first 24 h after a major burn. — T / F
+- B. In RCTs, nebulised heparin with N-acetylcysteine has been shown to reduce mortality from inhalation injury. — T / F
+- C. The revised Baux score adds 17 points for inhalation injury. — T / F
+- D. Enteral glutamine did not shorten time to discharge alive in RE-ENERGIZE. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – From ~ 24–48 h, and for up to a year, it is contraindicated: up-regulated extrajunctional receptors cause hyperkalaemia.
+- B (False) – The data are low quality, mainly paediatric and observational. No prophylactic antibiotics or steroids are given.
+- C (True) – Revised Baux = age + %TBSA + 17 for inhalation injury. Age, %TBSA and inhalation injury are the main predictors of death.
+- D (True) – RE-ENERGIZE (n = 1,209): 6-month mortality 17.2 vs 16.2 % (NS). Glutamine is not recommended.
+
+**Ref:** Heyland DK, et al. RE-ENERGIZE. *N Engl J Med* 2022;387:1001–1010.
+
+Review: [W23/D4](#W23-D4)
+
+</details>
+
+**14.** After an earthquake a 30-year-old man has been trapped under concrete for 5 hours. His legs are crushed. Rescuers expect to free him in 30 minutes, and a paramedic has IV access. What is the most appropriate fluid management now?
+
+- A. Isotonic saline about 1,000 mL/h, started before extrication
+- B. Hartmann's solution 2 L as a bolus after extrication
+- C. No fluid until extrication, to avoid overload
+- D. 5 % glucose at 100 mL/h until urine output is known
+- E. Sodium bicarbonate 8.4 % as the only fluid
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Fluid is started before release, because reperfusion washes potassium, acid and myoglobin into the circulation and can cause sudden hyperkalaemic arrest ("rescue death"). The Renal Disaster Relief Task Force recommends isotonic saline ~ 1,000 mL/h in adults. It is reduced to ~ 500 mL/h if extrication takes > 2 h, then 3–6 L is given in the first 6 h after release.
+
+**Why not the others:**
+- B – Potassium-containing fluids (Hartmann's, Ringer's lactate) are avoided.
+- C – Waiting until after extrication is the error that kills.
+- D – Hypotonic glucose does not restore volume.
+- E – Bicarbonate has no proven benefit and is not a resuscitation fluid.
+
+**Ref:** Sever MS, Vanholder R. *Nephrol Dial Transplant* 2012;27(Suppl 1):i1–i67.
+
+Review: [W23/D5](#W23-D5)
+
+</details>
+
+**15.** A 25-year-old with a tibial shaft fracture is intubated and sedated after a laparotomy. His calf feels tense. Anterior compartment pressure is 42 mmHg. His diastolic BP is 68 mmHg under sedation (82 mmHg before anaesthesia). Which statement is most accurate?
+
+- A. ΔP is above 30 mmHg on both values, so observation is safe
+- B. Absolute pressure above 30 mmHg is the only valid criterion, so fasciotomy is unnecessary unless pulses are lost
+- C. Elevate the leg above heart level and recheck in 6 h
+- D. Diagnosis needs return of consciousness to assess pain on passive stretch
+- E. ΔP is 26 mmHg with the current diastolic pressure (40 mmHg with the pre-anaesthetic value); this needs urgent surgical review, and fasciotomy of all four compartments if a ΔP ≤ 30 mmHg persists
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** The threshold is ΔP = diastolic BP − compartment pressure ≤ 30 mmHg (McQueen). Diastolic pressure falls under anaesthesia, so using pre-operative values avoids over-diagnosis. Here the two values disagree, so urgent surgical review and repeat measurement are needed, and fasciotomy follows if a low ΔP persists. Irreversible necrosis begins after ~ 6–8 h, so do not delay.
+
+**Why not the others:**
+- A – This is incorrect arithmetic: 68 − 42 = 26.
+- B – Absolute thresholds are older and cause more unnecessary fasciotomies. Pulses are lost late.
+- C – Keep the limb at heart level: elevation reduces arterial inflow.
+- D – In sedated patients the examination is unreliable, which is why pressure is measured.
+
+**Ref:** McQueen MM, Court-Brown CM. *J Bone Joint Surg Br* 1996;78:99–104.
+
+Review: [W23/D5](#W23-D5)
+
+</details>
+
+**16.** Regarding rhabdomyolysis and crush syndrome:
+
+- A. Sodium bicarbonate and mannitol have been shown in RCTs to reduce the need for dialysis. — T / F
+- B. A urine dipstick positive for blood without red cells on microscopy suggests myoglobinuria. — T / F
+- C. Early hypocalcaemia should be treated only if it is symptomatic or there are hyperkalaemic ECG changes. — T / F
+- D. The usual urine output target until myoglobinuria clears is about 50 mL/h. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – T, D – F.**
+
+- A (False) – There is no RCT benefit. A large retrospective trauma study (CK > 5,000) showed no reduction in AKI, dialysis or death.
+- B (True) – Myoglobin is cleared fast and is less sensitive than CK. AKI risk is low when CK < 15,000–20,000 U/L, unless the patient is volume-depleted, septic or acidotic.
+- C (True) – Calcium is deposited in necrotic muscle, and rebound hypercalcaemia follows in recovery.
+- D (False) – The target is ~ 200–300 mL/h (≈ 3 mL/kg/h), watching for overload in anuric patients.
+
+**Ref:** Sever MS, Vanholder R. *Nephrol Dial Transplant* 2012;27(Suppl 1):i1–i67; Bosch X, et al. *N Engl J Med* 2009;361:62–72.
+
+Review: [W23/D5](#W23-D5)
+
+</details>
+
+**17.** At a train crash you are triaging adults with START. A 40-year-old woman cannot walk because of a fractured ankle. She breathes at 22/min, has a radial pulse with capillary refill of 1.5 s, and follows commands. Which category is she?
+
+- A. Green (minor)
+- B. Red (immediate)
+- C. Yellow (delayed)
+- D. Black (dead/expectant)
+- E. Red, because she cannot walk
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** In START, walking casualties are green. A non-walking casualty is red if RR > 30/min, the radial pulse is absent or capillary refill is > 2 s, or she cannot follow simple commands. Otherwise she is yellow. Each assessment takes < 60 s, and triage is repeated at every stage.
+
+**Why not the others:**
+- A – She cannot walk.
+- B – None of the red criteria is present.
+- D – She is breathing.
+- E – Inability to walk alone does not make a casualty red.
+
+**Ref:** Frykberg ER. *J Trauma* 2002;53:201–212; Wolf SJ, et al. *Lancet* 2009;374:405–415.
+
+Review: [W23/D5](#W23-D5)
+
+</details>
+
+**18.** Regarding blast injuries and mass casualty incidents:
+
+- A. An intact tympanic membrane reliably excludes blast lung. — T / F
+- B. Blast lung always presents within the first hour after the explosion. — T / F
+- C. Over-triage of minor casualties is harmless, because it only reflects caution. — T / F
+- D. Secondary blast injury is caused by the overpressure wave acting on air-filled organs. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – F, D – F.**
+
+- A (False) – TM rupture is common but is not a reliable marker of other primary blast injury. An intact TM does not exclude blast lung.
+- B (False) – Blast lung (apnoea–bradycardia–hypotension, haemoptysis, "butterfly" infiltrates) may present up to 24–48 h later.
+- C (False) – Frykberg found a linear correlation between the over-triage rate and critical mortality in terrorist bombings.
+- D (False) – That is *primary* blast injury. Secondary injury is from fragments and projectiles, the commonest cause of injury.
+
+**Ref:** Wolf SJ, et al. *Lancet* 2009;374:405–415; Frykberg ER. *J Trauma* 2002;53:201–212.
+
+Review: [W23/D5](#W23-D5)
+
+</details>
+
+**19.** A 31-year-old at 33 weeks' gestation has BP 152/98 mmHg on repeated readings (normal at booking), a new creatinine of 98 µmol/L and platelets of 128 × 10⁹/L. Urine protein:creatinine ratio is 18 mg/mmol. Which statement is correct according to ISSHP 2021?
+
+- A. Pre-eclampsia cannot be diagnosed because proteinuria is below 30 mg/mmol
+- B. This is gestational hypertension, because BP is below 160/110 mmHg
+- C. This is chronic hypertension, because it was found before 37 weeks
+- D. This is pre-eclampsia: new hypertension after 20 weeks with maternal organ dysfunction
+- E. The diagnosis depends on an sFlt-1/PlGF ratio, which must be > 85
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** ISSHP defines pre-eclampsia as hypertension at or after 20 weeks plus at least one new feature: proteinuria, maternal organ dysfunction (creatinine ≥ 90 µmol/L, platelets < 150 × 10⁹/L, liver or neurological involvement) or uteroplacental dysfunction. Proteinuria is not mandatory.
+
+**Why not the others:**
+- A – Organ dysfunction is enough without proteinuria.
+- B – Gestational hypertension has no features of pre-eclampsia. Severe BP (≥ 160/110) is a severity marker, not part of the definition.
+- C – Chronic hypertension is present before pregnancy or before 20 weeks. Her booking BP was normal.
+- E – Biomarkers support the diagnosis. A ratio ≤ 38 rules out pre-eclampsia within 1 week (PROGNOSIS), but no ratio is required to make the diagnosis.
+
+**Ref:** Magee LA, et al. ISSHP 2021. *Pregnancy Hypertens* 2022;27:148–169.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**20.** Regarding magnesium sulphate in pre-eclampsia:
+
+- A. The standard regimen is a 4 g IV loading dose over 5–15 min, then 1 g/h for 24 h after delivery or the last seizure, whichever is later. — T / F
+- B. Loss of patellar reflexes is usually the first sign of toxicity. — T / F
+- C. In Magpie, magnesium about halved the risk of eclampsia in women with pre-eclampsia. — T / F
+- D. With normal renal function, routine serum magnesium levels every 2 h are required. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – A recurrent seizure is treated with a further 2–4 g over 5 min.
+- B (True) – Reflexes are lost at ~ 3.5–5 mmol/L, respiratory depression at 5–6.5 mmol/L, and cardiac arrest above ~ 12 mmol/L. The antidote is calcium gluconate 1 g IV.
+- C (True) – Magpie (n = 10,141): eclampsia 0.8 vs 1.9 % (RR 0.42); placental abruption was also reduced.
+- D (False) – Clinical monitoring (reflexes, RR > 12/min, urine output > 30 mL/h) is enough. Levels are needed in oliguria/AKI or if toxicity is suspected, as magnesium is renally excreted.
+
+**Ref:** Magpie Trial. *Lancet* 2002;359:1877–1890.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**21.** A 24-year-old at 37 weeks' gestation has a generalised seizure on the labour ward. It has stopped by the time you arrive. BP is 166/108 mmHg and the CTG shows fetal bradycardia. Which of the following is the LEAST appropriate?
+
+- A. Immediate caesarean section under general anaesthesia while the fetal bradycardia persists after the seizure
+- B. Left lateral position, airway support and oxygen
+- C. Magnesium sulphate 4 g IV loading dose, then an infusion
+- D. IV labetalol or oral immediate-release nifedipine to lower BP within 30–60 min
+- E. Planning delivery once the mother is stable
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Fetal bradycardia during and just after an eclamptic seizure usually recovers. Stabilise the mother first, then deliver. An emergency caesarean on an unstable mother is dangerous, including the hypertensive surge at laryngoscopy, which risks intracranial haemorrhage.
+
+**Why not the others:**
+- B – Basic resuscitation comes first.
+- C – MgSO₄ is first line and is superior to diazepam and phenytoin (Collaborative Eclampsia Trial).
+- D – Severe hypertension (≥ 160/110) must be treated within 30–60 min. Systolic ≥ 160 is the main stroke risk.
+- E – Delivery is the definitive treatment, once the mother is stable.
+
+**Ref:** Eclampsia Trial Collaborative Group. *Lancet* 1995;345:1455–1463; NICE NG133.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**22.** A 29-year-old at 35 weeks' gestation has 3 days of vomiting, polydipsia and malaise. Glucose is 2.6 mmol/L, bilirubin 110 µmol/L, ALT 320 U/L, INR 2.1, fibrinogen 0.9 g/L, ammonia 95 µmol/L and creatinine 160 µmol/L. Platelets are 118 × 10⁹/L. BP is 138/86 mmHg. Which diagnosis is most likely?
+
+- A. HELLP syndrome
+- B. Acute fatty liver of pregnancy
+- C. Thrombotic thrombocytopenic purpura
+- D. Atypical haemolytic uraemic syndrome
+- E. Intrahepatic cholestasis of pregnancy
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** AFLP causes liver failure: hypoglycaemia, jaundice, coagulopathy with low fibrinogen, raised ammonia, polyuria/polydipsia and AKI, in the 3rd trimester. It is diagnosed with the Swansea criteria (≥ 6). Treatment is prompt delivery and correction of the coagulopathy. Test the baby for LCHAD deficiency.
+
+**Why not the others:**
+- A – HELLP features haemolysis and low platelets, with milder synthetic dysfunction. Hypoglycaemia and very low fibrinogen point to AFLP.
+- C – TTP causes very low platelets and neurological signs; ADAMTS13 < 10 %.
+- D – aHUS is mostly post-partum with severe AKI.
+- E – Cholestasis causes itch and raised bile acids, not liver failure.
+
+**Ref:** Knight M, et al. *Gut* 2008;57:951–956.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**23.** Regarding HELLP syndrome and fluid management in pre-eclampsia:
+
+- A. About 30 % of HELLP cases present after delivery. — T / F
+- B. High-dose dexamethasone is recommended to improve maternal outcome in HELLP. — T / F
+- C. Post-partum oliguria in pre-eclampsia should be treated with repeated fluid boluses. — T / F
+- D. After delivery, the platelet nadir and LDH peak are usually expected at 24–48 h. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – And 10–20 % have no hypertension or proteinuria at presentation. RUQ pain is often mistaken for gastroenteritis or biliary disease.
+- B (False) – RCTs showed faster platelet recovery but no clinical benefit.
+- C (False) – Restrict fluids (~ 80 mL/h, NICE). Post-partum oliguria usually resolves, and pulmonary oedema is a leading iatrogenic complication.
+- D (True) – Recovery starts on day 3–4. If there is no improvement after 72–96 h, reconsider TTP, aHUS, AFLP or SLE.
+
+**Ref:** NICE NG133; Magee LA, et al. ISSHP 2021.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**24.** A 33-year-old is on day 6 after an uncomplicated vaginal delivery. She had mild pre-eclampsia. She now has a generalised seizure. BP is 158/102 mmHg and neurological examination after the seizure shows a left homonymous field defect. What is the most appropriate management?
+
+- A. Levetiracetam only; eclampsia cannot occur after 48 h
+- B. Lumbar puncture before any other test
+- C. Phenytoin loading and outpatient neurology review
+- D. Magnesium sulphate only, with no imaging
+- E. Magnesium sulphate, BP control and urgent brain imaging (CT/MRI)
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** About 40 % of eclamptic seizures occur post-partum, and late cases occur up to several weeks after delivery. Magnesium is still first line. Seizures > 48–72 h post-partum, or focal signs, need imaging to exclude intracranial haemorrhage and cerebral venous sinus thrombosis, and to confirm PRES.
+
+**Why not the others:**
+- A – Eclampsia can occur well beyond 48 h. Magnesium is superior to other anticonvulsants.
+- B – Imaging comes first. A lumbar puncture is not the first test with a focal deficit.
+- C – Phenytoin is inferior to magnesium (67 % more recurrences).
+- D – The focal deficit and late timing make imaging mandatory.
+
+**Ref:** NICE NG133; Magee LA, et al. ISSHP 2021.
+
+Review: [W25/D1](#W25-D1)
+
+</details>
+
+**25.** A 28-year-old with brittle asthma has a postpartum haemorrhage from uterine atony after a vaginal birth. BP is 128/80 mmHg. All of the following are appropriate EXCEPT:
+
+- A. Oxytocin 5 IU by slow IV injection, then an infusion
+- B. Tranexamic acid 1 g IV within 3 h of birth
+- C. Carboprost 250 µg IM
+- D. Misoprostol 800 µg sublingually
+- E. Ergometrine 0.5 mg IM
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Carboprost (15-methyl PGF2α) causes bronchospasm and is contraindicated in asthma. It is never given IV.
+
+**Why not the others:**
+- A – Oxytocin is first choice. A rapid IV bolus causes vasodilatation, hypotension and myocardial ischaemia, so give it slowly.
+- B – In WOMAN (n = 20,060), death from bleeding fell (RR 0.81; RR 0.69 within 3 h), with no increase in thrombosis.
+- D – Misoprostol has no asthma or hypertension contraindication.
+- E – Ergometrine is contraindicated in hypertension/pre-eclampsia and cardiac disease, not in asthma. Her BP is normal.
+
+**Ref:** WOMAN Trial. *Lancet* 2017;389:2105–2116; RCOG Green-top 52.
+
+Review: [W25/D2](#W25-D2)
+
+</details>
+
+**26.** Regarding postpartum haemorrhage:
+
+- A. Since 2025, WHO/FIGO/ICM define PPH as blood loss ≥ 500 mL within 24 h of birth, or ≥ 300 mL with any abnormal vital sign. — T / F
+- B. A plasma fibrinogen of 2 g/L is reassuring in a bleeding parturient, because it is in the normal non-pregnant range. — T / F
+- C. In E-MOTIVE, early detection with a calibrated drape plus an immediate treatment bundle reduced the composite of severe PPH, laparotomy or death. — T / F
+- D. Uterine atony causes about 70 % of PPH. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – Based on a WHO IPD meta-analysis showing that 300 mL plus abnormal vital signs already predicts severe outcomes.
+- B (False) – Fibrinogen is 4–6 g/L at term. A value < 2 g/L had a PPV of 100 % for progression to severe PPH (Charbit).
+- C (True) – 1.6 vs 4.3 % (RR 0.40) in 210,132 vaginal births.
+- D (True) – Tone ~ 70 %, trauma ~ 20 %, tissue ~ 10 %, thrombin < 1 %.
+
+**Ref:** Gallos I, et al. E-MOTIVE. *N Engl J Med* 2023;389:11–21; Charbit B, et al. *J Thromb Haemost* 2007;5:266–273.
+
+Review: [W25/D2](#W25-D2)
+
+</details>
+
+**27.** Ten minutes after placental delivery, a 38-year-old becomes agitated, then hypotensive (BP 70/40 mmHg) and hypoxaemic (SpO₂ 82 %). She is bleeding heavily from the vagina, and fibrinogen is 0.8 g/L. Echo shows a dilated RV with a D-shaped LV. After intubation, which haemodynamic approach is most appropriate?
+
+- A. 3 L crystalloid bolus to fill the RV
+- B. Hydralazine to reduce afterload
+- C. High PEEP (15–20 cmH₂O) and permissive hypercapnia
+- D. Noradrenaline with an inotrope (dobutamine or milrinone), inhaled pulmonary vasodilator, and early fibrinogen within the massive haemorrhage protocol
+- E. Recombinant factor VIIa as first-line haemostatic therapy
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** This is amniotic fluid embolism: acute RV failure, hypoxaemia and consumptive DIC with hyperfibrinolysis. SMFM: maintain RV coronary perfusion with noradrenaline, support the RV with inotropes and inhaled NO/epoprostenol, avoid fluid overload, and replace fibrinogen early. VA-ECMO is used for refractory shock.
+
+**Why not the others:**
+- A – Flooding a failing RV worsens septal shift.
+- B – Systemic vasodilators lower RV perfusion pressure.
+- C – Hypercapnia raises pulmonary vascular resistance, and high PEEP adds to RV afterload.
+- E – rFVIIa is not routine (thrombotic risk). Fibrinogen, plasma, platelets and TXA come first.
+
+**Ref:** SMFM. *Am J Obstet Gynecol* 2016;215:B16–B24.
+
+Review: [W25/D2](#W25-D2)
+
+</details>
+
+**28.** Regarding the diagnosis of amniotic fluid embolism:
+
+- A. Fetal squames in pulmonary artery blood confirm the diagnosis. — T / F
+- B. The SMFM research criteria require onset during labour or within 30 min of placental delivery. — T / F
+- C. Fever ≥ 38 °C in labour supports the diagnosis. — T / F
+- D. The coagulopathy usually appears only after more than 2 L of blood loss. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – F, D – F.**
+
+- A (False) – Squames are neither sensitive nor specific. AFE is a clinical diagnosis of exclusion.
+- B (True) – The other criteria are sudden arrest or hypotension with respiratory compromise, overt DIC, and no fever.
+- C (False) – Absence of fever is a criterion; fever suggests sepsis.
+- D (False) – DIC appears early and out of proportion to blood loss, in up to ~ 80 %.
+
+**Ref:** Clark SL, et al. *Am J Obstet Gynecol* 2016;215:408–412; Fitzpatrick KE, et al. UKOSS. *BJOG* 2016;123:100–109.
+
+Review: [W25/D2](#W25-D2)
+
+</details>
+
+**29.** A 27-year-old at 32 weeks' gestation has an acute asthma attack. On oxygen she has pH 7.39, PaCO₂ 5.4 kPa, PaO₂ 11 kPa and HCO₃⁻ 24 mmol/L. How should this gas be interpreted?
+
+- A. Normal for pregnancy; continue ward treatment
+- B. A worrying sign: a "normal" PaCO₂ in pregnancy suggests tiring and impending respiratory failure
+- C. Compensated metabolic alkalosis of pregnancy
+- D. Primary metabolic acidosis
+- E. Expected because of the reduced minute ventilation of late pregnancy
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Progesterone raises minute ventilation by 40–50 %, mainly through tidal volume. Normal PaCO₂ at term is ~ 4.0–4.3 kPa, with HCO₃⁻ 18–22 mmol/L. A PaCO₂ of 5.4 kPa in an asthmatic parturient means relative hypercapnia. She needs senior review and escalation.
+
+**Why not the others:**
+- A – It is normal only by non-pregnant standards.
+- C – Pregnancy causes a compensated respiratory *alkalosis*.
+- D – pH and HCO₃⁻ do not show an acidosis.
+- E – Minute ventilation rises, not falls.
+
+**Ref:** MBRRACE-UK reports; standard obstetric physiology texts.
+
+Review: [W25/D3](#W25-D3)
+
+</details>
+
+**30.** Regarding normal physiology at term:
+
+- A. Central venous pressure and pulmonary artery occlusion pressure are unchanged despite a 40–50 % rise in plasma volume. — T / F
+- B. Cardiac output rises most immediately after delivery, by up to 60–80 % above pre-labour values. — T / F
+- C. A serum creatinine of 90 µmol/L is abnormal. — T / F
+- D. Alkaline phosphatase can be 2–4 times the upper limit of normal, whereas a rise in transaminases is pathological. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Venous compliance increases. Colloid osmotic pressure falls, which predisposes to pulmonary oedema.
+- B (True) – Autotransfusion from the contracted uterus and relief of caval compression. This is the most dangerous moment in stenotic valve disease and pulmonary hypertension.
+- C (True) – GFR rises ~ 50 %, so normal creatinine is 35–70 µmol/L; > 77–90 µmol/L is abnormal.
+- D (True) – ALP comes from the placenta. Transaminases, bilirubin, GGT and bile acids remain normal.
+
+**Ref:** MBRRACE-UK 2024; ESC 2025 pregnancy guidelines.
+
+Review: [W25/D3](#W25-D3)
+
+</details>
+
+**31.** A 30-year-old at 22 weeks' gestation (fundus at the umbilicus) has a cardiac arrest from massive PE in the emergency department. CPR with manual left uterine displacement has continued for 4 minutes without ROSC. What is the most appropriate step regarding delivery?
+
+- A. Do not perform hysterotomy, because the fetus is not viable
+- B. Transfer to the operating theatre for a sterile caesarean section
+- C. Wait 20 minutes of CPR before considering hysterotomy
+- D. Perform hysterotomy only once ROSC is achieved
+- E. Perform resuscitative hysterotomy now, at the site of arrest
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Resuscitative hysterotomy is mainly a maternal procedure. Emptying the uterus relieves aortocaval compression and improves venous return and the efficacy of CPR. ERC/AHA 2025: prepare early and aim for delivery within ~ 5 min when the fundus is at or above the umbilicus (~ 20 weeks), even if the fetus is not viable.
+
+**Why not the others:**
+- A – Fetal viability is irrelevant to the indication.
+- B – Do not move her; a scalpel and the team are enough, with no time for antisepsis.
+- C – Every minute of delay reduces maternal and neonatal survival.
+- D – It is done to help achieve ROSC.
+
+**Ref:** ERC Guidelines 2025 – special circumstances; AHA 2025.
+
+Review: [W25/D3](#W25-D3)
+
+</details>
+
+**32.** A 23-year-old man with Burkitt lymphoma and high tumour burden is about to start chemotherapy. Uric acid is 620 µmol/L. All of the following are appropriate EXCEPT:
+
+- A. IV hydration of 2.5–3 L/m²/day, aiming for a high urine output
+- B. Checking G6PD status before rasburicase in at-risk ancestry
+- C. Urinary alkalinisation with sodium bicarbonate to dissolve urate
+- D. Rasburicase, with uric acid samples sent on ice
+- E. Monitoring K⁺, phosphate, calcium, urate and creatinine every 6–12 h
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Urinary alkalinisation is no longer recommended. It adds little to urate solubility when rasburicase is available, but promotes calcium-phosphate and xanthine precipitation, and alkalosis lowers ionised calcium.
+
+**Why not the others:**
+- A – Hydration is the cornerstone. Loop diuretics are used only for overload once volume replete.
+- B – Rasburicase produces hydrogen peroxide, causing haemolysis and methaemoglobinaemia in G6PD deficiency.
+- D – Rasburicase lowers existing urate within ~ 4 h; it keeps working ex vivo, so samples go on ice. Burkitt lymphoma is high risk.
+- E – Close monitoring is required in high-risk patients.
+
+**Ref:** Cairo MS, et al. *Br J Haematol* 2010;149:578–586; Howard SC, et al. *N Engl J Med* 2011;364:1844–1854.
+
+Review: [W25/D4](#W25-D4)
+
+</details>
+
+**33.** Regarding tumour lysis syndrome (Cairo–Bishop):
+
+- A. Laboratory TLS requires at least two abnormalities among uric acid, potassium, phosphate and calcium, occurring from 3 days before to 7 days after starting treatment. — T / F
+- B. Hypercalcaemia is a criterion of laboratory TLS. — T / F
+- C. Clinical TLS requires laboratory TLS plus creatinine ≥ 1.5 × ULN, arrhythmia/sudden death or seizure. — T / F
+- D. Asymptomatic hypocalcaemia should be corrected promptly with IV calcium to prevent arrhythmias. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Thresholds: urate ≥ 476 µmol/L, K⁺ ≥ 6.0 mmol/L, phosphate ≥ 1.45 mmol/L, calcium ≤ 1.75 mmol/L (or a 25 % change).
+- B (False) – TLS causes *hypo*calcaemia (calcium-phosphate precipitation).
+- C (True) – Howard (2011) adds that any symptomatic hypocalcaemia counts as clinical TLS.
+- D (False) – Treat only symptomatic hypocalcaemia, with the lowest dose. Calcium given with high phosphate increases metastatic calcification and AKI.
+
+**Ref:** Cairo MS, Bishop M. *Br J Haematol* 2004;127:3–11; Howard SC, et al. *N Engl J Med* 2011;364:1844–1854.
+
+Review: [W25/D4](#W25-D4)
+
+</details>
+
+**34.** A 61-year-old is on day 2 after CD19 CAR-T cell therapy for lymphoma. Temperature is 39.4 °C, BP 84/46 mmHg despite 1.5 L of fluid, and SpO₂ is 91 % on high-flow nasal oxygen at 40 L/min. Neutrophils are 0.3 × 10⁹/L. ICE score is 10/10. Which management is most appropriate?
+
+- A. Blood cultures and broad-spectrum antibiotics, noradrenaline, tocilizumab 8 mg/kg and dexamethasone 10 mg every 6 h
+- B. Paracetamol and fluids only; this is grade 1 CRS
+- C. Dexamethasone alone; tocilizumab is contraindicated in neutropenia
+- D. Antibiotics alone; CRS cannot be diagnosed while febrile neutropenia is possible
+- E. Methylprednisolone 1 g/day and anakinra as first-line therapy
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Hypotension needing a vasopressor or hypoxia needing high-flow oxygen means ASTCT grade 3 CRS. Treatment is tocilizumab plus dexamethasone 10 mg every 6 h in the ICU. Fever after CAR-T must also be treated as febrile neutropenia: cultures and empirical antibiotics.
+
+**Why not the others:**
+- B – Grade 1 is fever only.
+- C – Tocilizumab is the core CRS treatment. Neutropenia is not a contraindication.
+- D – Both diagnoses are treated together.
+- E – High-dose methylprednisolone is for grade 4. Anakinra is for refractory CRS.
+
+**Ref:** Lee DW, et al. ASTCT grading. *Biol Blood Marrow Transplant* 2019;25:625–638; Hayden PJ, et al. EBMT/EHA. *Ann Oncol* 2022;33:259–275.
+
+Review: [W25/D4](#W25-D4)
+
+</details>
+
+**35.** Regarding immune effector cell-associated neurotoxicity syndrome (ICANS):
+
+- A. Tocilizumab is the first-line treatment for isolated ICANS. — T / F
+- B. Expressive aphasia and handwriting changes are typical early signs. — T / F
+- C. ICANS grade is based on cytokine levels. — T / F
+- D. ICANS always follows CRS and never occurs on its own. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – F, D – F.**
+
+- A (False) – Tocilizumab does not cross the blood–brain barrier and may raise CSF IL-6, worsening neurotoxicity. Corticosteroids are first line.
+- B (True) – Expressive aphasia and dysgraphia appear first, then confusion, seizures and rarely cerebral oedema.
+- C (False) – Grading uses the ICE score (0–10), consciousness, seizures, motor signs and cerebral oedema.
+- D (False) – It usually follows or accompanies CRS (days 4–10) but can occur alone.
+
+**Ref:** Lee DW, et al. *Biol Blood Marrow Transplant* 2019;25:625–638.
+
+Review: [W25/D4](#W25-D4)
+
+</details>
+
+**36.** A 70-year-old with known prostate cancer has had thoracic back pain for 3 weeks, worse lying flat. Today he has new bilateral leg weakness but is still walking. What is the most appropriate immediate plan (NICE NG234)?
+
+- A. Plain thoracic spine X-ray, then MRI if abnormal
+- B. MRI of the thoracic spine within 1 week
+- C. Radiotherapy before imaging
+- D. Dexamethasone 16 mg now and MRI of the whole spine as soon as possible, always within 24 h
+- E. Dexamethasone 96 mg IV bolus and CT of the thoracic spine
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Suspected metastatic spinal cord compression with neurological signs needs dexamethasone 16 mg as soon as possible, with PPI cover and glucose monitoring, and whole-spine MRI within 24 h: multilevel disease occurs in ~ 30 %. Neurological status at treatment is the strongest predictor of outcome.
+
+**Why not the others:**
+- A – Plain X-rays must not be used to diagnose or exclude MSCC.
+- B – A week is far too slow, and imaging only the thoracic spine misses other levels.
+- C – Radiotherapy is planned after imaging.
+- E – High-dose regimens are not more effective and cause more side effects. CT is for patients who cannot have MRI.
+
+**Ref:** NICE NG234 (2023); Patchell RA, et al. *Lancet* 2005;366:643–648.
+
+Review: [W25/D4](#W25-D4)
+
+</details>
+
+**37.** Regarding the haemato-oncology patient in the ICU:
+
+- A. Neutropenia by itself is no longer an independent predictor of death in most modern series. — T / F
+- B. In the HIGH trial, high-flow nasal oxygen reduced 28-day mortality compared with standard oxygen in immunocompromised patients with acute respiratory failure. — T / F
+- C. An undetermined cause of acute respiratory failure was independently associated with higher mortality. — T / F
+- D. Invasive ventilation after failure of NIV is strongly associated with death. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – Number and severity of organ failures, performance status and disease status matter more. Mortality has been falling (Darmon 2019).
+- B (False) – Mortality was 35.6 vs 36.1 % (NS). Lemiale 2015 (early NIV) was also neutral.
+- C (True) – Efraim 2017: 13.2 % undetermined, aOR 1.43.
+- D (True) – aOR 3.65 in Efraim 2017. Avoid delayed intubation.
+
+**Ref:** Azoulay E, et al. HIGH. *JAMA* 2018;320:2099–2107; Efraim (Azoulay) et al. *Intensive Care Med* 2017;43:1808–1819; Darmon M, et al. *Intensive Care Med* 2019;45:977–987.
+
+Review: [W25/D5](#W25-D5)
+
+</details>
+
+**38.** A 52-year-old with AML in the ICU needs a central venous catheter. Platelets are 28 × 10⁹/L and coagulation is otherwise normal. Based on PACER, what is the most appropriate approach?
+
+- A. Insert the catheter without platelet transfusion, because PACER showed non-inferiority
+- B. Transfuse one unit of platelets before ultrasound-guided insertion at a compressible site
+- C. Transfuse platelets to above 100 × 10⁹/L before insertion
+- D. Give FFP 15 mL/kg instead of platelets
+- E. Postpone the catheter until platelets recover spontaneously
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** In PACER (platelets 10–50 × 10⁹/L, ultrasound-guided insertion), withholding prophylactic platelets did not meet non-inferiority. Catheter-related grade 2–4 bleeding was 11.9 vs 4.8 % (RR 2.45). One unit beforehand remains reasonable.
+
+**Why not the others:**
+- A – This is the opposite of the trial result.
+- C – > 100 × 10⁹/L is the threshold for neurosurgery, not line insertion.
+- D – The coagulation tests are normal; FFP does not correct thrombocytopenia.
+- E – A CVC is needed for chemotherapy and ICU care.
+
+**Ref:** van Baarle FLF, et al. PACER. *N Engl J Med* 2023;388:1956–1965.
+
+Review: [W25/D5](#W25-D5)
+
+</details>
+
+**39.** A 74-year-old is assessed before an open liver resection. The anaesthetist judges his functional capacity "good" from the history. In the METS study, how did this kind of subjective assessment perform?
+
+- A. It was the best predictor of postoperative death or MI
+- B. It performed as well as CPET peak VO₂
+- C. It had only about 19 % sensitivity for identifying patients unable to reach 4 METs, and did not predict outcome
+- D. It was more accurate than NT-proBNP
+- E. It was more accurate than the Duke Activity Status Index
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** In METS (n = 1,401), subjective assessment was very insensitive for poor functional capacity (< 4 METs on CPET). DASI and NT-proBNP predicted death or MI; peak VO₂ was only weakly associated. 1 MET ≈ 3.5 mL O₂/kg/min, and two flights of stairs ≈ 4 METs.
+
+**Why not the others:**
+- A – It did not predict outcome.
+- B – It did not match CPET.
+- D – NT-proBNP did predict outcome.
+- E – DASI did predict outcome.
+
+**Ref:** Wijeysundera DN, et al. METS. *Lancet* 2018;391:2631–2640.
+
+Review: [W26/D1](#W26-D1)
+
+</details>
+
+**40.** Regarding peri-operative trials in non-cardiac surgery:
+
+- A. In POISE, metoprolol started just before surgery reduced MI but increased death and stroke. — T / F
+- B. In POISE-3, tranexamic acid 1 g at the start and 1 g at the end of surgery reduced the composite bleeding outcome. — T / F
+- C. In RELIEF, a restrictive (zero-balance) fluid regimen improved disability-free survival at 1 year. — T / F
+- D. In OPTIMISE II, cardiac-output-guided fluid with a low-dose inotrope increased acute cardiac events within 24 h. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – MI HR 0.73, death HR 1.33, stroke HR 2.17, through hypotension and bradycardia. Continue beta-blockers in chronic users; do not start them routinely.
+- B (True) – 9.1 vs 11.7 % (HR 0.76). Cardiovascular safety was 14.2 vs 13.9 %, but non-inferiority was not formally shown.
+- C (False) – Disability-free survival was 81.9 vs 82.3 %, and AKI was more frequent with the restrictive regimen (8.6 vs 5.0 %).
+- D (True) – 3.0 vs 1.7 %, mainly tachyarrhythmias, with no reduction in infection (23.2 vs 22.7 %).
+
+**Ref:** POISE. *Lancet* 2008;371:1839–1847; Devereaux PJ, et al. POISE-3. *N Engl J Med* 2022;386:1986–1997; Myles PS, et al. RELIEF. *N Engl J Med* 2018;378:2263–2274; OPTIMISE II. *BMJ* 2024.
+
+Review: [W26/D1](#W26-D1)
+
+</details>
+
+**41.** A 66-year-old with type 2 diabetes is scheduled for an elective anterior resection in 5 days. All of the following peri-operative medication plans are appropriate EXCEPT:
+
+- A. Continue his long-term bisoprolol
+- B. Continue dapagliflozin until the morning of surgery to optimise glucose
+- C. Continue his statin
+- D. Consider withholding his ramipril on the day of surgery (no heart failure)
+- E. Stop clopidogrel 5 days before surgery if cardiology agrees that it can be interrupted
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** SGLT2 inhibitors should be stopped at least 3 days before intermediate- or high-risk surgery because of the risk of euglycaemic ketoacidosis.
+
+**Why not the others:**
+- A – Chronic beta-blockers are continued (ESC 2022, class I).
+- C – Statins are continued.
+- D – Withholding ACEi/ARB on the day of surgery is considered in patients without heart failure, to reduce intra-operative hypotension.
+- E – Clopidogrel and ticagrelor are stopped 5 days before, prasugrel 7 days.
+
+**Ref:** Halvorsen S, et al. ESC 2022 non-cardiac surgery. *Eur Heart J* 2022;43:3826–3924.
+
+Review: [W26/D1](#W26-D1)
+
+</details>
+
+**42.** A 71-year-old is on day 1 after an open hip revision. Routine hs-troponin T is 72 ng/L (pre-operative 14 ng/L). He has no chest pain and the ECG is unchanged. Which statement is most accurate?
+
+- A. With no symptoms, this is an artefact and can be ignored
+- B. Urgent coronary angiography is mandatory
+- C. Thrombolysis should be considered
+- D. This is myocardial injury after non-cardiac surgery (MINS), which is usually silent and associated with higher 30-day mortality
+- E. Troponin surveillance is not recommended after non-cardiac surgery
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** VISION: a peak hs-TnT ≥ 65 ng/L (or 20–65 ng/L with an absolute change ≥ 5) was independently associated with 30-day mortality. About 85–90 % of patients with MINS have no ischaemic symptoms. In MANAGE, dabigatran 110 mg twice daily reduced major vascular complications (11 vs 15 %).
+
+**Why not the others:**
+- A – MINS carries real prognostic weight.
+- B – Angiography is for type 1 MI/ACS only.
+- C – Thrombolysis after major surgery is contraindicated and not indicated.
+- E – ESC 2022 recommends hs-troponin before and at 24 and 48 h after intermediate/high-risk surgery in at-risk patients (I, B).
+
+**Ref:** VISION. *JAMA* 2017;317:1642–1651; Devereaux PJ, et al. MANAGE. *Lancet* 2018;391:2325–2334.
+
+Review: [W26/D1](#W26-D1)
+
+</details>
+
+**43.** Regarding intra-operative haemodynamic management:
+
+- A. In INPRESS, keeping systolic BP within 10 % of the patient's resting value reduced postoperative organ dysfunction. — T / F
+- B. In POISE-3, a hypotension-avoidance strategy (MAP ≥ 80 mmHg) reduced major vascular complications. — T / F
+- C. Intra-operative tidal volume should be 6–8 mL/kg of actual body weight. — T / F
+- D. In PROBESE, high PEEP with recruitment manoeuvres did not reduce postoperative pulmonary complications in obese patients. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – SIRS + ≥ 1 organ dysfunction 38 vs 52 % (RR 0.73).
+- B (False) – 13.9 vs 14.0 %: no difference. Avoid profound hypotension, but aggressive targets are not proven.
+- C (False) – Tidal volume is based on *predicted* body weight.
+- D (True) – 21.3 vs 23.6 %, with more hypotension and bradycardia.
+
+**Ref:** Futier E, et al. INPRESS. *JAMA* 2017;318:1346–1357; PROBESE. *JAMA* 2019;321:2292–2305.
+
+Review: [W26/D1](#W26-D1), [W26/D5](#W26-D5)
+
+</details>
+
+**44.** Five hours after CABG, a 65-year-old's chest-drain output, previously 150 mL/h, suddenly falls to 10 mL/h. CVP rises from 9 to 17 mmHg, cardiac index falls to 1.6 L/min/m² and noradrenaline needs are rising. TTE shows no obvious pericardial effusion. What is the most appropriate next step?
+
+- A. TOE and urgent surgical re-exploration for suspected tamponade
+- B. Reassurance: the bleeding has stopped
+- C. Start levosimendan for low-output syndrome
+- D. A fluid challenge of 1 L crystalloid
+- E. Pericardiocentesis under ultrasound guidance
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Early tamponade after cardiac surgery is often from localised clot. Classical signs may be absent and TTE can miss a posterior collection. A sudden fall in drain output with rising CVP and falling output means clotted drains and tamponade until proven otherwise. TOE and early re-exploration are needed.
+
+**Why not the others:**
+- B – This is the classic misreading.
+- C – Levosimendan did not improve outcome (LEVO-CTS, CHEETAH), and the cause here is mechanical.
+- D – Fluid only temporises.
+- E – Pericardiocentesis is for late, free-flowing effusions, not localised clot.
+
+**Ref:** STS 2017 CALS guideline; EACTS/EACTAIC 2024.
+
+Review: [W26/D2](#W26-D2)
+
+</details>
+
+**45.** A 68-year-old in the cardiac ICU, 3 hours after aortic valve replacement, develops monitored VF. Epicardial wires are present. All of the following are part of the CALS approach EXCEPT:
+
+- A. Up to three stacked defibrillation shocks before chest compressions
+- B. Amiodarone 300 mg if the shocks fail
+- C. Preparing emergency resternotomy, aiming for it within 5 minutes if there is no ROSC
+- D. Internal defibrillation at about 20 J once the chest is open
+- E. Adrenaline 1 mg IV immediately, before the first shock
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** CALS does not give 1 mg adrenaline routinely. The sudden hypertension after ROSC can disrupt suture lines and grafts. Smaller doses (50–100 µg) may be used on senior advice.
+
+**Why not the others:**
+- A – Three stacked shocks come first in monitored VF/pVT.
+- B – Amiodarone 300 mg follows failed shocks.
+- C – Resternotomy within 5 min: causes such as tamponade and bleeding are often mechanical.
+- D – Internal defibrillation at 20 J and internal massage are more effective than external CPR when there is tamponade or bleeding.
+
+**Ref:** STS Task Force. *Ann Thorac Surg* 2017;103:1005–1020; ERC 2021.
+
+Review: [W26/D2](#W26-D2)
+
+</details>
+
+**46.** Regarding care after cardiac surgery:
+
+- A. In TRICS-III, a restrictive transfusion threshold (Hb < 7.5 g/dL) was non-inferior to a liberal threshold. — T / F
+- B. In ATACAS, tranexamic acid halved reoperation for bleeding or tamponade, and seizures were dose-related. — T / F
+- C. In PALACS, a posterior left pericardiotomy reduced postoperative atrial fibrillation. — T / F
+- D. Postoperative AF peaks on days 2–4. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Composite 11.4 vs 12.5 %; 52 vs 73 % transfused.
+- B (True) – Reoperation 1.4 vs 2.8 %; seizures 0.7 vs 0.1 %. Avoid high doses.
+- C (True) – POAF 18 vs 32 %, with fewer pericardial effusions.
+- D (True) – Incidence is 20–40 %, highest after valve and combined surgery. Prevent with beta-blockers, K⁺ and Mg²⁺, and amiodarone in high-risk patients.
+
+**Ref:** Mazer CD, et al. TRICS-III. *N Engl J Med* 2017;377:2133–2144; Myles PS, et al. ATACAS. *N Engl J Med* 2017;376:136–148; Gaudino M, et al. PALACS. *Lancet* 2021;398:2075–2083.
+
+Review: [W26/D2](#W26-D2)
+
+</details>
+
+**47.** Two hours after mitral valve surgery, a 59-year-old on long-term ramipril has MAP 58 mmHg on noradrenaline 0.3 µg/kg/min. Cardiac index is 3.8 L/min/m², SVR is low, and echo shows good biventricular function without effusion. Which addition is best supported by an RCT in this setting?
+
+- A. Levosimendan
+- B. Dobutamine
+- C. Vasopressin
+- D. Intra-aortic balloon pump
+- E. Further fluid boluses until the CVP is 18 mmHg
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** This is vasoplegia: normal or high cardiac index, low SVR and adequate filling. Pre-operative ACEi is a risk factor. In VANCS (n = 330), vasopressin reduced death or severe complications compared with noradrenaline (32 vs 49 %), mainly by reducing AKI. Methylene blue and hydroxocobalamin are rescue options.
+
+**Why not the others:**
+- A, B – Contractility is good; inotropes treat low output, not vasoplegia.
+- D – IABP is for cardiogenic low output.
+- E – Filling is adequate, and fluid overload causes harm.
+
+**Ref:** Hajjar LA, et al. VANCS. *Anesthesiology* 2017;126:85–93.
+
+Review: [W26/D2](#W26-D2)
+
+</details>
+
+**48.** A 75-year-old is in complete heart block after aortic valve replacement and is paced VVI through epicardial wires. Pacing spikes are visible on the monitor, but no QRS complex follows them, and BP falls. What is the most appropriate first action?
+
+- A. Increase the sensitivity (lower the mV value)
+- B. Increase the pacing output (mA) and check the connections
+- C. Turn the pacemaker off to look for underlying rhythm
+- D. Give atropine 1 mg
+- E. Switch to AAI mode
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Spikes without capture mean failure to capture. Increase the output, check the connections, reverse the polarity, and prepare transcutaneous or transvenous pacing, because epicardial thresholds rise over days.
+
+**Why not the others:**
+- A – Increasing sensitivity treats undersensing (spikes in the wrong place).
+- C – Turning off pacing in a pacing-dependent patient causes asystole.
+- D – Atropine does not treat complete heart block after valve surgery.
+- E – AAI needs intact AV conduction.
+
+**Ref:** STS CALS 2017; ESC 2021 pacing guideline.
+
+Review: [W26/D2](#W26-D2)
+
+</details>
+
+**49.** A 35-year-old has been declared dead by neurological criteria and consented for organ donation. Urine output is 480 mL/h with urine osmolality 110 mOsm/kg, Na⁺ is 156 mmol/L and MAP is 62 mmHg on noradrenaline 0.1 µg/kg/min after fluid. What is the most appropriate management?
+
+- A. Furosemide to protect the kidneys
+- B. Restrict all fluids
+- C. Low-dose vasopressin infusion, with desmopressin if polyuria persists, and replacement of free water
+- D. Increase noradrenaline to 0.5 µg/kg/min
+- E. Give 0.9 % saline 2 L
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** He has diabetes insipidus and vasodilatation. Low-dose vasopressin (V1 + V2) is the preferred first vasopressor in many guidelines and spares catecholamines. Desmopressin (selective V2) treats DI without pressor effect. Hypotonic fluid replaces free water, aiming for Na⁺ ≤ 150–155 mmol/L.
+
+**Why not the others:**
+- A – This worsens hypovolaemia and hypernatraemia.
+- B – He is losing free water.
+- D – High-dose catecholamines are linked to myocardial injury and fewer hearts transplanted.
+- E – Isotonic saline worsens hypernatraemia and fluid overload harms the lungs.
+
+**Ref:** Kotloff RM, et al. *Crit Care Med* 2015;43:1291–1325; Canadian donor management 2020.
+
+Review: [W26/D3](#W26-D3)
+
+</details>
+
+**50.** Regarding determination of death by neurological criteria (World Brain Death Project 2020):
+
+- A. A core temperature ≥ 36 °C and systolic BP ≥ 100 mmHg are prerequisites. — T / F
+- B. The apnoea test is positive if there is no respiratory effort with PaCO₂ ≥ 60 mmHg (8.0 kPa) and pH ≤ 7.30. — T / F
+- C. A triple flexion response of the legs excludes brain death. — T / F
+- D. Ancillary tests are used when the clinical examination or apnoea test cannot be completed or interpreted. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – Sedatives, neuromuscular blockade and severe metabolic disturbance must also be excluded.
+- B (True) – In chronic CO₂ retainers, a rise ≥ 20 mmHg above baseline. Abort if SBP < 100 mmHg or SpO₂ < 85 %.
+- C (False) – Spinal reflexes (triple flexion, Lazarus sign, tendon reflexes) may persist.
+- D (True) – WBDP prefers blood-flow studies to EEG.
+
+**Ref:** Greer DM, et al. World Brain Death Project. *JAMA* 2020;324:1078–1097.
+
+Review: [W26/D3](#W26-D3)
+
+</details>
+
+**51.** A 40-year-old brain-dead donor is ventilated with VT 10 mL/kg predicted body weight and PEEP 3 cmH₂O. The heart team asks for routine IV levothyroxine. Which statement best reflects the evidence?
+
+- A. Levothyroxine increased the proportion of hearts transplanted
+- B. Mild hypothermia (34–35 °C) is now standard for kidney protection
+- C. High tidal volumes improve lung donation by preventing atelectasis
+- D. A protective strategy (VT 6–8 mL/kg PBW, PEEP 8–10 cmH₂O, recruitment after disconnection) doubled lung donation, and routine levothyroxine did not increase hearts transplanted
+- E. Dopamine is the recommended first-line vasopressor in donors
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Mascia 2010 (n = 118): lungs eligible and transplanted 54 vs 27 % with the protective strategy. Dhar 2023 (n = 838): levothyroxine did not increase hearts transplanted (54.9 vs 53.2 %) and caused more hypertension and tachycardia.
+
+**Why not the others:**
+- A – See above.
+- B – Hypothermia was inferior to hypothermic machine perfusion (Malinoski 2023) and gave no benefit in low-risk donors (2024); maintain normothermia.
+- C – High tidal volumes injure donor lungs.
+- E – Dopamine pre-treatment (Schnuelle 2009) reduced early dialysis but is no longer standard; vasopressin is preferred.
+
+**Ref:** Mascia L, et al. *JAMA* 2010;304:2620–2627; Dhar R, et al. *N Engl J Med* 2023;389:2029–2038.
+
+Review: [W26/D3](#W26-D3)
+
+</details>
+
+**52.** Regarding controlled donation after circulatory death (Maastricht III):
+
+- A. The decision to withdraw life-sustaining treatment must be made independently of any donation decision. — T / F
+- B. Functional warm ischaemic time starts at asystole. — T / F
+- C. A "no-touch" stand-off period of 5 minutes after circulatory arrest is used in the UK and most of Europe. — T / F
+- D. Hearts cannot be transplanted from DCD donors. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Separation of roles: the transplant team is not involved in end-of-life care.
+- B (False) – It starts when SBP falls below ~ 50 mmHg (and/or SpO₂ < 70 %) after withdrawal.
+- C (True) – This satisfies the dead donor rule; some countries use 10–20 min.
+- D (False) – DCD hearts are now transplanted routinely, using direct procurement with ex-situ perfusion or thoraco-abdominal NRP.
+
+**Ref:** Thuong M, et al. *Transpl Int* 2016;29:749–759; Dhital KK, et al. *Lancet* 2015;385:2585–2591.
+
+Review: [W26/D3](#W26-D3)
+
+</details>
+
+**53.** A 54-year-old kidney transplant recipient on tacrolimus is started on clarithromycin for pneumonia. Four days later he has a tremor, K⁺ 6.2 mmol/L, Mg²⁺ 0.5 mmol/L and creatinine double his baseline. What is the most likely explanation?
+
+- A. Clarithromycin inhibited CYP3A4, raising tacrolimus levels and causing toxicity
+- B. Acute cellular rejection from low tacrolimus levels
+- C. Clarithromycin induced CYP3A4, lowering tacrolimus levels
+- D. BK virus nephropathy
+- E. Renal artery thrombosis
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Tacrolimus is metabolised by CYP3A4 and P-glycoprotein. Macrolides, azoles, diltiazem/verapamil and ritonavir raise its levels. Toxicity causes AKI, hyperkalaemia, hypomagnesaemia, tremor, seizures and PRES. Check the trough level and change the antibiotic.
+
+**Why not the others:**
+- B – Rejection follows *low* levels (inducers such as rifampicin, missed doses).
+- C – Clarithromycin is an inhibitor, not an inducer.
+- D – BK nephropathy causes late, gradual graft dysfunction without this electrolyte pattern.
+- E – This presents with acute anuria and needs urgent Doppler.
+
+**Ref:** Fishman JA. *N Engl J Med* 2007;357:2601–2614.
+
+Review: [W26/D4](#W26-D4)
+
+</details>
+
+**54.** Regarding the transplanted (denervated) heart:
+
+- A. Atropine is an effective treatment for bradycardia. — T / F
+- B. The resting heart rate is typically about 90–110/min. — T / F
+- C. Adenosine has an exaggerated and prolonged effect. — T / F
+- D. The heart rate rises immediately with exercise through reflex sympathetic activation. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – T, D – F.**
+
+- A (False) – Atropine and vagal manoeuvres have no effect. Use isoprenaline, adrenaline or pacing.
+- B (True) – This is the intrinsic sinus rate without vagal tone.
+- C (True) – Denervation hypersensitivity can cause asystole; avoid adenosine or use a much reduced dose.
+- D (False) – The rate rises slowly with circulating catecholamines. Output first rises by the Frank–Starling mechanism, so the heart is preload-dependent.
+
+**Ref:** Kobashigawa J, et al. ISHLT guidelines. *J Heart Lung Transplant* 2010;29:914–956.
+
+Review: [W26/D4](#W26-D4)
+
+</details>
+
+**55.** A 58-year-old had a liver transplant 4 months ago and was treated for acute rejection with pulsed methylprednisolone 3 weeks ago. Co-trimoxazole prophylaxis was stopped last month. He now has fever, dry cough and SpO₂ 86 % on air. CXR is almost normal; LDH and β-D-glucan are raised. What is the most likely diagnosis?
+
+- A. Community-acquired pneumococcal pneumonia
+- B. Hospital-acquired pneumonia from anastomotic leak
+- C. Post-transplant lymphoproliferative disorder
+- D. Acute cellular rejection
+- E. Pneumocystis jirovecii pneumonia
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** He is in the 1–12-month window of opportunistic infection, has had augmented immunosuppression and has stopped prophylaxis. Hypoxaemia out of proportion to a near-normal CXR, raised LDH and β-D-glucan suggest PJP. Confirm by BAL (PCR/immunofluorescence) and treat with high-dose co-trimoxazole (TMP 15–20 mg/kg/day).
+
+**Why not the others:**
+- A – Community-acquired infection is typical after 12 months; pneumococcal pneumonia usually shows consolidation.
+- B – Nosocomial and surgical infections dominate in the first month.
+- C – PTLD presents with fever, lymphadenopathy and graft infiltration, not this picture.
+- D – Liver rejection does not cause hypoxaemic pneumonitis.
+
+**Ref:** Fishman JA. *N Engl J Med* 2007;357:2601–2614.
+
+Review: [W26/D4](#W26-D4)
+
+</details>
+
+**56.** A 55-year-old has not woken up 2 hours after an uneventful posterior fossa tumour resection. Sedation was stopped at the end of surgery, glucose and Na⁺ are normal, and the train-of-four is 4/4. Which of the following is the LEAST appropriate response?
+
+- A. Urgent CT of the head
+- B. Consider acute obstructive hydrocephalus and an EVD
+- C. EEG to look for non-convulsive status epilepticus
+- D. Continue observation for a further 12 h before imaging
+- E. Look for tension pneumocephalus
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Most post-craniotomy haematomas occur within the first 6 h. Delayed awakening or any fall in GCS needs urgent CT. Waiting risks a fatal haematoma or herniation.
+
+**Why not the others:**
+- A – CT is the first investigation.
+- B – Posterior fossa surgery carries a risk of brainstem compression and acute hydrocephalus.
+- C – NCSE is an important cause of delayed awakening.
+- E – Tension pneumocephalus ("Mount Fuji sign") is a recognised cause; give high-FiO₂ oxygen and decompress.
+
+**Ref:** Basali A, et al. *Anesthesiology* 2000;93:48–54.
+
+Review: [W26/D5](#W26-D5)
+
+</details>
+
+**57.** Regarding frailty and obesity in critical care:
+
+- A. The Clinical Frailty Scale is validated for adults of all ages, including those under 40. — T / F
+- B. In VIP1, frailty (CFS ≥ 5) independently predicted 30-day mortality in ICU patients aged ≥ 80 years. — T / F
+- C. Frailty alone is sufficient grounds to refuse ICU admission. — T / F
+- D. Obesity increases functional residual capacity. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – F, D – F.**
+
+- A (False) – The CFS is not validated in people under 65 or with stable single disabilities. It rates the baseline ~ 2 weeks before the illness.
+- B (True) – HR 1.54 (95 % CI 1.38–1.73); ~ 43 % were frail.
+- C (False) – Frailty supports shared decision-making and time-limited trials but should not be the sole criterion.
+- D (False) – Obesity reduces FRC and expiratory reserve volume, causing atelectasis and rapid desaturation.
+
+**Ref:** Flaatten H, et al. VIP1. *Intensive Care Med* 2017;43:1820–1828; Schetz M, et al. *Intensive Care Med* 2019;45:757–769.
+
+Review: [W26/D5](#W26-D5)
+
+</details>
+
+**58.** A 42-year-old weighing 150 kg (height 170 cm, BMI 52) needs rapid sequence intubation in the ICU. All of the following dosing choices are appropriate EXCEPT:
+
+- A. Suxamethonium based on total body weight
+- B. Rocuronium based on total body weight
+- C. Propofol induction dose based on lean body weight
+- D. Fentanyl based on lean body weight
+- E. Tidal volume after intubation based on predicted body weight
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Rocuronium (and vecuronium) are dosed on ideal/predicted or lean body weight. Total body weight overdoses and prolongs the block.
+
+**Why not the others:**
+- A – Suxamethonium uses total body weight, because pseudocholinesterase activity and ECF volume increase.
+- C – Propofol induction uses lean body weight; maintenance uses total or adjusted weight.
+- D – Opioids are dosed on lean body weight.
+- E – 6–8 mL/kg predicted body weight; raised plateau pressure partly reflects the chest wall.
+
+**Ref:** Schetz M, et al. *Intensive Care Med* 2019;45:757–769.
+
+Review: [W26/D5](#W26-D5)
+
+</details>
+
+**59.** Tranexamic acid is being considered for five patients. In which of them is its use LEAST supported by the evidence covered this month?
+
+- A. A 26-year-old with PPH from atony, 40 min after a vaginal birth
+- B. A 45-year-old with blunt trauma whose ambulance arrives 5 h after injury
+- C. A 62-year-old undergoing on-pump CABG
+- D. A 70-year-old with cardiovascular risk factors having major non-cardiac surgery
+- E. A 30-year-old with moderate TBI (GCS 12), 90 min after injury, without extracranial bleeding
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** In CRASH-2, TXA given more than 3 h after injury increased death due to bleeding (RR 1.44). The European guideline gives TXA within 3 h only.
+
+**Why not the others:**
+- A – WOMAN: death from bleeding RR 0.69 when given within 3 h of birth.
+- C – TXA is recommended for on-pump cardiac surgery; ATACAS halved reoperation for bleeding.
+- D – POISE-3: the composite bleeding outcome was reduced (HR 0.76).
+- E – CRASH-3: benefit in mild–moderate TBI within 3 h.
+
+**Ref:** CRASH-2. *Lancet* 2011;377:1096–1101; WOMAN. *Lancet* 2017;389:2105–2116; ATACAS. *N Engl J Med* 2017;376:136–148; POISE-3. *N Engl J Med* 2022;386:1986–1997.
+
+Review: [W23/D2](#W23-D2), [W25/D2](#W25-D2), [W26/D2](#W26-D2), [W26/D1](#W26-D1)
+
+</details>
+
+**60.** Regarding fibrinogen in bleeding patients covered this month:
+
+- A. In trauma, fibrinogen replacement is recommended when the level is ≤ 1.5 g/L or there is a functional deficit on viscoelastic testing. — T / F
+- B. In a bleeding parturient, the practical target is fibrinogen > 2 g/L. — T / F
+- C. In CRYOSTAT-2, empirical early high-dose cryoprecipitate reduced 28-day mortality in major trauma. — T / F
+- D. In amniotic fluid embolism and placental abruption, coagulopathy develops early and out of proportion to blood loss. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – European 2023 (1C): initial 3–4 g of concentrate or 15–20 units of cryoprecipitate.
+- B (True) – Fibrinogen is 4–6 g/L at term; < 2 g/L predicts severe PPH (PPV 100 %, Charbit).
+- C (False) – 25.3 vs 26.1 % (NS), with a signal of harm in penetrating trauma.
+- D (True) – Consumptive DIC with hyperfibrinolysis; give fibrinogen early.
+
+**Ref:** Rossaint R, et al. *Crit Care* 2023;27:80; Davenport R, et al. CRYOSTAT-2. *JAMA* 2023;330:1882–1891; Charbit B, et al. *J Thromb Haemost* 2007;5:266–273.
+
+Review: [W23/D2](#W23-D2), [W25/D2](#W25-D2)
+
+</details>
+
+**61.** Regarding temperature management in the conditions covered this month:
+
+- A. Hypothermia in trauma impairs coagulation, and standard laboratory tests run at 37 °C hide this effect. — T / F
+- B. Mild hypothermia (34–35 °C) of brain-dead donors is the current standard to protect kidney grafts. — T / F
+- C. A core temperature ≥ 36 °C is a prerequisite for brain-death testing. — T / F
+- D. In major burns, fever is a reliable sign of infection. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Each 1 °C fall reduces enzyme activity by ~ 10 %; aim for normothermia (European 2023, 1C).
+- B (False) – Positive in 2015 (Niemann), but inferior to machine perfusion (2023) and no benefit in low-risk donors (2024); maintain normothermia.
+- C (True) – Hypothermia is a confounder that must be excluded.
+- D (False) – The hypermetabolic phase resets the set point; use burn-specific sepsis criteria.
+
+**Ref:** Rossaint R, et al. *Crit Care* 2023;27:80; Malinoski D, et al. *N Engl J Med* 2023;388:418–426; Greer DM, et al. *JAMA* 2020;324:1078–1097.
+
+Review: [W23/D1](#W23-D1), [W26/D3](#W26-D3), [W23/D4](#W23-D4)
+
+</details>
+
+**62.** Regarding mechanical circulatory and extracorporeal support covered this month:
+
+- A. VA-ECMO is an option for refractory cardiogenic shock or arrest in amniotic fluid embolism. — T / F
+- B. VA-ECMO can be used for post-cardiotomy cardiogenic shock, but complication rates are high and survival to discharge is only about 30–40 %. — T / F
+- C. In UK-REBOA, REBOA in the emergency department was associated with higher 90-day mortality. — T / F
+- D. When general anaesthesia is unavoidable in a patient with a large anterior mediastinal mass, ECMO should be on standby. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Bleeding risk with anticoagulation; it may run heparin-free initially.
+- B (True) – IABP and Impella are other options.
+- C (True) – 54 vs 42 % (posterior probability of harm 86.9 %); stopped early.
+- D (True) – Keep spontaneous ventilation, avoid neuromuscular blockade, with femoral cannulation ready.
+
+**Ref:** Jansen JO, et al. UK-REBOA. *JAMA* 2023;330:1862–1871; SMFM. *Am J Obstet Gynecol* 2016;215:B16–B24.
+
+Review: [W25/D2](#W25-D2), [W26/D2](#W26-D2), [W23/D1](#W23-D1), [W25/D4](#W25-D4)
+
+</details>
+
+**63.** A 24-year-old took paracetamol tablets repeatedly over the past 36 hours for toothache, well above the recommended dose. She has nausea and right upper quadrant pain. ALT is 310 U/L and the paracetamol level is 40 mg/L. What is the most appropriate next step?
+
+- A. Plot the level on the treatment nomogram and give acetylcysteine only if it lies above the line
+- B. Repeat the paracetamol level in 4 hours before deciding
+- C. Start intravenous acetylcysteine now
+- D. Give activated charcoal and observe for 12 hours
+- E. Refer for liver transplant assessment immediately
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The nomogram is only valid for a single acute ingestion with a known time. A staggered overdose with a detectable level and a raised ALT needs acetylcysteine without delay. A 12-hour (SNAP-style) regimen is as effective as the 21-hour one and has fewer reactions.
+
+**Why not the others:**
+- A – The nomogram cannot be used for staggered or unknown-time ingestions.
+- B – Waiting delays treatment while the liver injury is already evident.
+- D – Charcoal is useful only within ~1–2 h of a large single ingestion; it is not treatment here.
+- E – Transplant referral uses criteria (e.g. King's College: pH, INR, creatinine, encephalopathy) that she does not meet.
+
+**EDIC trap:** "Below the line" is meaningless after a staggered overdose.
+
+**Ref:** Chiew AL, et al. Updated guidelines for paracetamol poisoning (consensus). *Med J Aust* 2020;212:175–183; Bateman DN, et al. SNAP. *Lancet* 2014;383:697–704.
+
+Review: [W24/D2](#W24-D2)
+
+</details>
+
+**64.** A 50-year-old with severe salicylate poisoning has RR 34/min, pH 7.39 and PaCO₂ 2.9 kPa. Regarding management:
+
+- A. Urinary alkalinisation aims for a urine pH of about 7.5–8.0. — T / F
+- B. Intubation is safe because ventilation can easily be set to match his current minute volume. — T / F
+- C. Extracorporeal removal is indicated only once the salicylate level exceeds 10 mmol/L, regardless of symptoms. — T / F
+- D. Hypokalaemia must be corrected, or the urine cannot be alkalinised effectively. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – Alkaline urine traps ionised salicylate in the tubule and greatly increases its clearance.
+- B (False) – Intubation is high-risk: any rise in PaCO₂ during apnoea or with "normal" ventilator settings drives salicylate into the brain and can precipitate arrest. Avoid it if possible; if unavoidable, hyperventilate and plan for haemodialysis.
+- C (False) – EXTRIP recommends ECTR for a level > 7.2 mmol/L (100 mg/dL), or at lower levels with altered mental status, new hypoxaemia, or failure of standard therapy.
+- D (True) – With hypokalaemia the kidney excretes H⁺ in exchange for K⁺, producing paradoxical aciduria.
+
+**EDIC trap:** A "normal" pH with very low PaCO₂ is a mixed respiratory alkalosis + metabolic acidosis, not a mild poisoning.
+
+**Ref:** Juurlink DN, et al. EXTRIP salicylates. *Ann Emerg Med* 2015;66:165–181.
+
+Review: [W24/D2](#W24-D2), [W24/D5](#W24-D5)
+
+</details>
+
+**65.** A 35-year-old is brought in 2 h after an amitriptyline overdose. GCS 9, BP 78/40 mmHg, HR 128/min, QRS 150 ms with a terminal R wave in aVR. What is the most appropriate first specific treatment?
+
+- A. Physostigmine
+- B. Flumazenil
+- C. Amiodarone
+- D. Sodium bicarbonate 8.4 % bolus (1–2 mmol/kg)
+- E. Intravenous lipid emulsion as first-line therapy
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Tricyclics block cardiac fast sodium channels. Hypertonic sodium bicarbonate overcomes the block (sodium load) and alkalinisation reduces drug binding; it narrows the QRS and treats hypotension and arrhythmia. Repeat to a QRS < 120 ms and a target arterial pH of about 7.45–7.55.
+
+**Why not the others:**
+- A – Physostigmine can cause asystole and seizures in TCA poisoning.
+- B – Flumazenil lowers the seizure threshold and is contraindicated in mixed TCA overdoses.
+- C – Amiodarone (and class Ia/Ic drugs) prolongs QT/QRS and worsens toxicity.
+- E – Lipid emulsion is a rescue therapy for refractory instability, not first-line.
+
+**Ref:** Body R, et al. Guidelines in Emergency Medicine Network: TCA overdose. *Emerg Med J* 2011;28:347–368; ERC 2025 special circumstances.
+
+Review: [W24/D3](#W24-D3)
+
+</details>
+
+**66.** A 60-year-old has taken an overdose of amlodipine. He is hypotensive and hyperglycaemic despite fluids. Regarding treatment:
+
+- A. High-dose insulin euglycaemia therapy (e.g. 1 U/kg bolus, then an infusion with glucose and potassium) is an established treatment. — T / F
+- B. Intravenous calcium is part of first-line treatment. — T / F
+- C. Glucagon is more effective than high-dose insulin and is the treatment of choice. — T / F
+- D. Haemodialysis is recommended to remove amlodipine. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Insulin improves myocardial carbohydrate use and contractility; hyperglycaemia reflects insulin-release blockade and is itself a marker of severity.
+- B (True) – Calcium is given early, together with vasopressors (noradrenaline), insulin and, if refractory, VA-ECMO.
+- C (False) – Glucagon has limited evidence, causes vomiting and tachyphylaxis; it is not preferred over insulin.
+- D (False) – Amlodipine is highly protein-bound with a large Vd; EXTRIP recommends against ECTR.
+
+**Ref:** St-Onge M, et al. Experts consensus recommendations for CCB poisoning. *Crit Care Med* 2017;45:e306–e315; Lavergne V, et al. EXTRIP amlodipine. *Clin Toxicol* 2023.
+
+Review: [W24/D3](#W24-D3), [W24/D5](#W24-D5)
+
+</details>
+
+**67.** A family of four is found drowsy at home with a faulty gas heater. The father has headache and confusion; his pulse-oximetry SpO₂ is 99 % on air. Which statement is correct?
+
+- A. The normal SpO₂ excludes significant carbon monoxide poisoning
+- B. Standard pulse oximetry reads carboxyhaemoglobin as oxyhaemoglobin, so SpO₂ overestimates oxygen content; COHb must be measured by co-oximetry
+- C. On 100 % oxygen by non-rebreathing mask, the half-life of COHb is about the same as on room air
+- D. A low COHb level on arrival excludes the risk of delayed neurological sequelae
+- E. Hyperbaric oxygen has no possible role
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Two-wavelength oximeters cannot distinguish COHb from O₂Hb. Arterial or venous co-oximetry gives the true COHb. Treat immediately with the highest available FiO₂.
+
+**Why not the others:**
+- A – SpO₂ is falsely normal in CO poisoning.
+- C – The COHb half-life falls from roughly 4–6 h on air to about 60–90 min on 100 % O₂ (and ~20–30 min with hyperbaric oxygen).
+- D – COHb correlates poorly with severity, especially after delay or pre-hospital oxygen; delayed neurological sequelae can follow any significant exposure.
+- E – Hyperbaric oxygen may be considered for loss of consciousness, neurological deficits, cardiac ischaemia or pregnancy (evidence mixed).
+
+**Ref:** ACEP clinical policy: carbon monoxide poisoning. *Ann Emerg Med* 2025; Weaver LK, et al. *NEJM* 2002;347:1057–1067.
+
+Review: [W24/D4](#W24-D4)
+
+</details>
+
+**68.** A 45-year-old is rescued from a house fire. GCS 8, BP 75/40 mmHg, lactate 11 mmol/L. Regarding suspected cyanide toxicity:
+
+- A. Hydroxocobalamin 5 g IV is the first-line antidote. — T / F
+- B. A lactate above about 8–10 mmol/L after smoke inhalation suggests significant cyanide poisoning. — T / F
+- C. Sodium nitrite is preferred in smoke inhalation because it works faster than hydroxocobalamin. — T / F
+- D. Hydroxocobalamin turns skin and urine red and can interfere with colorimetric laboratory tests. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – It binds cyanide to form cyanocobalamin, excreted in urine; a second 5 g dose can be given.
+- B (True) – Cyanide blocks cytochrome oxidase, causing a high lactate despite adequate oxygen delivery.
+- C (False) – Nitrites induce methaemoglobinaemia, which further reduces oxygen-carrying capacity in a patient who also has COHb – dangerous in smoke inhalation.
+- D (True) – It can also trigger false blood-leak alarms on haemodialysis machines.
+
+**Ref:** Hall AH, et al. Hydroxocobalamin in smoke inhalation. *Ann Emerg Med* 2007;49:806–813; European Burns Association guidance.
+
+Review: [W24/D4](#W24-D4), [W23/D3](#W23-D3)
+
+</details>
+
+**69.** An 82-year-old taking digoxin presents with vomiting, confusion and an AV-block with a ventricular rate of 34/min. Potassium is 6.4 mmol/L and creatinine 210 µmol/L. Which is the most appropriate treatment?
+
+- A. Haemodialysis to remove digoxin
+- B. Digoxin-specific antibody fragments (Fab)
+- C. Intravenous calcium gluconate as the definitive treatment
+- D. Insulin–glucose alone and repeat the potassium in 4 hours
+- E. Temporary transvenous pacing as the first step
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Life-threatening arrhythmia and hyperkalaemia > 5–6 mmol/L in digoxin toxicity are indications for digoxin-Fab. Hyperkalaemia reflects Na⁺/K⁺-ATPase poisoning and predicts mortality; Fab reverses the cause and the potassium falls.
+
+**Why not the others:**
+- A – Digoxin has a large Vd; dialysis removes very little of it.
+- C – Calcium does not treat the cause. Older warnings of "stone heart" are probably overstated, but it is not the definitive treatment.
+- D – Insulin–glucose shifts K⁺ but does not address digoxin toxicity.
+- E – Pacing is less effective and can provoke arrhythmias in an irritable myocardium; use Fab first.
+
+**Ref:** Chan BS, Buckley NA. Digoxin-specific antibody fragments. *Clin Toxicol* 2014;52:824–836.
+
+Review: [W24/D3](#W24-D3)
+
+</details>
+
+**70.** Regarding extracorporeal treatment (ECTR) in poisoning (EXTRIP):
+
+- A. In lithium poisoning with impaired kidney function, ECTR is recommended when the level exceeds 4.0 mmol/L. — T / F
+- B. Drugs that are highly protein-bound with a large volume of distribution are removed efficiently by haemodialysis. — T / F
+- C. When rapid removal is needed, intermittent haemodialysis is preferred over continuous techniques. — T / F
+- D. In metformin-associated lactic acidosis, a lactate above 20 mmol/L is an indication for ECTR. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – Also recommended for decreased consciousness, seizures or life-threatening dysrhythmias irrespective of level.
+- B (False) – Dialysable toxins are small, water-soluble, poorly protein-bound and have a small Vd (e.g. lithium, methanol, salicylate, metformin).
+- C (True) – Intermittent haemodialysis has the highest clearance; CRRT is acceptable when IHD is unavailable or the patient is too unstable.
+- D (True) – Other indications include pH ≤ 7.0, shock, failure of standard therapy and decreased consciousness.
+
+**Ref:** Decker BS, et al. EXTRIP lithium. *Clin J Am Soc Nephrol* 2015;10:875–887; Calello DP, et al. EXTRIP metformin. *Crit Care Med* 2015;43:1716–1730.
+
+Review: [W24/D5](#W24-D5)
+
+</details>
