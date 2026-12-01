@@ -10511,3 +10511,1717 @@ Review: [W24/D3](#W24-D3)
 Review: [W24/D5](#W24-D5)
 
 </details>
+
+
+## Monthly review – June (Sat 26 Jun 2027)
+
+**1.** A 27-year-old man with severe pneumonia after polytrauma is prescribed meropenem. He weighs 80 kg, plasma creatinine is 48 µmol/L, SOFA is 4, and an 8-h urinary creatinine clearance is 168 mL/min/1.73 m². Which prescribing change is most appropriate?
+
+- A. Give the standard loading dose and shorten the dosing interval or use a prolonged infusion
+- B. Halve the loading dose because the volume of distribution is normal
+- C. Keep standard intermittent dosing and recheck creatinine daily
+- D. Give a double loading dose and then extend the interval to 12-hourly
+- E. Switch to a lipophilic agent because hydrophilic drugs cannot be dosed reliably
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** A measured creatinine clearance ≥ 130 mL/min/1.73 m² defines augmented renal clearance, typical of a young male trauma patient with low SOFA and a "normal" creatinine. Renally cleared hydrophilic drugs are then under-exposed. The maintenance dose must follow clearance: higher daily dose, shorter interval, or prolonged/continuous infusion after a loading bolus, ideally with TDM.
+
+**Why not the others:**
+- B – The loading dose is target concentration × volume of distribution and is never reduced for clearance; in sepsis it is often increased.
+- C – Plasma creatinine is reassuringly low in ARC and eGFR equations under-estimate clearance, so this misses the problem.
+- D – Extending the interval worsens the time above MIC for a time-dependent β-lactam.
+- E – Hydrophilic β-lactams are dosed to measured clearance; the class is not the problem.
+
+**Ref:** Udy AA, et al. *Clin Pharmacokinet* 2010;49:1–16; Abdul-Aziz MH, et al. *Intensive Care Med* 2020;46:1127–1153.
+
+Review: [W28/D1](#W28-D1)
+
+</details>
+
+**2.** Regarding drug handling and therapeutic drug monitoring in critical illness:
+
+- A. Hypoalbuminaemia increases the free fraction of highly bound drugs such as ceftriaxone and phenytoin, so free phenytoin should be measured. — T / F
+- B. Continuous renal replacement therapy at 20–25 mL/kg/h gives a clearance of small hydrophilic drugs roughly equivalent to a creatinine clearance of 25–35 mL/min. — T / F
+- C. In the TARGET and DOLPHIN trials, concentration-guided β-lactam dosing improved patient-centred outcomes as well as target attainment. — T / F
+- D. Lipophilic, highly protein-bound drugs such as fentanyl, midazolam and propofol are sequestered by ECMO circuits. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – More free drug is active but is also distributed and cleared faster, so later levels may be sub-target; the total phenytoin level under-estimates the active fraction.
+- B (True) – This is the usual equivalence quoted for standard-dose CRRT; removal depends on sieving coefficient, protein binding and effluent rate.
+- C (False) – TARGET (n = 249) did not reduce mean SOFA or 28-day mortality, and DOLPHIN (n = 388) did not shorten ICU stay, although target attainment improved in both.
+- D (True) – Oxygenator and tubing adsorb these drugs, so larger doses are often needed, especially with new circuits.
+
+**Ref:** Abdul-Aziz MH, et al. *Intensive Care Med* 2020;46:1127–1153; Hagel S, et al. TARGET; Ewoldt TMJ, et al. DOLPHIN. *Intensive Care Med* 2022.
+
+Review: [W28/D1](#W28-D1)
+
+</details>
+
+**3.** A 64-year-old woman with septic shock is to receive piperacillin-tazobactam. Which statement best reflects current evidence and the Surviving Sepsis Campaign 2026 position on infusion strategy?
+
+- A. Continuous infusion significantly reduced 90-day mortality as the primary outcome of BLING III
+- B. Meropenem is the agent best suited to a 24-h continuous infusion because of its room-temperature stability
+- C. Continuous infusion should replace the loading bolus to avoid toxic peaks
+- D. Prolonged infusion is recommended only for aminoglycosides, whose index is Cmax/MIC
+- E. Prolonged infusion is strongly recommended for maintenance after an initial bolus loading dose
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Since β-lactam efficacy depends on the time the free concentration stays above the MIC, SSC 2026 upgraded prolonged (extended or continuous) infusion for maintenance to a strong recommendation, given after a bolus loading dose so that the target is reached at once.
+
+**Why not the others:**
+- A – BLING III (n = 7,031) found 90-day mortality 24.9 vs 26.8 %, OR 0.91 (0.81–1.01), p = 0.08 – not significant; day-14 clinical cure was higher (55.7 vs 50.0 %).
+- B – Meropenem is unstable at room temperature; piperacillin and cefepime/ceftazidime suit 24-h infusions.
+- C – Without the bolus, therapeutic concentrations are reached only after several hours.
+- D – Aminoglycosides are concentration-dependent and are given once daily; prolonged infusion applies to β-lactams.
+
+**Ref:** Dulhunty JM, et al. BLING III. *JAMA* 2024;332:629–637; Prescott HC, et al. SSC 2026. *Crit Care Med* 2026.
+
+Review: [W28/D1](#W28-D1)
+
+</details>
+
+**4.** All of the following pairings of drug and pharmacodynamic target are correct EXCEPT:
+
+- A. Vancomycin – AUC₂₄/MIC of 400–600, preferably Bayesian-estimated
+- B. Gentamicin – Cmax/MIC of 8–10 with a low trough
+- C. Meropenem – free concentration above the MIC for 100 % of the dosing interval
+- D. Linezolid – trough of 2–7 mg/L, with thrombocytopenia above this range
+- E. Ciprofloxacin – trough above 4× MIC throughout the interval
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Fluoroquinolones are concentration-dependent with mixed exposure characteristics: the targets are AUC/MIC ≥ 125 for Gram-negative infection and Cmax/MIC, not a trough-based time-above-MIC goal.
+
+**Why not the others:**
+- A – AUC-guided vancomycin dosing replaced trough-only monitoring in the 2020 consensus; nephrotoxicity rises above AUC ~600.
+- B – Concentration-dependent killing with toxicity driven by trough explains once-daily aminoglycoside dosing.
+- C – β-lactams are time-dependent; 100 % fT > MIC is the usual ICU target.
+- D – Linezolid exposure is AUC-driven and marrow toxicity correlates with high troughs.
+
+**EDIC trap:** "Time-dependent" versus "concentration-dependent" decides whether you shorten the interval or raise the single dose.
+
+**Ref:** Abdul-Aziz MH, et al. *Intensive Care Med* 2020;46:1127–1153; Rybak MJ, et al. *Am J Health Syst Pharm* 2020;77:835–864.
+
+Review: [W28/D1](#W28-D1)
+
+</details>
+
+**5.** Regarding the pharmacology of sedative agents used in the ICU:
+
+- A. Dexmedetomidine acts at α2-adrenoceptors with an α2:α1 selectivity of about 1,600:1 and causes little respiratory depression. — T / F
+- B. Midazolam is metabolised by CYP3A4 to α-hydroxymidazolam, which is renally cleared and accumulates in kidney failure. — T / F
+- C. Clonidine has greater α2 selectivity than dexmedetomidine and a shorter half-life. — T / F
+- D. Ketamine acts mainly by potentiating GABA-A receptors. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Its action in the locus coeruleus gives "cooperative" sedation; bradycardia and hypotension are the main adverse effects, and deep sedation cannot reliably be achieved.
+- B (True) – This active glucuronide prolongs sedation in AKI; inflammation also down-regulates CYP3A4, so midazolam clearance falls in sepsis.
+- C (False) – Clonidine is far less selective (about 200:1) and has a much longer half-life of 12–16 h.
+- D (False) – Ketamine is an NMDA antagonist; propofol and midazolam act on GABA-A.
+
+**Ref:** Devlin JW, et al. PADIS. *Crit Care Med* 2018;46:e825–e873; Lewis K, et al. PADIS focused update 2025.
+
+Review: [W28/D2](#W28-D2)
+
+</details>
+
+**6.** A 23-year-old man with status epilepticus has been sedated with propofol at 5 mg/kg/h for 3 days. He develops lactate 6.2 mmol/L, creatine kinase 18,000 U/L, triglycerides 6 mmol/L, new bradyarrhythmia and coved ST elevation in V1–V3. What is the most appropriate immediate action?
+
+- A. Reduce propofol to 3 mg/kg/h and give sodium bicarbonate
+- B. Start a lipid-free parenteral nutrition regimen and continue propofol
+- C. Start dantrolene 2.5 mg/kg
+- D. Stop propofol and switch to an alternative sedative, with supportive care
+- E. Arrange urgent coronary angiography for suspected anterior STEMI
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** This is propofol-related infusion syndrome: a dose above 4 mg/kg/h for more than 48 h, lactic acidosis, rhabdomyolysis, hypertriglyceridaemia, a Brugada-like ECG and bradyarrhythmia. The mechanism is impaired mitochondrial fatty-acid oxidation. Treatment is to stop propofol immediately, support the circulation, and use renal replacement or extracorporeal support in refractory cases; mortality is 30–50 %.
+
+**Why not the others:**
+- A – Continuing any propofol maintains the mitochondrial insult.
+- B – Reducing lipid load does not address ongoing toxicity.
+- C – Dantrolene treats malignant hyperthermia, not PRIS.
+- E – The coved ST pattern is a recognised feature of PRIS, not of coronary occlusion, in this context.
+
+**Ref:** Devlin JW, et al. PADIS. *Crit Care Med* 2018;46:e825–e873.
+
+Review: [W28/D2](#W28-D2)
+
+</details>
+
+**7.** A 58-year-old man has been ventilated for 3 days for pneumonia and is agitated on propofol. Which statement about α2-agonist sedation best reflects the trial evidence?
+
+- A. SPICE III showed a 90-day mortality benefit from early dexmedetomidine in all age groups
+- B. MENDS2 showed fewer days alive without delirium or coma with dexmedetomidine than with propofol in sepsis
+- C. In A2B, dexmedetomidine- or clonidine-based sedation did not shorten time to successful extubation and caused more agitation
+- D. SESAR showed that inhaled sevoflurane is a safe alternative to propofol in moderate-to-severe ARDS
+- E. Dexmedetomidine reliably achieves deep sedation when neuromuscular blockade is required
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** A2B (JAMA 2025, 1,404 patients, 41 UK ICUs) found no faster successful extubation with either α2-agonist (sHR 1.09 and 1.05), more agitation and rescue sedation, and more bradycardia with dexmedetomidine. This tempers the PADIS 2025 conditional suggestion of dexmedetomidine over propofol when light sedation or delirium is the priority.
+
+**Why not the others:**
+- A – 90-day mortality was identical (29.1 %), with signals of possible harm below 65 years.
+- B – MENDS2 found no difference in delirium- or coma-free days, ventilator-free days or mortality.
+- D – SESAR found fewer ventilator-free days and higher 90-day mortality with sevoflurane (52.9 vs 44.3 %).
+- E – Dexmedetomidine cannot reliably produce deep sedation; paralysis demands RASS −5 with another agent.
+
+**Ref:** Walsh TS, et al. A2B. *JAMA* 2025;334(1); Shehabi Y, et al. SPICE III. *N Engl J Med* 2019;380:2506–2517.
+
+Review: [W28/D2](#W28-D2)
+
+</details>
+
+**8.** Regarding opioids in critically ill patients:
+
+- A. Remifentanil has a context-sensitive half-time of about 3–4 min that is independent of infusion duration and of renal and hepatic function. — T / F
+- B. Morphine-6-glucuronide is an active metabolite that accumulates when renal function is impaired. — T / F
+- C. Naloxone has a longer duration of action than most therapeutic opioids, so a single dose is usually sufficient. — T / F
+- D. Pethidine is preferred in renal failure because its metabolite is inactive. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Hydrolysis by non-specific plasma and tissue esterases makes it the opioid of choice in combined organ failure; hyperalgesia on stopping is the trade-off.
+- B (True) – Hence the preference for fentanyl or hydromorphone in AKI; M3G is neuroexcitatory.
+- C (False) – Naloxone lasts about 60 min, so re-narcotisation is a real risk with long-acting opioids; it may also precipitate withdrawal, pulmonary oedema and arrhythmia.
+- D (False) – Norpethidine accumulates in renal failure and causes seizures; pethidine should be avoided.
+
+**Ref:** Devlin JW, et al. PADIS. *Crit Care Med* 2018;46:e825–e873.
+
+Review: [W28/D2](#W28-D2)
+
+</details>
+
+**9.** A 41-year-old man needs urgent intubation 5 days after a high-voltage electrical injury with extensive muscle damage and immobilisation. Which neuromuscular blocking strategy is most appropriate?
+
+- A. Succinylcholine 1.5 mg/kg by total body weight
+- B. Succinylcholine 1 mg/kg preceded by a defasciculating dose of rocuronium
+- C. Rocuronium 1.2 mg/kg with sugammadex 16 mg/kg available
+- D. Cisatracurium 0.15 mg/kg, accepting the slower onset
+- E. Vecuronium 0.1 mg/kg, which has the fastest onset of the aminosteroids
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Burn, crush and immobilisation injuries up-regulate extrajunctional acetylcholine receptors from about 24–48 h, so succinylcholine can cause massive potassium efflux and arrest. Rocuronium 1.2 mg/kg gives intubating conditions in 60–90 s and avoids this risk; sugammadex 16 mg/kg should be immediately available, although it cannot be relied on to rescue a cannot-intubate-cannot-oxygenate situation.
+
+**Why not the others:**
+- A – Contraindicated here; the normal potassium rise of 0.5 mmol/L becomes life-threatening with receptor up-regulation.
+- B – Pre-treatment does not prevent hyperkalaemia.
+- D – Cisatracurium onset is far too slow for rapid sequence induction.
+- E – Vecuronium onset is slower than rocuronium, and up-regulated receptors are relatively resistant to non-depolarising agents.
+
+**Ref:** Fuchs-Buder T, et al. ESAIC. *Eur J Anaesthesiol* 2023;40:82–94.
+
+Review: [W28/D3](#W28-D3)
+
+</details>
+
+**10.** Regarding monitoring and reversal of neuromuscular blockade:
+
+- A. Adequate recovery is defined as a quantitatively measured train-of-four ratio of at least 0.9. — T / F
+- B. Tactile or visual assessment of the train-of-four reliably detects fade up to a ratio of 0.9. — T / F
+- C. The post-tetanic count is used when the train-of-four count is zero, to gauge the depth of block. — T / F
+- D. Neostigmine has a ceiling effect and cannot reverse deep block. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – ESAIC 2023 recommends quantitative monitoring whenever a blocker is given and extubation only at a ratio ≥ 0.9; residual block causes pharyngeal dysfunction, aspiration and hypoxaemia.
+- B (False) – Fade cannot be felt or seen above a ratio of roughly 0.4, which is why subjective assessment misses residual block.
+- C (True) – Twitches after a 50-Hz tetanic stimulus quantify deep block and guide the sugammadex dose (4 mg/kg at a count of 1–2).
+- D (True) – Once acetylcholinesterase is fully inhibited, more drug adds nothing and may cause weakness; it is reserved for minimal block with a ratio ≥ 0.2, given with glycopyrrolate.
+
+**Ref:** Fuchs-Buder T, et al. *Eur J Anaesthesiol* 2023;40:82–94.
+
+Review: [W28/D3](#W28-D3)
+
+</details>
+
+**11.** A 70 kg patient is given rocuronium 0.6 mg/kg for a procedure. Forty minutes later the train-of-four count is 2 and reversal is required. Which prescription is correct?
+
+- A. Sugammadex 2 mg/kg (140 mg)
+- B. Sugammadex 4 mg/kg (280 mg)
+- C. Sugammadex 16 mg/kg (1,120 mg)
+- D. Neostigmine 50 µg/kg with glycopyrrolate, as the block is moderate
+- E. No reversal, because spontaneous recovery is certain within 10 min
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Sugammadex is dosed by depth of block: 2 mg/kg at a train-of-four count of 2 or more (moderate block), 4 mg/kg at 1–2 post-tetanic counts (deep block) and 16 mg/kg for immediate reversal about 3 min after rocuronium 1.2 mg/kg.
+
+**Why not the others:**
+- B and C – Higher doses are unnecessary here and increase cost and the risk of anaphylaxis, which rises with large doses.
+- D – Neostigmine is appropriate only for minimal block (ratio ≥ 0.2); at a count of 2 reversal would be incomplete.
+- E – Rocuronium 0.6 mg/kg lasts 45–70 min and recovery to a ratio ≥ 0.9 cannot be assumed.
+
+**EDIC trap:** Sugammadex binds progestogens – additional contraception is needed for 7 days – and is not recommended when creatinine clearance is below 30 mL/min.
+
+**Ref:** Fuchs-Buder T, et al. *Eur J Anaesthesiol* 2023;40:82–94.
+
+Review: [W28/D3](#W28-D3)
+
+</details>
+
+**12.** A 55-year-old woman has ARDS with PaO₂/FiO₂ 120 on PEEP 12 cmH₂O, light sedation and no dyssynchrony. Which action is LEAST appropriate?
+
+- A. Ensure deep sedation if a blocker is later started
+- B. Consider prone positioning
+- C. Reserve neuromuscular blockade for refractory hypoxaemia or severe dyssynchrony
+- D. Start a continuous cisatracurium infusion for 48 h as routine practice
+- E. Optimise tidal volume and driving pressure first
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** ESICM 2023 makes a strong recommendation against routine continuous neuromuscular blockade in moderate-to-severe ARDS. ROSE (n = 1,006) compared 48-h cisatracurium with light sedation and found 90-day mortality 42.5 vs 42.8 %, stopping for futility, with more serious cardiovascular events; the earlier benefit in ACURASYS (adjusted HR 0.68) was against deeply sedated controls.
+
+**Why not the others:**
+- A – A paralysed patient must be deeply sedated (RASS −5); awareness under paralysis is traumatic.
+- B – Prone positioning remains a cornerstone in this severity range.
+- C – This is precisely the rescue indication the guideline preserves.
+- E – Lung-protective settings precede adjuncts.
+
+**Ref:** Grasselli G, et al. ESICM ARDS. *Intensive Care Med* 2023;49:727–759; PETAL ROSE. *N Engl J Med* 2019;380:1997–2008.
+
+Review: [W28/D3](#W28-D3)
+
+</details>
+
+**13.** Regarding receptors and signalling of vasoactive drugs:
+
+- A. α1 and vasopressin V1a receptors both act through Gq, raising intracellular calcium. — T / F
+- B. β1 and β2 receptors act through Gs, raising cyclic AMP. — T / F
+- C. Milrinone raises cyclic AMP independently of β-receptors, so it still works during β-blockade. — T / F
+- D. Methylene blue raises systemic vascular resistance by inhibiting nitric oxide synthase and guanylate cyclase. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – This shared pathway explains why vasopressin constricts vessels without adrenoceptors, an effect relatively preserved in acidosis.
+- B (True) – Hence inotropy, chronotropy, bronchodilation and the β2-mediated potassium shift and lactate production.
+- C (True) – Phosphodiesterase-3 inhibition bypasses the receptor; milrinone is useful in right ventricular failure and in patients on β-blockers, but accumulates in renal failure.
+- D (True) – It is used for vasoplegia after cardiac surgery; beware serotonin syndrome with SSRIs, G6PD deficiency and falsely low SpO₂ readings.
+
+**Ref:** Prescott HC, et al. SSC 2026. *Crit Care Med* 2026.
+
+Review: [W28/D4](#W28-D4)
+
+</details>
+
+**14.** A 72-year-old woman with septic shock is adequately fluid-resuscitated and is receiving noradrenaline 0.35 µg/kg/min with a MAP of 62 mmHg and warm peripheries. Echocardiography shows good biventricular function. According to SSC 2026, what is the most appropriate next step?
+
+- A. Increase the MAP target to 75 mmHg
+- B. Give a further 2 L of crystalloid before any change in vasopressor
+- C. Replace noradrenaline with dopamine to preserve renal perfusion
+- D. Add dobutamine 5 µg/kg/min
+- E. Add vasopressin 0.03 U/min
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** SSC 2026 suggests adding vasopressin in patients on escalating noradrenaline; panel members typically start at a noradrenaline dose of about 0.3 µg/kg/min. It is given at a fixed low dose (0.01–0.03 U/min), not titrated like a catecholamine, and is noradrenaline-sparing (VASST, VANISH) without a proven mortality benefit.
+
+**Why not the others:**
+- A – An initial MAP target of 65 mmHg over higher targets is a strong recommendation; the 65 trial found no harm from permissive hypotension in older patients.
+- B – Further unguided fluid loading risks harm once resuscitation is adequate.
+- C – Dopamine causes more arrhythmias (SOAP II, 24.1 vs 12.4 %) and renal-dose dopamine does not protect the kidney.
+- D – Inotropes are for documented cardiac dysfunction with persistent hypoperfusion; function is good here.
+
+**Ref:** Prescott HC, et al. SSC 2026. *Crit Care Med* 2026; Russell JA, et al. VASST. *N Engl J Med* 2008;358:877–887.
+
+Review: [W28/D4](#W28-D4)
+
+</details>
+
+**15.** A 66-year-old man on long-term bisoprolol has acute right ventricular failure with pulmonary hypertension after cardiac surgery. Cardiac output is low, MAP 70 mmHg on low-dose noradrenaline, and creatinine is normal. Which inotrope is most appropriate?
+
+- A. Dobutamine, because β1 stimulation is unaffected by chronic β-blockade
+- B. Isoprenaline, because it is the most selective pulmonary vasodilator
+- C. Levosimendan, because its effect can be titrated minute by minute
+- D. Milrinone, because phosphodiesterase-3 inhibition bypasses the β-receptor and lowers pulmonary vascular resistance
+- E. Adrenaline, because lactate clearance will confirm the response
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Milrinone raises cyclic AMP downstream of the β-receptor, so it retains inotropy during β-blockade, and it is an inodilator that reduces pulmonary vascular resistance and improves lusitropy – the combination wanted in right ventricular failure. Hypotension is the main risk, so a vasopressor is often needed alongside; dose reduction is required in AKI.
+
+**Why not the others:**
+- A – Dobutamine acts on the blocked receptor, so its effect is attenuated.
+- B – Isoprenaline is used chiefly as a bradycardia bridge and causes marked tachycardia.
+- C – Levosimendan has an active metabolite with a half-life of about 80 h, so effects last 7–9 days and cannot be titrated; LeoPARDS showed no SOFA benefit and more supraventricular arrhythmia.
+- E – Adrenaline raises lactate through β2-mediated aerobic glycolysis, confounding that monitoring, and is not first choice here.
+
+**Ref:** Mathew R, et al. DOREMI. *N Engl J Med* 2021;385:516–525; Gordon AC, et al. LeoPARDS. *N Engl J Med* 2016;375:1638–1648.
+
+Review: [W28/D4](#W28-D4)
+
+</details>
+
+**16.** Regarding trials of vasoactive drugs:
+
+- A. In ATHOS-3, angiotensin II improved the MAP response at 3 h (69.9 vs 23.4 %) but did not significantly reduce 28-day mortality. — T / F
+- B. In DOREMI, milrinone reduced in-hospital death and major adverse events compared with dobutamine in cardiogenic shock. — T / F
+- C. In SOAP II, dopamine caused about twice as many arrhythmias as noradrenaline. — T / F
+- D. In the 65 trial, permissive hypotension in patients aged 65 or over increased 90-day mortality. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Mortality was 46 vs 54 % (not significant); thrombosis is a recognised risk, so thromboprophylaxis is needed.
+- B (False) – The composite occurred in 49 vs 54 % (RR 0.90, not significant), with no difference in mortality or arrhythmias.
+- C (True) – Arrhythmias were 24.1 vs 12.4 %, and the cardiogenic shock subgroup had higher mortality with dopamine.
+- D (False) – 90-day mortality was 41.0 vs 43.8 % (not significant) with less vasopressor exposure and no signal of harm.
+
+**Ref:** Khanna A, et al. ATHOS-3. *N Engl J Med* 2017;377:419–430; De Backer D, et al. SOAP II. *N Engl J Med* 2010;362:779–789; Lamontagne F, et al. 65 trial. *JAMA* 2020;323:938–949.
+
+Review: [W28/D4](#W28-D4)
+
+</details>
+
+**17.** A 68-year-old man is on day 7 of unfractionated heparin after cardiac surgery. The platelet count has fallen from 210 to 78 × 10⁹/L and he has a new popliteal vein thrombosis. The 4Ts score is 6. What is the most appropriate management?
+
+- A. Stop heparin and start therapeutic argatroban, with no platelet transfusion
+- B. Stop heparin and start warfarin immediately, bridging with fondaparinux
+- C. Change to low-molecular-weight heparin at therapeutic dose and send an anti-PF4 assay
+- D. Stop heparin and give prophylactic platelets, then anticoagulate when the count exceeds 100 × 10⁹/L
+- E. Continue heparin until the functional assay confirms heparin-induced thrombocytopenia
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** With an intermediate-to-high 4Ts score, stop all heparin (including flushes and coated catheters), send an anti-PF4 immunoassay with functional confirmation, and start a non-heparin anticoagulant at therapeutic dose. Argatroban is hepatically cleared, making it convenient in renal impairment. Platelets are withheld unless there is bleeding.
+
+**Why not the others:**
+- B – Warfarin must wait until platelets recover to ≥ 150 × 10⁹/L; starting it early risks venous limb gangrene and skin necrosis through protein C depletion.
+- C – LMWH cross-reacts with PF4–heparin antibodies.
+- D – Prophylactic platelets may aggravate thrombosis and delay anticoagulation; HIT causes thrombosis, not bleeding.
+- E – Waiting for assays while heparin continues risks further thrombosis.
+
+**Ref:** Cuker A, et al. ASH 2018. *Blood Adv* 2018;2:3360–3392.
+
+Review: [W28/D5](#W28-D5)
+
+</details>
+
+**18.** Regarding reversal of anticoagulants in life-threatening bleeding:
+
+- A. Protamine fully reverses unfractionated heparin at about 1 mg per 100 IU given in the previous 2–3 h, but only partially reverses low-molecular-weight heparin. — T / F
+- B. A normal thrombin time effectively excludes clinically relevant dabigatran concentrations, and dabigatran is removable by haemodialysis. — T / F
+- C. In ANNEXA-I, andexanet alfa improved haemostatic efficacy but was associated with more thrombotic events and ischaemic strokes than usual care. — T / F
+- D. Apixaban and rivaroxaban are effectively cleared by haemodialysis when no specific antidote is available. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Protamine neutralises about 60 % of the anti-Xa activity of enoxaparin and does not reverse fondaparinux; it can itself cause hypotension, anaphylactoid reactions and pulmonary hypertension.
+- B (True) – The thrombin time is very sensitive to dabigatran; dialysis removes about 50–60 % in 4 h, and idarucizumab 5 g gives near-complete reversal (RE-VERSE AD).
+- C (True) – Haemostatic efficacy was 67.0 vs 53.1 %, with thrombosis 10.3 vs 5.6 % and ischaemic stroke 6.5 vs 1.5 %, and no mortality or functional benefit.
+- D (False) – Factor Xa inhibitors are highly protein-bound and not dialysable; 4-factor PCC at about 50 IU/kg is the alternative.
+
+**Ref:** Connolly SJ, et al. ANNEXA-I. *N Engl J Med* 2024;390:1745–1755; Pollack CV, et al. RE-VERSE AD. *N Engl J Med* 2017;377:431–441.
+
+Review: [W28/D5](#W28-D5)
+
+</details>
+
+**19.** A 60-year-old man with stage 4 chronic kidney disease and severe hypoxaemia needs a central venous catheter for vasopressors. A future arteriovenous fistula is planned in the left arm. Which site is most appropriate?
+
+- A. Right subclavian vein, because 3SITES showed the lowest infection and thrombosis rates
+- B. Right internal jugular vein under real-time ultrasound guidance
+- C. Left subclavian vein, to preserve the right-sided veins
+- D. Femoral vein, because mechanical complications were lowest in 3SITES
+- E. A peripherally inserted central catheter in the right arm
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** 3SITES (3,471 catheters) showed catheter-related bloodstream infection plus symptomatic thrombosis per 1,000 catheter-days of 1.5 subclavian, 3.6 jugular and 4.6 femoral, but mechanical complications – almost all pneumothoraces – of 2.1, 1.4 and 0.7 %. With severe hypoxaemia a pneumothorax is poorly tolerated, and subclavian stenosis threatens a future fistula, so the right internal jugular vein with real-time ultrasound is the best compromise.
+
+**Why not the others:**
+- A and C – Subclavian routes risk pneumothorax and central venous stenosis in a patient needing vascular access later.
+- D – Femoral lines carry the highest infection and thrombosis risk and limit mobilisation.
+- E – PICCs cause more thrombosis and should be avoided in chronic kidney disease to preserve veins.
+
+**Ref:** Parienti JJ, et al. 3SITES. *N Engl J Med* 2015;373:1220–1229.
+
+Review: [W29/D1](#W29-D1)
+
+</details>
+
+**20.** Regarding complications of central venous access:
+
+- A. If a large-bore catheter has been dilated into the carotid or subclavian artery, it should be removed at once and the site compressed for 10 min. — T / F
+- B. Venous air embolism typically causes a sudden fall in end-tidal CO₂ with hypotension and hypoxaemia. — T / F
+- C. Management of air embolism includes 100 % oxygen and a left lateral head-down position. — T / F
+- D. A guidewire seen in the vein in two planes before dilation is the key step that prevents arterial dilation. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – T, D – T.**
+
+- A (False) – The catheter should be left in place while vascular surgery or interventional radiology is called; pulling it out risks haemorrhage from a non-compressible vessel, stroke or airway compression.
+- B (True) – Other features are sudden dyspnoea, a mill-wheel murmur and arrest; roughly 200–300 mL may be fatal, less if paradoxical through a patent foramen ovale.
+- C (True) – The Durant manoeuvre traps air at the right ventricular apex; aspirate through a catheter in the right atrium and consider hyperbaric oxygen for cerebral arterial gas embolism.
+- D (True) – Confirming the wire in short and long axis is the decisive safety step; insert and remove catheters head-down and during expiration.
+
+**Ref:** Lamperti M, et al. PERSEUS. *Eur J Anaesthesiol* 2020;37:344–376.
+
+Review: [W29/D1](#W29-D1)
+
+</details>
+
+**21.** An arterial line trace in a ventilated patient shows a blunted waveform with no oscillation after a fast flush. The transducer is correctly levelled. Which interpretation is correct?
+
+- A. Systolic and mean pressures are both falsely high
+- B. The system is underdamped: systolic pressure is over-read and MAP is unreliable
+- C. The MAP will be falsely low by about 7.5 mmHg for every 10 cm of error
+- D. The trace is optimally damped and needs no action
+- E. The system is overdamped: systolic pressure is under-read and diastolic over-read, while MAP remains approximately accurate
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** An optimally damped system shows 1–2 oscillations after the fast flush. Absence of oscillation with a blunted trace indicates overdamping from air bubbles, clot, kinks, compliant tubing or a low flush-bag pressure. Overdamping lowers the measured systolic and raises the measured diastolic pressure, while the mean is relatively preserved – which is why MAP is the most robust number in a damped system.
+
+**Why not the others:**
+- A – Overdamping lowers, not raises, the systolic value.
+- B – Underdamping (resonance) produces overshoot with extra oscillations.
+- C – The 0.75 mmHg per cm rule applies to levelling errors, not damping; the transducer is correctly placed.
+- D – A blunted trace without oscillations is abnormal and should be corrected.
+
+**Ref:** Scheer B, et al. *Crit Care* 2002;6:199–204.
+
+Review: [W29/D1](#W29-D1)
+
+</details>
+
+**22.** During an ultrasound-guided internal jugular attempt in a coagulopathic patient, a needle puncture of the carotid artery occurs before any dilation. What is the most appropriate immediate action?
+
+- A. Withdraw the needle and apply direct compression, then reassess the anatomy
+- B. Leave the needle in place and call vascular surgery
+- C. Pass the guidewire to tamponade the puncture
+- D. Proceed on the other side immediately without re-scanning
+- E. Transfuse platelets to above 50 × 10⁹/L before any further attempt
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** A needle-only arterial puncture is managed by withdrawal and compression, then re-scanning; the serious lesion is dilation or cannulation of a large artery with a large-bore device, which must be left in place for surgical or endovascular removal.
+
+**Why not the others:**
+- B – Reserved for a dilated or cannulated artery.
+- C – Passing a wire converts a needle injury into a tract that may then be dilated.
+- D – Re-scanning and reassessment, including exclusion of a haematoma compressing the airway, come first.
+- E – AABB/ICTMG 2025 suggests platelet transfusion for a compressible-site catheter only below 10 × 10⁹/L; ultrasound-guided access at a compressible site is low-risk despite abnormal tests.
+
+**Ref:** Metcalf RA, et al. *JAMA* 2025; Lamperti M, et al. *Eur J Anaesthesiol* 2020;37:344–376.
+
+Review: [W29/D1](#W29-D1)
+
+</details>
+
+**23.** A 64-year-old man on furosemide has a unilateral pleural effusion. Regarding pleural fluid analysis:
+
+- A. Light's criteria classify the fluid as an exudate if the pleural-to-serum protein ratio exceeds 0.5. — T / F
+- B. Light's criteria may misclassify a transudate as an exudate in patients on diuretics, and a serum-to-pleural albumin gradient above 12 g/L then indicates a transudate. — T / F
+- C. A pleural fluid pH below 7.2 in suspected pleural infection is an indication for drainage. — T / F
+- D. A pleural fluid haematocrit above 25 % of the blood haematocrit defines a haemothorax. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Any one of protein ratio > 0.5, LDH ratio > 0.6, or pleural LDH above two-thirds of the upper normal serum limit indicates an exudate.
+- B (True) – About a quarter of transudates on diuretics are misclassified; the albumin gradient corrects this.
+- C (True) – Along with frank pus or a positive Gram stain or culture; measure pH on a blood-gas analyser without air or lidocaine contamination.
+- D (False) – The threshold is above 50 % of the blood haematocrit; thoracotomy is indicated for more than 1,500 mL immediately or more than 200 mL/h for 2–4 h in trauma.
+
+**Ref:** Roberts ME, et al. BTS pleural disease. *Thorax* 2023;78(Suppl 3):s1–s42.
+
+Review: [W29/D2](#W29-D2)
+
+</details>
+
+**24.** All of the following are correct for intercostal drain insertion in the ICU EXCEPT:
+
+- A. The safe triangle is bounded by latissimus dorsi, pectoralis major and a line above the level of the nipple
+- B. The needle and dilator should pass just above the upper border of the rib
+- C. A bubbling drain should be clamped before transfer to limit air leak
+- D. Ultrasound guidance is recommended for all pleural procedures performed for fluid
+- E. Drainage of a large chronic effusion should be limited to about 1–1.5 L at a time
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** A bubbling drain indicates an ongoing air leak; clamping it can produce a tension pneumothorax. Drains are never clamped while bubbling, and a trocar is never used for insertion.
+
+**Why not the others:**
+- A – This describes the safe triangle, with the fifth intercostal space as the lower limit to avoid liver and spleen.
+- B – The neurovascular bundle lies in the subcostal groove, so the tract runs over the upper border of the rib below.
+- D – BTS 2023 recommends ultrasound for all fluid procedures, marking immediately beforehand in the same position.
+- E – Limiting the volume reduces the risk of re-expansion pulmonary oedema; stop for chest discomfort, cough or vasovagal symptoms.
+
+**Ref:** Roberts ME, et al. BTS pleural disease. *Thorax* 2023;78(Suppl 3):s1–s42.
+
+Review: [W29/D2](#W29-D2)
+
+</details>
+
+**25.** A 58-year-old man has sudden chest pain, hypotension and a raised JVP. Echocardiography shows a pericardial effusion with right ventricular diastolic collapse, and CT shows a type A aortic dissection. What is the most appropriate management of the tamponade?
+
+- A. Echo-guided subxiphoid pericardiocentesis, draining to below 30 mL/day
+- B. Fluid restriction and vasodilators to reduce aortic wall stress before drainage
+- C. Needle pericardiocentesis only if systolic pressure falls below 80 mmHg
+- D. Intubation and positive-pressure ventilation to secure the airway before transfer
+- E. Immediate transfer for surgical repair with drainage in theatre
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Pericardiocentesis is contraindicated in tamponade complicating type A dissection (ESC class III), because decompression can promote extension and rupture. Surgical drainage with definitive repair is the treatment, as it also is for ventricular free-wall rupture, traumatic haemopericardium and post-cardiac-surgery clot.
+
+**Why not the others:**
+- A – Needle drainage is appropriate for most other causes, but not here.
+- B – Hypovolaemia and vasodilators worsen tamponade physiology; a modest fluid bolus is preferred while awaiting surgery.
+- C – Delay does not make needle drainage safe in dissection.
+- D – Positive-pressure ventilation reduces venous return and can precipitate arrest; avoid it before drainage where possible.
+
+**Ref:** Adler Y, et al. ESC pericardial disease. *Eur Heart J* 2015;36:2921–2964; Schulz-Menger J, et al. ESC 2025. *Eur Heart J* 2025;46:3952–4041.
+
+Review: [W29/D2](#W29-D2)
+
+</details>
+
+**26.** Regarding paracentesis and lumbar puncture in critically ill patients:
+
+- A. After removal of 7 L of ascites, 20 % albumin should be given at about 8 g per litre removed. — T / F
+- B. Routine fresh-frozen plasma or platelets before paracentesis are recommended when the INR exceeds 1.5. — T / F
+- C. CT of the head before lumbar puncture in suspected bacterial meningitis is indicated for focal neurological deficit, new seizures, GCS below 10 or severe immunocompromise. — T / F
+- D. Pencil-point atraumatic needles halve the rate of post-dural-puncture headache, and bed rest afterwards gives additional protection. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Albumin after large-volume paracentesis (above 5 L) prevents post-paracentesis circulatory dysfunction with renal impairment and hyponatraemia.
+- B (False) – EASL does not recommend routine correction; coagulopathy is not a contraindication and bleeding occurs in under 1 %.
+- C (True) – ESCMID 2016; imaging must never delay antibiotics and dexamethasone after blood cultures.
+- D (False) – Atraumatic needles reduce headache from about 11.0 to 4.2 %, but bed rest and fluids afterwards do not prevent it.
+
+**Ref:** EASL. *J Hepatol* 2018;69:406–460; van de Beek D, et al. *Clin Microbiol Infect* 2016;22(Suppl 3):S37–S62; Nath S, et al. *Lancet* 2018;391:1197–1204.
+
+Review: [W29/D2](#W29-D2)
+
+</details>
+
+**27.** A ventilated patient with right lower lobe collapse is to undergo therapeutic bronchoscopy with a scope of 5.7 mm outer diameter. The current tracheal tube has an internal diameter of 7.0 mm. What is the most appropriate preparation?
+
+- A. Proceed with volume-controlled ventilation, FiO₂ 1.0 and a raised pressure alarm, accepting high airway pressures
+- B. Increase set PEEP to compensate for the loss of lung volume during suction
+- C. Switch to pressure-controlled ventilation to guarantee the tidal volume
+- D. Exchange for a tube of at least 8.0 mm internal diameter, or use a thinner scope
+- E. Perform the procedure on high-flow nasal oxygen after extubation
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** The working rule is that the tube's internal diameter should exceed the scope's outer diameter by at least 2 mm; with a 7.0 mm tube a 5.7 mm scope occupies too much of the lumen, producing very high peak pressures, reduced delivered tidal volume, gas trapping with intrinsic PEEP, hypoxaemia and hypercapnia. Either upsize the tube or use a paediatric or slim scope.
+
+**Why not the others:**
+- A – FiO₂ 1.0 and volume control are correct in principle, but not with an undersized tube.
+- B – Auto-PEEP rises during bronchoscopy, so set PEEP is often reduced rather than increased.
+- C – Pressure control guarantees pressure, not volume, and delivered volume falls further as resistance rises.
+- E – Extubating a ventilated patient with lobar collapse to perform bronchoscopy is unsafe.
+
+**Ref:** Du Rand IA, et al. BTS bronchoscopy. *Thorax* 2013;68(Suppl 1):i1–i44.
+
+Review: [W29/D3](#W29-D3)
+
+</details>
+
+**28.** Regarding bronchoalveolar lavage in the ICU:
+
+- A. A quantitative culture threshold of 10⁴ CFU/mL is used for BAL, with 10³ CFU/mL for a protected specimen brush. — T / F
+- B. In the Canadian trial of diagnostic techniques for ventilator-associated pneumonia, BAL with quantitative culture gave no mortality advantage over endotracheal aspirate with non-quantitative culture. — T / F
+- C. A BAL galactomannan of 1.0 or more is accepted as a mycological criterion for probable invasive aspergillosis. — T / F
+- D. Sequentially bloodier aliquots suggest diffuse alveolar haemorrhage. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Endotracheal aspirate thresholds are 10⁵–10⁶ CFU/mL; thresholds fall if antibiotics have already started.
+- B (True) – 28-day mortality was 18.9 vs 18.4 % with no difference in antibiotic-free days; ERS/ESICM 2017 accepts either approach but prefers distal quantitative or semi-quantitative sampling to limit antibiotic exposure, and sampling must not delay antibiotics in septic shock.
+- C (True) – EORTC/MSGERC 2020; serum thresholds are 1.0 alone, or 0.7 with BAL 0.8.
+- D (True) – Haemosiderin-laden macrophages above 20 % support it; eosinophils above 25 % indicate acute eosinophilic pneumonia.
+
+**Ref:** Canadian Critical Care Trials Group. *N Engl J Med* 2006;355:2619–2630; Donnelly JP, et al. *Clin Infect Dis* 2020;71:1367–1376.
+
+Review: [W29/D3](#W29-D3)
+
+</details>
+
+**29.** A 48-year-old woman with facial trauma cannot be intubated after three attempts plus one by a consultant, a second-generation supraglottic airway fails and two-person facemask ventilation does not oxygenate. SpO₂ is 72 %. What is the most appropriate next step?
+
+- A. A fifth intubation attempt with a hyperangulated videolaryngoscope
+- B. Sugammadex 16 mg/kg to restore spontaneous ventilation
+- C. Declare cannot-intubate-cannot-oxygenate, ensure full neuromuscular blockade and perform scalpel–bougie–tube cricothyroidotomy
+- D. Cannula cricothyroidotomy with high-pressure jet ventilation
+- E. Awaken the patient and plan an elective awake fibre-optic intubation
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** This is Plan D of the DAS algorithm. Declare the emergency, confirm full paralysis, then perform a transverse stab incision through the cricothyroid membrane with a size 10 blade, rotate the blade with the sharp edge caudally, railroad a bougie and then a cuffed 6.0 mm tube, and confirm with waveform capnography. If the membrane is impalpable, make an 8–10 cm vertical midline skin incision first.
+
+**Why not the others:**
+- A – Plan A allows a maximum of three attempts plus one by a more experienced operator.
+- B – Reversal does not restore ventilation when hypnotics, opioids and airway obstruction persist.
+- D – Cannula techniques have high failure and barotrauma rates and are not the first choice.
+- E – In the critically ill, waking the patient is rarely an option and desaturation is already critical.
+
+**Ref:** Ahmad I, et al. DAS 2025. *Br J Anaesth* 2026;136:283–307; Higgs A, et al. *Br J Anaesth* 2018;120:323–352.
+
+Review: [W29/D3](#W29-D3)
+
+</details>
+
+**30.** A 70-year-old man with hypoxaemic respiratory failure requires intubation in the ICU. Which measure is LEAST supported by current trial evidence?
+
+- A. A routine 500 mL crystalloid bolus before induction to prevent cardiovascular collapse
+- B. Preoxygenation with non-invasive ventilation rather than a facemask
+- C. Bag-mask ventilation between induction and laryngoscopy
+- D. Videolaryngoscopy as the first-line device
+- E. Confirmation of tube position with waveform capnography
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** PREPARE II (JAMA 2022) found that a routine fluid bolus before intubation did not prevent cardiovascular collapse; haemodynamic preparation should instead be individualised, with vasopressors ready or running and reduced induction doses.
+
+**Why not the others:**
+- B – PREOXI (n = 1,301) reduced hypoxaemia below 85 % from 18.5 to 9.1 % with no excess aspiration.
+- C – PREVENT halved severe hypoxaemia (10.9 vs 22.8 %) without more aspiration.
+- D – DEVICE (n = 1,417) raised first-attempt success from 70.8 to 85.1 %, and DAS 2025 makes videolaryngoscopy first-line.
+- E – Capnography is mandatory for every intubation; a low but present trace is expected during CPR.
+
+**Ref:** Gibbs KW, et al. PREOXI. *N Engl J Med* 2024;390:2165–2177; Prekker ME, et al. DEVICE. *N Engl J Med* 2023;389:418–429.
+
+Review: [W29/D3](#W29-D3)
+
+</details>
+
+**31.** A 66-year-old ventilated patient desaturates suddenly and lung ultrasound is performed anteriorly. Regarding the findings:
+
+- A. The presence of a lung pulse at the scanned point argues against pneumothorax there. — T / F
+- B. B-lines are vertical artefacts arising from the pleural line that erase A-lines and move with lung sliding. — T / F
+- C. A lung point has a specificity of about 100 % for pneumothorax but is absent when the lung is completely collapsed. — T / F
+- D. Absent lung sliding alone is specific for pneumothorax in a ventilated patient. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Transmitted cardiac pulsation proves the pleural layers are in contact; any B-line also excludes pneumothorax at that spot.
+- B (True) – Three or more per intercostal space define interstitial syndrome; isolated basal B-lines are normal.
+- C (True) – The alternation of sliding and non-sliding marks the edge of the air collection, which is why it disappears in a complete pneumothorax.
+- D (False) – Sliding is lost in one-lung intubation, apnoea, pleurodesis, ARDS and bullae; it is sensitive but not specific. Ultrasound sensitivity for pneumothorax is about 91 % versus roughly 50 % for supine radiography.
+
+**Ref:** Volpicelli G, et al. *Intensive Care Med* 2012;38:577–591; Alrajhi K, et al. *Chest* 2012;141:703–708.
+
+Review: [W29/D4](#W29-D4)
+
+</details>
+
+**32.** A 71-year-old woman presents with acute breathlessness and shock. Lung ultrasound shows anterior lung sliding with A-lines bilaterally and no posterolateral abnormality; two-point compression ultrasound shows a non-compressible common femoral vein. Which BLUE-protocol interpretation is correct?
+
+- A. B-profile, indicating cardiogenic pulmonary oedema
+- B. A-profile with deep vein thrombosis, indicating pulmonary embolism
+- C. A′-profile, indicating pneumothorax
+- D. A-profile without thrombosis, indicating a COPD or asthma exacerbation
+- E. C-profile, indicating pneumonia
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** A normal anterior lung surface with A-lines plus a proximal venous thrombosis is the A-profile with DVT, which had a sensitivity of 81 % and specificity of 99 % for pulmonary embolism in the original 260-patient series. With shock, a proximal thrombosis plus right ventricular dilatation supports immediate reperfusion when CT pulmonary angiography is not feasible.
+
+**Why not the others:**
+- A – The B-profile requires diffuse bilateral anterior B-lines with preserved sliding.
+- C – The A′-profile requires abolished sliding with A-lines, ideally with a lung point.
+- D – The "nude" profile requires no thrombosis and no posterolateral findings.
+- E – The C-profile means anterior consolidation.
+
+**Ref:** Lichtenstein DA, Mezière GA. BLUE protocol. *Chest* 2008;134:117–125.
+
+Review: [W29/D4](#W29-D4)
+
+</details>
+
+**33.** A 24-year-old man arrives after a road traffic collision with a systolic pressure of 85 mmHg. Extended FAST is negative in all windows. Which conclusion is LEAST appropriate?
+
+- A. CT should be performed if he becomes haemodynamically stable
+- B. Retroperitoneal and hollow viscus injuries may be missed by this examination
+- C. Pelvic fracture bleeding and long-bone or external haemorrhage should be sought
+- D. Repeating the examination after further resuscitation may be informative
+- E. Intra-abdominal injury has effectively been excluded
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Pooled sensitivity of FAST in blunt thoracoabdominal trauma is about 74 % with specificity around 96 %, so a positive scan is useful but a negative scan does not exclude injury. It detects free fluid from roughly 200 mL, best in Morison's pouch, and misses retroperitoneal, hollow viscus, diaphragmatic and solid-organ injury without haemoperitoneum.
+
+**Why not the others:**
+- A – ATLS logic: unstable with a positive scan goes to laparotomy; stable patients go to CT.
+- B – These are the classic blind spots.
+- C – With instability and a negative scan, the bleeding source must be sought elsewhere.
+- D – Serial examination increases yield as fluid accumulates.
+
+**Ref:** Stengel D, et al. *Cochrane Database Syst Rev* 2018;12:CD012669.
+
+Review: [W29/D4](#W29-D4)
+
+</details>
+
+**34.** Regarding devices on the ICU chest radiograph:
+
+- A. The tracheal tube tip should lie 5 ± 2 cm above the carina, and neck flexion moves the tip caudally by about 2 cm. — T / F
+- B. A nasogastric tube is correctly placed when it follows the oesophagus, bisects the carina and lies at least 10 cm beyond the oesophagogastric junction. — T / F
+- C. The radiopaque tip of an intra-aortic balloon pump should lie at the level of the diaphragm. — T / F
+- D. A pulmonary artery catheter tip should normally sit in a distal segmental branch to allow reliable wedge tracing. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – "The tube follows the chin": extension moves it up by a similar amount, and right main bronchus intubation causes left lung collapse.
+- B (True) – Radiography is the reference standard when the aspirate pH is above 5.5 or no aspirate is obtained.
+- C (False) – The tip should lie 2–3 cm below the top of the aortic arch, just below the aortic knob; too low a position threatens renal and mesenteric perfusion.
+- D (False) – The tip belongs within about 2 cm of the hilum in a proximal pulmonary artery; distal migration risks infarction and arterial rupture.
+
+**Ref:** Godoy MCB, et al. Chest radiography in the ICU. *Clin Radiol* 2012;67:1–13; Higgs A, et al. *Br J Anaesth* 2018;120:323–352.
+
+Review: [W29/D5](#W29-D5)
+
+</details>
+
+**35.** A 62-year-old man with chest pain has an ECG showing up-sloping ST depression with tall, symmetrical T waves in V1–V6 and no ST elevation. He is pain-free but hypotensive. What does this pattern most likely indicate?
+
+- A. Pericarditis with early repolarisation
+- B. Left main or three-vessel disease
+- C. Posterior myocardial infarction requiring leads V7–V9
+- D. Proximal left anterior descending occlusion requiring an immediate reperfusion strategy
+- E. Takotsubo syndrome
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** These are de Winter T waves, a recognised STEMI equivalent caused by proximal LAD occlusion. They do not meet conventional ST-elevation thresholds, so the pattern must be recognised to avoid delaying reperfusion.
+
+**Why not the others:**
+- A – Pericarditis gives diffuse concave ST elevation with PR depression and no reciprocal change.
+- B – Left main or three-vessel disease gives widespread ST depression in eight or more leads with ST elevation in aVR.
+- C – Posterior infarction gives ST depression in V1–V3 with tall R waves, and elevation of at least 0.5 mm in V7–V9.
+- E – Takotsubo typically shows ST elevation or deep T inversion with QT prolongation and apical ballooning.
+
+**EDIC trap:** STEMI thresholds in V2–V3 are ≥ 2.5 mm in men under 40, ≥ 2 mm in men 40 or over and ≥ 1.5 mm in women; equivalents bypass these numbers.
+
+**Ref:** Byrne RA, et al. ESC ACS. *Eur Heart J* 2023;44:3720–3826.
+
+Review: [W29/D5](#W29-D5)
+
+</details>
+
+**36.** Regarding electrolyte and drug effects on the ECG:
+
+- A. Hypercalcaemia prolongs the QT interval, whereas hypocalcaemia shortens it. — T / F
+- B. Tricyclic antidepressant toxicity typically gives a QRS above 100 ms with a terminal R wave in aVR above 3 mm, treated with intravenous sodium bicarbonate. — T / F
+- C. Hypokalaemia produces peaked T waves with loss of the P wave. — T / F
+- D. In torsades de pointes, magnesium sulfate 2 g intravenously is given only if the serum magnesium is low. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – F, D – F.**
+
+- A (False) – It is the reverse: hypercalcaemia shortens the QT and hypocalcaemia lengthens it through ST-segment prolongation.
+- B (True) – Sodium-channel blockade widens the QRS and shifts the terminal axis rightwards; bicarbonate is given once the QRS exceeds 100 ms.
+- C (False) – Those are features of hyperkalaemia; hypokalaemia causes ST depression, flat T waves and prominent U waves with an apparently long QT.
+- D (False) – Magnesium 2 g is given regardless of the measured level, with potassium kept above 4.5 mmol/L, withdrawal of QT-prolonging drugs, and rate support for bradycardia-dependent cases.
+
+**Ref:** Zeppenfeld K, et al. ESC ventricular arrhythmias. *Eur Heart J* 2022;43:3997–4126.
+
+Review: [W29/D5](#W29-D5)
+
+</details>
+
+**37.** A 54-year-old man is found collapsed outdoors in winter. He is in ventricular fibrillation; the oesophageal temperature is 26 °C. Three shocks have been delivered without success and mechanical CPR is running. According to ERC 2025, what is the most appropriate drug and defibrillation plan?
+
+- A. Continue shocks every 2 min and give adrenaline 1 mg every 3–5 min
+- B. Withhold further shocks until the core temperature exceeds 30 °C, and give no adrenaline until then
+- C. Give adrenaline 1 mg every 6–10 min now and shock every 2 min
+- D. Give amiodarone 300 mg and adrenaline 1 mg immediately, then shock at 4-min intervals
+- E. Stop resuscitation, as a core temperature below 28 °C with refractory VF is incompatible with survival
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Below 30 °C the hypothermic heart responds poorly to shocks and drugs accumulate because metabolism is slowed. Up to three shocks are given; if VF persists, further attempts are deferred until the core temperature is above 30 °C. Adrenaline is withheld below 30 °C, then given at doubled intervals of 6–10 min between 30 and 35 °C, with standard ALS above 35 °C.
+
+**Why not the others:**
+- A and C – These are the normothermic or 30–35 °C regimens.
+- D – A single 300 mg amiodarone loading dose may be given for a shockable rhythm, but adrenaline is still withheld and shocks deferred.
+- E – Cold lowers cerebral oxygen consumption by about 6–7 % per degree, so full recovery after prolonged CPR is possible; transfer to an extracorporeal life support centre with mechanical CPR is indicated.
+
+**Ref:** Lott C, et al. ERC 2025 special circumstances. *Resuscitation* 2025;215:110753.
+
+Review: [W30/D1](#W30-D1)
+
+</details>
+
+**38.** Regarding accidental hypothermia:
+
+- A. Shivering usually ceases at about 30–32 °C, so its absence does not indicate mild hypothermia. — T / F
+- B. In an intubated patient the reference site for core temperature is a probe in the lower third of the oesophagus. — T / F
+- C. Coagulation tests are warmed to 37 °C in the laboratory, so they may appear normal despite clinically important cold coagulopathy. — T / F
+- D. Hypothermic patients are typically fluid-overloaded, so fluid restriction is advised during rewarming. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Shivering also stops earlier with exhaustion, alcohol, sedatives or hypoglycaemia; staging uses consciousness and shivering (Swiss system, revised by Musi 2021).
+- B (True) – An epitympanic probe with an insulated canal is preferred when the patient is not intubated; rectal and bladder temperatures lag during rapid change.
+- C (True) – Bleeding from cold coagulopathy is treated by rewarming rather than by products alone.
+- D (False) – Cold diuresis and central volume redistribution make them hypovolaemic, and vasodilatation during rewarming unmasks this; warmed isotonic fluid (38–42 °C) is needed.
+
+**Ref:** Paal P, et al. *Int J Environ Res Public Health* 2022;19:501; Musi ME, et al. *Resuscitation* 2021;162:182–187.
+
+Review: [W30/D1](#W30-D1)
+
+</details>
+
+**39.** A 23-year-old woman is rescued from an avalanche after 80 min of burial. She is in asystole with an obstructed airway reported by rescuers; the core temperature is 25 °C and serum potassium is 9.4 mmol/L. Which decision is best supported?
+
+- A. Transfer for extracorporeal rewarming, because nobody is dead until warm and dead
+- B. Continue CPR for 6 h before any decision
+- C. Resuscitation may reasonably be stopped, since asphyxia preceded cooling and the potassium is above the avalanche threshold
+- D. Rewarm with peritoneal lavage locally and reassess at 32 °C
+- E. Calculate the HOPE score, which will support extracorporeal life support in this scenario
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The exceptions to "nobody is dead until warm and dead" include avalanche burial longer than about 60 min with an obstructed airway, which indicates asphyxia before cooling. Avalanche algorithms use a potassium threshold above 7 mmol/L, since a high value reflects cell death from asphyxia; this patient's potassium of 9.4 mmol/L is well above it.
+
+**Why not the others:**
+- A – The adage has defined exceptions, of which this is one.
+- B and D – Prolonged resuscitation or local rewarming is appropriate only for patients who are candidates for recovery.
+- E – HOPE incorporates asphyxia, potassium, core temperature, CPR duration, age and sex; with asphyxia and this potassium, the predicted survival would be far below the 10 % threshold that supports extracorporeal rewarming.
+
+**Ref:** Pasquier M, et al. HOPE score. *Resuscitation* 2018;126:58–64; Lott C, et al. ERC 2025. *Resuscitation* 2025;215:110753.
+
+Review: [W30/D1](#W30-D1)
+
+</details>
+
+**40.** A 20-year-old soldier collapses during a march. He is confused, sweating, and the rectal temperature is 41.4 °C. What is the single most important immediate intervention?
+
+- A. Paracetamol 1 g intravenously and cold intravenous fluids
+- B. Whole-body cold-water immersion, stopping at about 38.5–39 °C
+- C. Dantrolene 2.5 mg/kg
+- D. Evaporative cooling during immediate transfer to hospital
+- E. Ice packs to the neck, axillae and groin with a cooling blanket
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** This is exertional heat stroke, defined by a core temperature above 40 °C with CNS dysfunction. Tissue injury depends on temperature and duration, so cooling speed is the strongest modifiable factor. Cold-water immersion achieves about 0.15–0.35 °C/min and is the preferred method (WMS 2024); cooling to below 39 °C within about 30 min of collapse is associated with near-complete survival. Stop at 38.5–39 °C to avoid overshoot, and treat shivering with benzodiazepines.
+
+**Why not the others:**
+- A – The hypothalamic set point is normal, so antipyretics do not work and may harm the liver or kidneys.
+- C – Dantrolene has no proven benefit in heat stroke.
+- D – "Cool first, transport second" applies when immersion is available; evaporative cooling is far slower (0.03–0.1 °C/min).
+- E – Ice packs are slower still and are a fallback.
+
+**Ref:** Lipman GS, et al. WMS heat illness 2024. *Wilderness Environ Med* 2024;35(1 Suppl):112S–127S; Epstein Y, Yanovich R. *N Engl J Med* 2019;380:2449–2459.
+
+Review: [W30/D2](#W30-D2)
+
+</details>
+
+**41.** A patient develops a rising end-tidal CO₂, tachycardia, masseter spasm and generalised rigidity during anaesthesia with sevoflurane and suxamethonium. Regarding this condition:
+
+- A. Dantrolene 2.5 mg/kg is given as a bolus and repeated at 1 mg/kg until the signs resolve. — T / F
+- B. Hyperthermia is usually the earliest sign, preceding any change in end-tidal CO₂. — T / F
+- C. Propofol, opioids and non-depolarising relaxants are safe to continue or substitute. — T / F
+- D. Calcium channel blockers are the agents of choice for associated arrhythmias. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Dantrolene blocks calcium release through RYR1; cumulative doses up to 10 mg/kg may be needed, with activated charcoal filters in the circuit and high fresh-gas flow.
+- B (False) – An unexplained rise in end-tidal CO₂ despite increased minute ventilation is usually first; hyperthermia is a late sign.
+- C (True) – These are not triggers, so conversion to total intravenous anaesthesia is appropriate; ketamine and nitrous oxide are also safe.
+- D (False) – Calcium channel blockers with dantrolene risk hyperkalaemia and cardiovascular collapse; treat hyperkalaemia and acidosis directly and observe in the ICU for at least 24 h because recrudescence occurs in up to about 20 %.
+
+**Ref:** Glahn KPE, et al. EMHG. *Br J Anaesth* 2020;125:133–140.
+
+Review: [W30/D2](#W30-D2)
+
+</details>
+
+**42.** A 34-year-old woman on venlafaxine is given linezolid. Six hours later she is agitated and diaphoretic with a temperature of 39.2 °C, mydriasis, hyperactive bowel sounds and sustained ocular and lower-limb clonus. Which management is most appropriate?
+
+- A. Bromocriptine and dantrolene
+- B. Suxamethonium-facilitated intubation with surface cooling
+- C. Physostigmine and active external cooling
+- D. Paracetamol with physical restraint until the agitation settles
+- E. Benzodiazepines, stop the serotonergic drugs, and cyproheptadine enterally
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Hunter criteria are met (clonus with agitation and diaphoresis) within hours of adding a monoamine oxidase inhibitor – linezolid – to an SNRI. Management is withdrawal of the serotonergic agents, benzodiazepines for agitation and muscle activity, and cyproheptadine 12 mg then 2 mg every 2 h by mouth or nasogastric tube. If the temperature exceeds 41 °C, sedation with intubation and non-depolarising paralysis is used, because the heat comes from muscle activity.
+
+**Why not the others:**
+- A – Bromocriptine is serotonergic and is used in neuroleptic malignant syndrome; dantrolene has no benefit here.
+- B – Suxamethonium should be avoided because of hyperkalaemia from rhabdomyolysis.
+- C – Physostigmine is for selected anticholinergic toxicity, which gives dry skin and ileus rather than diarrhoea and sweating.
+- D – Antipyretics are ineffective, and isometric contraction against restraints raises temperature further.
+
+**Ref:** Dunkley EJC, et al. *QJM* 2003;96:635–642; Boyer EW, Shannon M. *N Engl J Med* 2005;352:1112–1120.
+
+Review: [W30/D2](#W30-D2)
+
+</details>
+
+**43.** A 46-year-old man started on haloperidol 10 days ago is admitted with a temperature of 39.8 °C, lead-pipe rigidity, confusion, labile blood pressure and a creatine kinase of 9,000 U/L. All of the following features fit this diagnosis EXCEPT:
+
+- A. Onset evolving over days rather than hours
+- B. Bradyreflexia without clonus
+- C. Dopamine D₂ blockade as the underlying mechanism
+- D. Prominent mydriasis with diarrhoea and hyperactive bowel sounds
+- E. Treatment with drug withdrawal, benzodiazepines and bromocriptine
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Mydriasis with hyperactive bowel sounds and diarrhoea belongs to serotonin toxicity. Neuroleptic malignant syndrome gives normal pupils and normal or reduced bowel activity.
+
+**Why not the others:**
+- A – Slow evolution over days, usually within 2 weeks of starting or increasing a drug, is characteristic.
+- B – Hyporeflexia with lead-pipe rigidity contrasts with the clonus and hyperreflexia of serotonin toxicity.
+- C – D₂ blockade in the hypothalamus and basal ganglia, or abrupt withdrawal of dopaminergic therapy, is the mechanism.
+- E – Supportive care, cooling, benzodiazepines, bromocriptine and dantrolene are used, with electroconvulsive therapy for refractory cases; mortality is about 5–10 %.
+
+**Ref:** Gurrera RJ, et al. *J Clin Psychiatry* 2011;72:1222–1228.
+
+Review: [W30/D2](#W30-D2)
+
+</details>
+
+**44.** Regarding drowning:
+
+- A. Cardiac arrest in drowning is predominantly hypoxic, so ventilation takes priority and five initial rescue breaths precede chest compressions. — T / F
+- B. Routine cervical spine immobilisation is recommended for all drowning victims because of the high incidence of spinal injury. — T / F
+- C. Aspiration of fresh water rather than salt water usually produces clinically important hyponatraemia requiring specific correction. — T / F
+- D. Victims who are asymptomatic with normal auscultation, oxygen saturation and mental state may be discharged after about 6–8 h of observation. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – Oxygen is given where available, then 30:2 compressions; abdominal thrusts or postural drainage to remove water must not be attempted.
+- B (False) – Spinal injury occurs in under 0.5 % and is almost confined to diving, water slides, surfing or obvious trauma; immobilisation must not delay removal and ventilation.
+- C (False) – The aspirated volume is usually under 4 mL/kg, too small for clinically relevant electrolyte or volume differences; management is identical.
+- D (True) – Late deterioration almost always declares itself within this window.
+
+**Ref:** Szpilman D, et al. *N Engl J Med* 2012;366:2102–2110; Lott C, et al. ERC 2025. *Resuscitation* 2025;215:110753.
+
+Review: [W30/D3](#W30-D3)
+
+</details>
+
+**45.** A 28-year-old man rescued from a lake is breathing spontaneously but confused, with crackles throughout both lungs, frothy sputum, SpO₂ 86 % on a reservoir mask and a blood pressure of 85/50 mmHg. Which description and management pair is correct?
+
+- A. Szpilman grade 2 – oxygen by mask and observation for 6–24 h
+- B. Szpilman grade 3 – high-flow oxygen with CPAP and ICU admission
+- C. Szpilman grade 4 – intubation with PEEP, fluids and vasopressors in the ICU
+- D. Szpilman grade 5 – ventilation for isolated respiratory arrest
+- E. Szpilman grade 6 – CPR followed by post-arrest care
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Acute pulmonary oedema with hypotension is grade 4, with a reported mortality of about 19 %; management is intubation with PEEP to recruit surfactant-depleted alveoli, fluid resuscitation and vasopressors, with ARDS-style ventilation at 6 mL/kg predicted body weight.
+
+**Why not the others:**
+- A – Grade 2 is crackles in some fields without oedema.
+- B – Grade 3 is pulmonary oedema with a normal blood pressure, where CPAP or non-invasive ventilation may suffice.
+- D and E – He is neither in respiratory arrest nor in cardiac arrest.
+
+**EDIC trap:** Prophylactic antibiotics, steroids and surfactant are not recommended; pneumonia occurs in about 12 % of ventilated patients and is treated when it declares itself.
+
+**Ref:** Szpilman D. *Chest* 1997;112:660–665; Szpilman D, Morgan PJ. *Chest* 2021;159:1473–1483.
+
+Review: [W30/D3](#W30-D3)
+
+</details>
+
+**46.** Ten minutes after induction of anaesthesia with co-amoxiclav given at induction, a 61-year-old woman becomes profoundly hypotensive with high airway pressures and a falling end-tidal CO₂. There is no rash. What is the most appropriate immediate drug treatment?
+
+- A. Adrenaline 0.5 mg intramuscularly into the anterolateral thigh
+- B. Adrenaline 1 mg intravenously
+- C. Chlorphenamine 10 mg and hydrocortisone 200 mg intravenously
+- D. Salbutamol nebuliser and magnesium 2 g intravenously
+- E. Noradrenaline infusion titrated to a MAP above 65 mmHg
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Adrenaline is the only first-line drug and has no absolute contraindication in anaphylaxis. The adult intramuscular dose is 0.5 mg into the anterolateral thigh, repeated after 5 min if there is no improvement; in an anaesthetised patient with monitoring and expertise, titrated intravenous boluses of 20–50 µg are an accepted alternative. Absent skin signs are common in perioperative cases, and hypotension was the commonest presenting feature in NAP6.
+
+**Why not the others:**
+- B – 1 mg intravenously in a patient with a pulse risks severe hypertension, arrhythmia and myocardial ischaemia; that dose belongs to cardiac arrest.
+- C – Antihistamines relieve skin symptoms only, and steroids are no longer part of the emergency algorithm.
+- D – Bronchodilators and magnesium come after adrenaline.
+- E – A second vasopressor is added only once adrenaline and fluids have been given.
+
+**Ref:** Resuscitation Council UK. Emergency treatment of anaphylaxis, 2021; Harper NJN, et al. NAP6. *Br J Anaesth* 2018.
+
+Review: [W30/D4](#W30-D4)
+
+</details>
+
+**47.** Regarding investigation and follow-up after anaphylaxis:
+
+- A. Mast-cell tryptase should be sampled as soon as treatment allows, again at about 1–2 h after onset, and a baseline at 24 h or later. — T / F
+- B. A rise of more than 20 % plus 2 µg/L above baseline supports mast-cell activation, but a normal tryptase does not exclude anaphylaxis. — T / F
+- C. Corticosteroids given during the acute reaction prevent biphasic reactions, which occur in about 20 % of cases. — T / F
+- D. Patients should be discharged with two adrenaline auto-injectors, training and an allergy clinic referral. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – The peak sample should not be later than about 4 h; a raised baseline suggests mastocytosis or hereditary α-tryptasaemia.
+- B (True) – Normal values are common in food-triggered reactions.
+- C (False) – Biphasic reactions occur in roughly 4–5 % of cases, usually within 12 h, and steroids do not prevent them; observation is at least 6 h after resolution, or 12 h or more for severe reactions, those needing two or more doses of adrenaline, or other risk factors.
+- D (True) – Perioperative cases also need referral to a specialist anaesthetic allergy clinic to identify the culprit.
+
+**Ref:** Resuscitation Council UK 2021; Muraro A, et al. EAACI. *Allergy* 2022;77:357–377.
+
+Review: [W30/D4](#W30-D4)
+
+</details>
+
+**48.** A 70-year-old man on atenolol has anaphylaxis to a wasp sting. After two doses of intramuscular adrenaline, 1.5 L of crystalloid and a running adrenaline infusion, he remains hypotensive at 70/40 mmHg. Which additional treatment is most specifically indicated?
+
+- A. Glucagon 1–2 mg intravenously
+- B. Hydrocortisone 200 mg intravenously
+- C. Chlorphenamine 10 mg intravenously
+- D. Sugammadex 16 mg/kg
+- E. Icatibant
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Refractory anaphylaxis is defined as failure to improve after two appropriate doses of intramuscular adrenaline. In patients on β-blockers, glucagon 1–2 mg intravenously, repeated or as an infusion, bypasses the blocked β-receptor and is the specific adjunct; a second vasopressor such as noradrenaline or vasopressin may also be added, with extracorporeal support for truly refractory shock.
+
+**Why not the others:**
+- B and C – Steroids and antihistamines are not life-saving and do not treat shock.
+- D – Sugammadex is not a treatment for anaphylaxis, even when a neuromuscular blocker is the trigger.
+- E – Icatibant treats bradykinin-mediated angio-oedema, which has no urticaria and responds poorly to adrenaline.
+
+**Ref:** Resuscitation Council UK 2021; Muraro A, et al. EAACI. *Allergy* 2022;77:357–377.
+
+Review: [W30/D4](#W30-D4)
+
+</details>
+
+**49.** A 29-year-old electrician touched a domestic 230 V supply. He did not lose consciousness, has a small burn on one finger, a normal ECG and no cardiac history. Which action is LEAST appropriate?
+
+- A. Discharge after assessment without cardiac monitoring
+- B. Wound care and tetanus review
+- C. Admission for 24 h of continuous ECG monitoring
+- D. Advice to return if palpitations or chest pain develop
+- E. Examination for occult injury related to tetanic contraction
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** After low-voltage injury, patients who are asymptomatic with no loss of consciousness and a normal initial ECG have a very low risk of late arrhythmia; in a 480-patient cohort significant arrhythmias occurred on admission rather than later. Monitoring, usually for 24 h, is reserved for high-voltage injury, loss of consciousness, an abnormal initial ECG or arrhythmia, chest pain, cardiac disease or significant burns.
+
+**Why not the others:**
+- A – This is the appropriate disposition.
+- B, D and E – Wound care, safety-netting and a search for fractures or posterior shoulder dislocation from tetanic contraction remain sensible.
+
+**EDIC trap:** Alternating current at household frequency is about three times more dangerous than direct current of the same voltage; the let-go threshold is roughly 10–15 mA and ventricular fibrillation occurs around 75–100 mA.
+
+**Ref:** Pilecky D, et al. *Clin Res Cardiol* 2019;108:901–908; Lott C, et al. ERC 2025. *Resuscitation* 2025;215:110753.
+
+Review: [W30/D5](#W30-D5)
+
+</details>
+
+**50.** Regarding electrical safety and high-voltage injury in the ICU:
+
+- A. Microshock can cause ventricular fibrillation at currents of roughly 50–100 µA when applied directly to the myocardium. — T / F
+- B. A type B applied part is required for direct cardiac connection, with a leakage limit of 10 µA under normal conditions. — T / F
+- C. Bone has the lowest electrical resistance of the body tissues, which is why it is spared in high-voltage injury. — T / F
+- D. Fluid requirements after high-voltage injury are reliably predicted by burn-surface-area formulas. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – This is about a thousandth of the macroshock threshold because current density at the heart is high; hence isolated circuits, equipotential earthing and insulation of pacing wire ends.
+- B (False) – The cardiac floating (CF) type is required for direct cardiac connection, with limits of 10 µA normally and 50 µA in single-fault condition; B and BF types allow 100 and 500 µA.
+- C (False) – Bone has the highest resistance and heats up, injuring surrounding muscle; nerves, vessels and muscle conduct best.
+- D (False) – This is an "iceberg" injury with deep muscle necrosis under small skin wounds, so formulas under-estimate needs; titrate crystalloid to a urine output of about 1–1.5 mL/kg/h while urine is pigmented, and watch for compartment syndrome.
+
+**Ref:** Lott C, et al. ERC 2021 special circumstances. *Resuscitation* 2021;161:152–219; IEC 60601 equipment classification.
+
+Review: [W30/D5](#W30-D5)
+
+</details>
+
+**51.** Firefighters bring a man rescued from a house fire. He is comatose, with lactate 14 mmol/L, a normal carboxyhaemoglobin-corrected oxygen saturation, and a central venous oxygen saturation of 92 %. What is the most appropriate specific treatment?
+
+- A. Sodium nitrite followed by sodium thiosulphate
+- B. Hydroxocobalamin 5 g intravenously with 100 % oxygen
+- C. Atropine 2 mg, doubling every 5 min, with pralidoxime
+- D. Methylene blue 1–2 mg/kg
+- E. Hyperbaric oxygen as the first intervention
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Severe lactic acidosis with a high venous oxygen saturation after smoke exposure indicates cyanide toxicity with blocked cellular oxygen use. Hydroxocobalamin 5 g (about 70 mg/kg) binds cyanide to form cyanocobalamin, and is preferred in smoke inhalation; it turns skin and urine red, interferes with colorimetric assays and may trigger the blood-leak alarm on dialysis machines. Sodium thiosulphate may be added.
+
+**Why not the others:**
+- A – Nitrites induce methaemoglobinaemia, which further reduces oxygen carriage when carboxyhaemoglobin is present.
+- C – This is the nerve-agent regimen; cholinergic features such as miosis and bronchorrhoea are absent.
+- D – Methylene blue is used for vasoplegia and for methaemoglobinaemia, not cyanide.
+- E – Hyperbaric oxygen may have a place for severe carbon monoxide poisoning but is not the immediate antidote here.
+
+**Ref:** Ciottone GR. *N Engl J Med* 2018;378:1611–1620.
+
+Review: [W30/D5](#W30-D5)
+
+</details>
+
+**52.** Regarding chemical incidents and pandemic preparedness for the ICU:
+
+- A. Removing a casualty's clothing eliminates roughly 80–90 % of the contamination. — T / F
+- B. Phosgene exposure may cause pulmonary oedema delayed by up to 24 h after little early irritation, so observation for at least 24 h is required. — T / F
+- C. Surge capacity is usually described by staff, stuff, space and systems, with staff most often the limiting factor. — T / F
+- D. Triage during crisis standards of care should be performed by a triage officer or committee separate from the bedside team. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Clothing removal is followed by dry and, if needed, wet decontamination; life-saving interventions and antidotes may be started in personal protective equipment before full decontamination.
+- B (True) – Chlorine irritates immediately, whereas phosgene is insidious.
+- C (True) – This was the dominant COVID-19 lesson, together with regional coordination, cohorting and tiered team models supervised by intensivists.
+- D (True) – ESICM task force guidance also requires explicit inclusion and exclusion criteria, scheduled reassessment, palliative care for patients not admitted, and no exclusion on age alone; SOFA alone predicts individual outcome poorly in pandemic viral pneumonia.
+
+**Ref:** Sprung CL, et al. ESICM task force; Christian MD, et al. CHEST consensus. *Chest* 2014;146(4 Suppl):8S–34S; Aziz S, et al. *Intensive Care Med* 2020;46:1303–1325.
+
+Review: [W30/D5](#W30-D5)
+
+</details>
+
+**53.** A 78-year-old man with multi-organ failure is not improving. The team considers stopping the vasopressor infusion that was started 3 days ago. Which statement is correct?
+
+- A. Withholding a treatment is ethically less serious than withdrawing one already started
+- B. A limitation decision means that death is certain
+- C. Withdrawal requires the family's formal consent in all European jurisdictions
+- D. Once a limitation decision is made, ICU-level care should be withdrawn entirely
+- E. There is no ethical difference between withholding and withdrawing, so a treatment may be stopped for the same reasons it would not have been started
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** WELPICUS and ESICM affirm the ethical equivalence of withholding and withdrawing. The practical argument is that if withdrawal were considered worse, clinicians would hesitate to start trials of treatment, harming patients who might benefit. Clinicians and families often feel withdrawal is harder, which should be acknowledged without changing the decision; some legal and religious frameworks do distinguish them, contributing to regional variation.
+
+**Why not the others:**
+- A – This is the intuition the consensus explicitly rejects.
+- B – About one in five patients with a limitation decision survives to hospital discharge.
+- C – Family involvement in the final decision varies widely; the decision is medical and collegial, and families should not be made to feel that they decide.
+- D – Comfort-directed and other beneficial care continues; "do not attempt CPR" never means "do not treat".
+
+**Ref:** Sprung CL, et al. WELPICUS. *Am J Respir Crit Care Med* 2014;190:855–866; Kesecioglu J, et al. ESICM. *Intensive Care Med* 2024;50:1740–1766.
+
+Review: [W31/D1](#W31-D1)
+
+</details>
+
+**54.** Regarding end-of-life epidemiology in the Ethicus studies:
+
+- A. In Ethicus-2 (199 ICUs, 36 countries) some limitation of life-sustaining treatment occurred in about 81 % of the patients studied. — T / F
+- B. Withdrawing was more frequent than withholding worldwide. — T / F
+- C. There was marked regional variation, with withdrawal in about 53 % in Northern Europe but far lower proportions in Africa and Latin America. — T / F
+- D. Comparison of the same 22 European ICUs between 1999–2000 and 2015–2016 showed an increase in deaths following failed CPR. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – The denominator was patients who died or had treatment limited (12,850 of 87,951 admissions, 14.6 %).
+- B (False) – Withholding was more common (44.1 vs 36.4 %).
+- C (True) – Failed CPR as the mode of death ranged from 3.7 % in Northern Europe to 65.4 % in Africa; region, age, diagnosis and national legislation were all associated with limitation.
+- D (False) – Deaths after failed CPR fell from 22.4 to 6.2 %, limitation rose from 68.3 to 89.7 %, and acts intended to shorten the dying process fell from 2.9 to 1.0 %.
+
+**Ref:** Avidan A, et al. Ethicus-2. *Lancet Respir Med* 2021;9:1101–1110; Sprung CL, et al. *JAMA* 2019;322:1692–1704.
+
+Review: [W31/D1](#W31-D1)
+
+</details>
+
+**55.** The family of a patient in a persistent unconscious state after hypoxic brain injury demands continued ventilation and tracheostomy, which the team considers non-beneficial. According to the 2015 multisociety policy statement, what is the most appropriate course?
+
+- A. Declare the treatment futile and withdraw it unilaterally
+- B. Follow a fair process: expert consultation and a second opinion, ethics committee review, an offer of transfer and information about external appeal
+- C. Continue indefinitely, since families may demand any treatment they wish
+- D. Ask the family to obtain a court order before any limitation
+- E. Transfer decision-making to the hospital's legal department
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** The statement reserves "futile" for interventions that cannot achieve the intended physiological goal, which clinicians should not provide. This case is "potentially inappropriate": the treatment may achieve the family's goal, but competing ethical considerations justify not providing it, so the conflict is resolved by a fair process rather than unilateral action. Early, repeated communication and palliative-care involvement prevent most such conflicts, which usually arise from communication failures.
+
+**Why not the others:**
+- A – Unilateral refusal is reserved for genuinely futile interventions.
+- C – Patients and families may refuse treatment but cannot compel a clinician to provide treatment that is not indicated.
+- D – The burden of initiating process rests with the clinicians, who must inform the family of appeal routes.
+- E – Legal advice may help, but the process is clinical and ethical.
+
+**Ref:** Bosslet GT, et al. ATS/AACN/ACCP/ESICM/SCCM. *Am J Respir Crit Care Med* 2015;191:1318–1330.
+
+Review: [W31/D1](#W31-D1)
+
+</details>
+
+**56.** A decision has been made to withdraw mechanical ventilation from a patient with refractory multi-organ failure. All of the following are appropriate EXCEPT:
+
+- A. Pre-emptive opioid and benzodiazepine boluses titrated to signs of distress before extubation
+- B. Administering a neuromuscular blocker to prevent agonal gasping
+- C. Deactivating an implantable cardioverter-defibrillator while leaving a pacemaker active
+- D. Stopping vasopressors, renal replacement therapy, blood tests and monitor alarms
+- E. Preparing an anticholinergic and suction for secretions, and warning the family about noisy breathing
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Neuromuscular blockers are never started at withdrawal; if the patient is already paralysed, the block must be allowed to wear off, confirmed by train-of-four, before extubation. Paralysis masks distress and makes the clinical picture indistinguishable from an act intended to cause death.
+
+**Why not the others:**
+- A – Symptom control comes first; opioids and benzodiazepines are titrated to distress with no fixed maximum, and titrated doses are not associated with a shorter time to death.
+- C – Shocks are painful and serve no comfort purpose.
+- D – Treatments that do not provide comfort are stopped, including artificial nutrition and hydration, which are medical treatments.
+- E – Anticipating stridor and secretions, with positioning and suction, is good practice.
+
+**Ref:** Downar J, et al. *Intensive Care Med* 2016;42:1003–1017; Kesecioglu J, et al. ESICM. *Intensive Care Med* 2024;50:1740–1766.
+
+Review: [W31/D1](#W31-D1)
+
+</details>
+
+**57.** Regarding the practical conduct of withdrawal of ventilation:
+
+- A. In the ARREVE study, relatives' post-traumatic stress symptoms at 3 months did not differ between immediate extubation and terminal weaning. — T / F
+- B. Immediate extubation was associated with more upper-airway obstruction and gasping than terminal weaning. — T / F
+- C. Most patients die within hours, but some survive for days, so a plan for ongoing care outside the ICU is needed. — T / F
+- D. Organ donation should be raised with the family before the decision to withdraw is finalised, so that the decision can take donation into account. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – IES-R scores were 31.9 versus 30.5 (p = 0.36) in 458 relatives across 43 French ICUs; ESICM 2024 found no evidence that either method reduces relatives' PTSD.
+- B (True) – Terminal weaning involved more sedative and opioid use, and assistant nurses reported lower job strain with immediate extubation.
+- C (True) – Transfer to a ward or palliative care unit must be anticipated.
+- D (False) – The decision to withdraw is taken independently and first; donation is discussed only afterwards, ideally with a specialist nurse or donor coordinator.
+
+**Ref:** Robert R, et al. ARREVE. *Intensive Care Med* 2017;43:1793–1807; Kesecioglu J, et al. *Intensive Care Med* 2024;50:1740–1766.
+
+Review: [W31/D1](#W31-D1), [W31/D4](#W31-D4)
+
+</details>
+
+**58.** An ICU wants to reduce psychological morbidity among relatives of dying patients. Based on the trial evidence, which intervention is LEAST likely to help?
+
+- A. A proactive structured end-of-life family conference with a bereavement brochure
+- B. Written information leaflets provided routinely to families
+- C. A handwritten condolence letter from the ICU team after the death
+- D. Offering relatives the option of being present during resuscitation
+- E. Structured communication training for ICU staff
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** In a randomised trial of 242 bereaved relatives in 22 ICUs, a condolence letter was associated with more depression and PTSD-related symptoms and did not reduce prolonged grief; ESICM 2024 therefore does not suggest routine condolence letters.
+
+**Why not the others:**
+- A – Lautrette's VALUE conference plus brochure reduced PTSD symptoms at 90 days from 69 to 45 %, with less anxiety and depression; the conferences were longer and relatives spoke more.
+- B – Written communication tools are a high-level-evidence recommendation for every ICU.
+- D – Systematically offering family presence at out-of-hospital CPR reduced PTSD symptoms without affecting resuscitation or staff stress.
+- E – Communication training should probably be implemented.
+
+**Ref:** Kentish-Barnes N, et al. *Intensive Care Med* 2017;43:473–484; Lautrette A, et al. *N Engl J Med* 2007;356:469–478.
+
+Review: [W31/D2](#W31-D2)
+
+</details>
+
+**59.** Regarding trials of family support in the ICU:
+
+- A. In PARTNER, a nurse-led family support pathway improved the quality of communication but did not reduce anxiety and depression scores at 6 months. — T / F
+- B. In Carson's trial, palliative-care-specialist-led family meetings for the chronically critically ill reduced anxiety and depression. — T / F
+- C. Post-traumatic stress symptoms are found in about one third of relatives at 90 days, and are more frequent when the patient died or the relative shared in end-of-life decisions. — T / F
+- D. ICU diaries have been shown to reduce patients' own post-traumatic stress symptoms. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – HADS scores were 11.7 versus 12.1, with better family-centredness and a shorter ICU stay driven mainly by earlier transition to comfort care.
+- B (False) – There was no reduction in anxiety or depression and more PTSD symptoms, supporting the principle that the ICU team should lead communication rather than outsourcing it.
+- C (True) – Incomplete information is another risk factor; complicated grief affects 5–15 % of bereaved relatives.
+- D (False) – A randomised trial of 657 ventilated patients found no reduction in patients' PTSD symptoms, although diaries may help families.
+
+**Ref:** White DB, et al. PARTNER. *N Engl J Med* 2018;378:2365–2375; Carson SS, et al. *JAMA* 2016;316:51–62; Garrouste-Orgeas M, et al. *JAMA* 2019.
+
+Review: [W31/D2](#W31-D2)
+
+</details>
+
+**60.** A 66-year-old woman with pneumonia, not delirious, refuses non-invasive ventilation. She describes her illness accurately, says she accepts she may die without it, and explains that she does not want a mask on her face again after a previous bad experience. Which conclusion is correct?
+
+- A. She lacks capacity because the decision is clearly unwise
+- B. She has capacity for this decision, which should be respected
+- C. Capacity must be confirmed by psychiatry before refusal can be accepted
+- D. A negative CAM-ICU establishes capacity for any decision
+- E. Her refusal can be overridden in her best interests because the treatment is life-saving
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** She can communicate a choice, understand, appreciate the consequences and reason about them – the four abilities – so she has capacity for this specific decision. A competent adult may refuse any treatment, including life-sustaining treatment, for any reason or none. Capacity is decision- and time-specific and should be reassessed as sedation or delirium change.
+
+**Why not the others:**
+- A – An unwise decision is not proof of incapacity, and adults are presumed to have capacity.
+- C – Assessment is made by the treating physician, with psychiatric input only in difficult cases.
+- D – Delirium screening does not determine capacity: a CAM-ICU-negative patient may still lack it.
+- E – Best-interests decision-making applies only when capacity is absent.
+
+**Ref:** Appelbaum PS. *N Engl J Med* 2007;357:1834–1840; Mental Capacity Act 2005, principles 1–3.
+
+Review: [W31/D3](#W31-D3)
+
+</details>
+
+**61.** An investigator wishes to enrol patients with septic shock into a randomised trial of a medicinal product that must be given within 1 h. Patients are unconscious and no representative is reachable in that window. Under EU Regulation 536/2014, which condition is NOT required for consent to be sought after inclusion?
+
+- A. The trial poses minimal risk and minimal burden compared with standard treatment
+- B. The subject has not previously expressed objections known to the investigator
+- C. The research relates directly to the condition and offers potential direct clinically relevant benefit
+- D. A relative must ratify inclusion by telephone before the first dose
+- E. The urgency of a sudden life-threatening condition makes prior consent impossible
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Article 35 applies precisely because no legal representative is available within the therapeutic window; telephone ratification before the intervention is not among its conditions. Consent must be sought afterwards from the representative and then from the patient once capacity returns, and the patient is withdrawn if consent is refused.
+
+**Why not the others:**
+- A, B, C and E – These are four of the five cumulative conditions of Article 35, the fifth being that no legal representative is available in time. Helsinki 2024 similarly permits research without prior consent only when it cannot be delayed, with ethics committee approval stated in the protocol and consent obtained as soon as possible.
+
+**EDIC trap:** Excluding data from patients who die before consent is obtained introduces survivor bias, which is why their data are generally retained.
+
+**Ref:** Regulation (EU) No 536/2014, Articles 31 and 35; WMA Declaration of Helsinki, 2024 revision.
+
+Review: [W31/D3](#W31-D3)
+
+</details>
+
+**62.** Regarding surrogate decision-making and advance directives:
+
+- A. Surrogates are asked to apply substituted judgement, falling back on best interests when the patient's wishes are unknown. — T / F
+- B. A systematic review found that surrogates predicted patients' treatment preferences with about 68 % accuracy. — T / F
+- C. Advance directives may be used to refuse treatment but not to demand a particular treatment. — T / F
+- D. In England, the family of an incapacitated adult gives legal consent on the patient's behalf. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – The surrogate conveys what the patient would have chosen, not the surrogate's own preference.
+- B (True) – Family designation or prior discussion did not improve accuracy much, which is the argument for advance care planning.
+- C (True) – They are binding in many European countries when valid and applicable; English advance decisions refusing life-sustaining treatment must be written, signed, witnessed and state that they apply even if life is at risk.
+- D (False) – The family is consulted but the clinician decides in the patient's best interests, with an independent advocate appointed when there is nobody to consult.
+
+**Ref:** Shalowitz DI, et al. *Arch Intern Med* 2006;166:493–497; Mental Capacity Act 2005, ss. 4 and 24–26.
+
+Review: [W31/D3](#W31-D3)
+
+</details>
+
+**63.** A patient with devastating brain injury who does not meet criteria for death by neurological criteria is to have life-sustaining treatment withdrawn, and the family consents to organ donation. Regarding the determination of death by circulatory criteria, which statement is correct?
+
+- A. Death may be declared as soon as the arterial pulse pressure is lost, provided an echocardiogram confirms standstill
+- B. The transplant team should determine death, as it is best placed to time the retrieval
+- C. Persistent electrical activity on the ECG precludes declaration of death in most protocols
+- D. A mandatory observation period of 5 min without circulation is used in most countries, and it restarts if circulation resumes
+- E. Resumption of cardiac activity after pulselessness has never been documented
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Death is based on permanent cessation of circulation, monitored by loss of arterial pulsatility, followed by a no-touch period – 5 min in most countries, 10 min in Austria and 20 min in Italy. If circulation resumes during observation, the period starts again.
+
+**Why not the others:**
+- A – The observation period is still required.
+- B – The transplant team is never involved in end-of-life care or in determining death.
+- C – Electrical activity may persist after mechanical asystole, and is not the criterion in most protocols.
+- E – Autoresuscitation occurred in 14 % of waveform-reviewed patients in a 631-patient study, with the longest interval 4 min 20 s and no return of consciousness or sustained circulation – the evidence that supports a 5-min period.
+
+**Ref:** Dhanani S, et al. *N Engl J Med* 2021;384:345–352; Lomero M, et al. *Transpl Int* 2020;33:76–88.
+
+Review: [W31/D4](#W31-D4)
+
+</details>
+
+**64.** Regarding donation after circulatory death:
+
+- A. Maastricht category II describes planned withdrawal of life-sustaining therapy with expected arrest. — T / F
+- B. Functional warm ischaemia time begins at the moment of circulatory arrest. — T / F
+- C. Compared with donation after brain death, DCD kidneys show less delayed graft function. — T / F
+- D. Comfort care during withdrawal should be reduced so that the warm ischaemia time is minimised. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – F, D – F.**
+
+- A (False) – Category III is controlled donation after planned withdrawal; category II is witnessed arrest with unsuccessful resuscitation, which is uncontrolled.
+- B (False) – It begins when perfusion becomes inadequate, taken as a systolic pressure below 50 mmHg (some protocols also add SpO₂ below 70 %) for at least 2 min, and ends with cold perfusion or normothermic regional perfusion.
+- C (False) – DCD kidneys show more delayed graft function, around 40–50 %, with similar long-term graft survival; lungs perform similarly to DBD, and liver outcomes improve with regional or machine perfusion.
+- D (False) – Symptom control is given exactly as in any withdrawal and is never modified for donation; about 20–30 % of attempted controlled DCD does not proceed because dying is prolonged.
+
+**Ref:** Thuong M, et al. *Transpl Int* 2016;29:749–759; Smith M, et al. *Intensive Care Med* 2019;45:310–321.
+
+Review: [W31/D4](#W31-D4)
+
+</details>
+
+**65.** A 74-year-old man with metastatic cancer and refractory hypoxaemia is receiving comfort-directed care in the ICU. He is restless, with a respiratory rate of 34/min, accessory muscle use and a look of fear; SpO₂ is 94 % on 2 L/min nasal oxygen. Which management is most appropriate?
+
+- A. Increase the oxygen to 15 L/min by reservoir mask
+- B. Titrated intravenous morphine with a fan to the face and repositioning
+- C. Haloperidol 2.5 mg intravenously for agitation
+- D. Start non-invasive ventilation to reduce the work of breathing
+- E. Nebulised furosemide
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Opioids are first-line for dyspnoea, titrated to effect, with a benzodiazepine added for anxiety; a fan to the face and positioning help. His Respiratory Distress Observation Scale score indicates distress despite an adequate saturation, and oxygen relieves dyspnoea only in hypoxaemic patients.
+
+**Why not the others:**
+- A – He is not hypoxaemic, so more oxygen adds burden without benefit.
+- C – Haloperidol is for distressing hyperactive delirium, not for dyspnoea.
+- D – Non-invasive ventilation is justified only if it improves comfort and fits the agreed goals.
+- E – Nebulised diuretics are not an established treatment for dyspnoea.
+
+**EDIC trap:** Morphine accumulates in renal failure through its active metabolites; fentanyl or hydromorphone is preferred there.
+
+**Ref:** Campbell ML, et al. RDOS. *J Palliat Med* 2010;13:285–290; Kesecioglu J, et al. *Intensive Care Med* 2024;50:1740–1766.
+
+Review: [W31/D5](#W31-D5)
+
+</details>
+
+**66.** All of the following are features of palliative sedation as defined by the 2024 EAPC framework EXCEPT:
+
+- A. It is used for suffering that is refractory despite expert efforts, or that the patient finds intolerable
+- B. Monitored administration with proportionality as part of the definition
+- C. Midazolam as the usual first-line drug, with propofol often chosen in the ICU
+- D. A dose chosen to ensure that death follows promptly once the decision is made
+- E. Monitoring of the level of comfort and sedation rather than of physiological targets
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Palliative sedation is distinguished by intention (relief of suffering), means (a proportionate, titrated dose) and the outcome by which it is judged (relief achieved). A dose chosen to cause death falls outside the framework; in palliative-care cohorts, palliative sedation does not shorten survival.
+
+**Why not the others:**
+- A – Refractoriness may be physical, psychological or existential, the last requiring particular caution and expert input.
+- B – The revised definition makes monitoring and proportionality explicit, with the lowest level of sedation that relieves suffering; continuous deep sedation until death is reserved for refractory suffering at the very end of life.
+- C – A stepwise approach uses midazolam first, then levomepromazine or chlorpromazine, with propofol or phenobarbital for refractory cases; propofol is convenient in the already monitored ICU patient.
+- E – Comfort, assessed for example with RASS, is the target, not blood pressure or respiratory rate.
+
+**Ref:** Surges SM, et al. EAPC palliative sedation framework. *Palliat Med* 2024.
+
+Review: [W31/D5](#W31-D5)
+
+</details>
+
+**67.** A 46-year-old man is admitted after prolonged exposure outdoors with a core temperature of 28.5 °C, a slow sinus rhythm with J waves, and atrial fibrillation with a slow ventricular response. Regarding his management:
+
+- A. Sedative and neuromuscular blocking drug doses should be reduced, because metabolism and clearance are slowed by cold. — T / F
+- B. Amiodarone should be started for the atrial fibrillation, which rarely resolves with rewarming alone. — T / F
+- C. Hyperglycaemia is common and insulin should be withheld until the core temperature exceeds 30 °C. — T / F
+- D. The J wave is pathognomonic of hypothermia and excludes other causes. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – The same cold-induced slowing of hepatic enzyme activity explains why adrenaline and amiodarone are spaced out or withheld during hypothermic arrest.
+- B (False) – Atrial fibrillation and bradycardia usually resolve on rewarming; routine antiarrhythmics and pacing are avoided.
+- C (True) – Insulin resistance and reduced insulin release cause hyperglycaemia, and aggressive insulin leads to hypoglycaemia as the patient rewarms.
+- D (False) – J waves also occur in hypercalcaemia, brain injury, early repolarisation and Brugada pattern.
+
+**Ref:** Paal P, et al. *Int J Environ Res Public Health* 2022;19:501; Brown DJ, et al. *N Engl J Med* 2012;367:1930–1938.
+
+Review: [W30/D1](#W30-D1), [W28/D1](#W28-D1), [W29/D5](#W29-D5)
+
+</details>
+
+**68.** A 58-year-old woman with suspected bacterial meningitis needs a lumbar puncture. She received a therapeutic dose of enoxaparin 14 h ago, platelets are 90 × 10⁹/L, she takes aspirin 75 mg daily, and she has no focal deficit with a GCS of 14. What is the most appropriate plan?
+
+- A. Give antibiotics and dexamethasone after blood cultures, and delay the puncture until at least 24 h after the enoxaparin dose
+- B. Proceed immediately, since aspirin and a platelet count of 90 × 10⁹/L are no contraindication
+- C. Transfuse platelets to above 50 × 10⁹/L, then proceed at once
+- D. Arrange CT of the head first and defer antibiotics until it is reported
+- E. Stop aspirin for 5 days before the puncture
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Treatment must never wait for the procedure: blood cultures, then antibiotics and dexamethasone, come first. ESAIC/ESRA 2022 requires at least 24 h after a therapeutic dose of low-molecular-weight heparin (12 h after a prophylactic dose) before a neuraxial procedure, so the puncture is deferred for about 10 h more.
+
+**Why not the others:**
+- B – The anticoagulant interval, not the platelet count, is the limiting factor here.
+- C – AABB/ICTMG 2025 suggests transfusion for lumbar puncture only below 20 × 10⁹/L, so 90 × 10⁹/L needs no product.
+- D – Imaging is indicated for focal deficit, new seizures, GCS below 10 or severe immunocompromise, and must not delay antibiotics.
+- E – Aspirin alone does not preclude the procedure; P2Y12 inhibitors do.
+
+**Ref:** Kietaibl S, et al. ESAIC/ESRA. *Eur J Anaesthesiol* 2022;39:100–132; Metcalf RA, et al. *JAMA* 2025.
+
+Review: [W29/D2](#W29-D2), [W28/D5](#W28-D5)
+
+</details>
+
+**69.** Regarding drug-related reactions and relaxant pharmacology relevant to perioperative anaphylaxis:
+
+- A. In NAP6, antibiotics were the commonest trigger class, followed by neuromuscular blocking agents, chlorhexidine and patent blue dye. — T / F
+- B. Some agents, including neuromuscular blockers, opioids and vancomycin, can activate mast cells directly through the MRGPRX2 receptor. — T / F
+- C. A fall in end-tidal CO₂ with rising airway pressure is a recognised early sign of perioperative anaphylaxis. — T / F
+- D. Sugammadex is recommended as treatment for established rocuronium-induced anaphylaxis. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Incidence was about 1 in 10,000 anaesthetics with roughly 4 % mortality; teicoplanin had the highest rate per exposure, and suxamethonium and rocuronium were the leading relaxants.
+- B (True) – Non-IgE mechanisms also include complement activation and COX inhibition; the old term "anaphylactoid" has been dropped because management is identical.
+- C (True) – It reflects the fall in cardiac output; hypotension was the commonest presenting feature and occurred in all NAP6 patients at some point.
+- D (False) – NAP6 and EAACI do not recommend it; encapsulating rocuronium does not reverse an established reaction, which is treated with adrenaline, fluids and oxygen.
+
+**Ref:** Harper NJN, et al. NAP6. *Br J Anaesth* 2018; Cardona V, et al. WAO 2020. *World Allergy Organ J* 2020;13:100472.
+
+Review: [W30/D4](#W30-D4), [W28/D3](#W28-D3)
+
+</details>
+
+**70.** A 69-year-old woman with refractory shock and worsening organ failure is approaching the end of life in the ICU. Regarding the drugs and decisions involved:
+
+- A. Opioid and benzodiazepine doses titrated to symptoms after withdrawal of life support were not associated with a shorter time to death in observational data. — T / F
+- B. Morphine is preferred to fentanyl in the presence of renal failure because its metabolites are inactive. — T / F
+- C. Antimuscarinics such as glycopyrronium or hyoscine butylbromide are used for terminal secretions and work better when started early. — T / F
+- D. A time-limited trial of ICU treatment requires a pre-agreed duration and pre-agreed clinical criteria for success. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – Chan's data underpin the doctrine of double effect: proportionate, symptom-titrated dosing is ethically and legally accepted.
+- B (False) – Morphine-6-glucuronide and M3G accumulate in renal failure, so fentanyl or hydromorphone is preferred.
+- C (True) – The evidence is weak, and the noise distresses families more than the patient, so explanation matters as much as the drug.
+- D (True) – Typically 3–7 days in medical ICU patients, longer for malignancy or neurological recovery, with a shift to comfort care if the criteria are not met.
+
+**Ref:** Chan JD, et al. *Chest* 2004;126:286–293; Vink EE, et al. *Intensive Care Med* 2018;44:1369–1377.
+
+Review: [W31/D5](#W31-D5), [W31/D1](#W31-D1), [W28/D2](#W28-D2)
+
+</details>
