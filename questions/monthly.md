@@ -12225,3 +12225,1750 @@ Review: [W30/D4](#W30-D4), [W28/D3](#W28-D3)
 Review: [W31/D5](#W31-D5), [W31/D1](#W31-D1), [W28/D2](#W28-D2)
 
 </details>
+
+
+## Monthly review – July (Sat 31 Jul 2027)
+
+**1.** A research group studying multiple organ dysfunction in 12 ICUs wants an organ-dysfunction score whose cardiovascular component does not depend on which vasopressor is used or at what dose, because vasopressor practice differs widely between the units. Which score uses a pressure-adjusted heart rate (heart rate × CVP / MAP) for this component?
+
+- A. SOFA
+- B. SOFA-2
+- C. MODS
+- D. LODS
+- E. NEMS
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The Multiple Organ Dysfunction Score (Marshall 1995) scores the cardiovascular system with the pressure-adjusted heart rate (HR × CVP/MAP), so it does not reward or penalise a particular vasopressor policy.
+
+**Why not the others:**
+- A – Original SOFA scores MAP and vasopressor doses, with dopamine as the reference drug.
+- B – SOFA-2 (2025) uses the combined noradrenaline + adrenaline dose, and mechanical circulatory support scores 4.
+- D – The Logistic Organ Dysfunction System gives weighted organ points and a mortality probability; it does not use pressure-adjusted heart rate.
+- E – NEMS (9 items) is a nursing workload score, not an organ-dysfunction score.
+
+**Ref:** Vincent JL, et al. *Intensive Care Med* 1996;22:707–710; Keegan MT, et al. *Crit Care Med* 2011;39:163–169.
+
+Review: [W32/D1](#W32-D1)
+
+</details>
+
+**2.** An ICU audit team calculates APACHE II scores retrospectively for 600 admissions. Regarding sources of error in severity scoring:
+
+- A. Physiological variables that were never measured are scored as normal, which tends to under-score severity. — T / F
+- B. Measuring blood gases and electrolytes more often during the first 24 h tends to increase the "worst value" score. — T / F
+- C. In a patient sedated for intubation before ICU arrival, the GCS should be scored as observed under sedation. — T / F
+- D. As care improves over the years, an un-recalibrated model increasingly under-predicts mortality, so SMRs rise. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Missing values default to zero points, so poorly documented patients look less sick than they were.
+- B (True) – More samples give more chances to catch an extreme value, so frequent measurement inflates the score.
+- C (False) – Sedation makes the GCS unreliable; the last pre-sedation value should be used.
+- D (False) – The opposite: older models over-predict mortality as care improves (calibration drift), so SMRs fall over time and models must be recalibrated, as APACHE IV and SAPS 3 were.
+
+**Ref:** Keegan MT, et al. *Crit Care Med* 2011;39:163–169; Knaus WA, et al. *Crit Care Med* 1985;13:818–829.
+
+Review: [W32/D1](#W32-D1)
+
+</details>
+
+**3.** A 16-bed ICU admits 1,150 patients in one year and 207 die in hospital. APACHE IV predicted 172.5 deaths for the same patients, giving a standardised mortality ratio (SMR) of 1.20 (95 % CI 0.98–1.43). Which interpretation is most appropriate?
+
+- A. The ICU had 20 % excess deaths, and its care is proven to be worse than the reference
+- B. The ICU performs better than predicted, because an SMR above 1 means fewer deaths than expected
+- C. The SMR should be recalculated as predicted / observed deaths, which gives 0.83
+- D. APACHE IV cannot be used to calculate an SMR, because it was developed in US ICUs
+- E. Excess mortality is not statistically demonstrated, and model calibration and the unit's case-mix should be examined before drawing conclusions
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** SMR = observed / expected deaths = 207 / 172.5 = 1.20, but the 95 % CI includes 1, so excess mortality is not demonstrated. An SMR also depends on how well the model is calibrated in this population, on case-mix, transfer and discharge policies and on lead-time bias.
+
+**Why not the others:**
+- A – The point estimate suggests more deaths than predicted, but the CI crosses 1 and nothing is "proven".
+- B – An SMR above 1 means more deaths than predicted.
+- C – The SMR is observed / expected, never the reverse.
+- D – APACHE IV is widely used for benchmarking; poor calibration outside the US is a reason to check, not a prohibition.
+
+**Ref:** Zimmerman JE, et al. *Crit Care Med* 2006;34:1297–1310; Keegan MT, et al. *Crit Care Med* 2011;39:163–169.
+
+Review: [W32/D1](#W32-D1)
+
+</details>
+
+**4.** A 58-year-old man with septic shock is on day 3 in the ICU. He receives continuous renal replacement therapy for oliguric AKI (creatinine on CRRT 160 µmol/L) and haloperidol for hyperactive delirium; his GCS is 15. Which statement about his SOFA-2 (2025) sub-scores is correct?
+
+- A. Kidney scores 4 points because he is receiving RRT, and brain scores 1 point because he receives drug therapy for delirium
+- B. Kidney is scored on creatinine alone, so it gives at most 1 point while he is on CRRT
+- C. Brain scores 0, because SOFA-2 uses the GCS only
+- D. Kidney scores 4, but delirium is not part of SOFA-2
+- E. SOFA-2 adds a gastrointestinal component, which he would score for ileus
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** SOFA-2 keeps 6 systems scored 0–4 but modernises the criteria: receiving (or meeting criteria for) RRT gives 4 kidney points whatever the creatinine, and drug therapy for delirium gives 1 brain point even with a GCS of 15.
+
+**Why not the others:**
+- B – Creatinine on CRRT reflects the machine, not the kidney; this is why RRT itself scores 4.
+- C – The brain component includes the delirium-treatment criterion.
+- D – Delirium treatment is a new SOFA-2 item.
+- E – GI and immune dysfunction were discussed but not added.
+
+**Ref:** Ranzani OT, et al. SOFA-2. *JAMA* 2025;334:2090–2103.
+
+Review: [W32/D1](#W32-D1)
+
+</details>
+
+**5.** A 70-kg man ventilated with FiO₂ 1.0 and a minute ventilation of 10 L/min is to be transferred by road; the journey is expected to take 90 min. His transport ventilator is turbine-driven and uses no additional driving gas. Using the rule of carrying twice the expected requirement, how much oxygen is needed?
+
+- A. 450 L
+- B. 900 L
+- C. 1,350 L
+- D. 1,800 L
+- E. 2,700 L
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Required oxygen ≈ (minute ventilation × FiO₂ + driving gas) × duration = 10 L/min × 1.0 × 90 min = 900 L. Doubling it for delays, leaks and changes in ventilation gives 1,800 L. An alternative rule is the trip plus at least 30 min reserve.
+
+**Why not the others:**
+- A – Half of the expected need – he would run out mid-journey.
+- B – The expected need with no reserve at all.
+- C – A 50 % margin is less than the recommended reserve.
+- E – Three times the need is not wrong for safety, but it is not the calculation asked for.
+
+**EDIC trap:** A pneumatic ventilator also consumes driving gas – add it to the calculation.
+
+**Ref:** Fanara B, et al. *Crit Care* 2010;14:R87; Warren J, et al. *Crit Care Med* 2004;32:256–262.
+
+Review: [W32/D2](#W32-D2)
+
+</details>
+
+**6.** A hospital ICU runs at 95 % occupancy for most of the winter. Regarding capacity strain, admission delays and discharge:
+
+- A. ICU readmission within 48 h is one of the ESICM outcome quality indicators. — T / F
+- B. The association between night-time ICU discharge and higher post-ICU mortality comes from randomised trials. — T / F
+- C. Weekend ICU admission roughly doubles adjusted mortality in most cohorts. — T / F
+- D. In observational studies, boarding in the emergency department for more than 6 h before ICU admission was associated with higher mortality. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – Premature discharge under bed pressure increases readmission, which is why it is monitored.
+- B (False) – Night-time discharge is linked to higher mortality and readmission in observational data only.
+- C (False) – The weekend effect is modest (roughly 10 % higher odds in some cohorts) and inconsistent – not a doubling.
+- D (True) – Each hour of delay in ICU admission has also been associated with higher ICU mortality.
+
+**Ref:** Nates JL, et al. *Crit Care Med* 2016;44:1553–1602; Rhodes A, et al. *Intensive Care Med* 2012;38:598–605.
+
+Review: [W32/D2](#W32-D2), [W32/D3](#W32-D3)
+
+</details>
+
+**7.** A 66-year-old woman with pneumonia is ventilated with FiO₂ 0.40 (SpO₂ 95 %) before a fixed-wing transfer. The cabin will be pressurised to about 2,400 m (8,000 ft), where barometric pressure is about 75 kPa, compared with 101 kPa on the ground. Which FiO₂ will approximately keep the inspired oxygen partial pressure unchanged during the flight?
+
+- A. 0.30
+- B. 0.54
+- C. 0.40, because the cabin is pressurised
+- D. 0.75
+- E. 1.0, because all ventilated patients need pure oxygen in flight
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** According to Dalton's law, the inspired PO₂ falls with barometric pressure. New FiO₂ ≈ FiO₂ × P(ground) / P(altitude) = 0.40 × 101 / 75 ≈ 0.54.
+
+**Why not the others:**
+- A – This inverts the ratio and would make her hypoxaemic.
+- C – Aircraft cabins are pressurised to about 6,000–8,000 ft, not to sea level.
+- D – This overshoots the calculated need.
+- E – FiO₂ is titrated; a sea-level cabin or low-altitude flight is the option for severe hypoxaemia.
+
+**EDIC trap:** Boyle's law (gas expansion) explains pneumothorax and cuff problems; Dalton's law explains hypoxaemia.
+
+**Ref:** Warren J, et al. *Crit Care Med* 2004;32:256–262.
+
+Review: [W32/D2](#W32-D2)
+
+</details>
+
+**8.** During an influenza surge, a hospital drafts a protocol for allocating ICU beds. All of the following are consistent with recommended triage principles EXCEPT:
+
+- A. Applying the same transparent criteria to all patients, whatever their diagnosis
+- B. Having decisions reviewed by a triage team that is not directly caring for the patient
+- C. Reassessing patients with an uncertain prognosis through time-limited trials of ICU treatment
+- D. Considering frailty, comorbidities and the patient's wishes rather than chronological age alone
+- E. Using an individual patient's APACHE II-predicted mortality as the sole criterion to refuse admission
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Severity scores predict the outcome of groups, not of an individual, and should never be used alone to refuse ICU care. Triage weighs need, expected benefit, reversibility, comorbidities and frailty, and the patient's values.
+
+**Why not the others:**
+- A – Transparency and equal application to all patients are core requirements of pandemic triage.
+- B – A separate triage team reduces bias and moral burden on the bedside clinicians.
+- C – Time-limited trials allow reassessment when prognosis is uncertain.
+- D – Age alone is not a criterion; the ESICM 2025 consensus on very old patients emphasises frailty (CFS), function, cognition and goals of care.
+
+**Ref:** Nates JL, et al. *Crit Care Med* 2016;44:1553–1602; Beil M, et al. *Intensive Care Med* 2025;51:287–301.
+
+Review: [W32/D2](#W32-D2)
+
+</details>
+
+**9.** A 74-year-old man with suspected bacterial meningitis is prescribed ceftriaxone alone by a resident who believes that it covers *Listeria monocytogenes*. The drug is given exactly as prescribed. In Reason's classification, this error is best described as a:
+
+- A. Slip
+- B. Lapse
+- C. Mistake
+- D. Violation
+- E. Latent condition
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The action was carried out as intended, but the plan itself was wrong because of a knowledge gap – a knowledge-based mistake.
+
+**Why not the others:**
+- A – A slip is a failure of execution in a routine task, such as selecting the wrong drug from a pump library.
+- B – A lapse is a memory failure, such as forgetting a dose.
+- D – A violation is a deliberate deviation from a rule or protocol.
+- E – Latent conditions (design, staffing, missing decision support) may have allowed the error, but the act itself is an active failure.
+
+**EDIC trap:** Most errors arise from systems, not bad individuals – the Swiss-cheese model.
+
+**Ref:** Reason J. *BMJ* 2000;320:768–770; Valentin A, et al. *Intensive Care Med* 2006;32:1591–1598.
+
+Review: [W32/D3](#W32-D3)
+
+</details>
+
+**10.** Regarding human factors and safety culture in the ICU:
+
+- A. Interruptions during drug preparation increase the risk of administration errors. — T / F
+- B. Units with a better teamwork climate report more errors and higher staff turnover. — T / F
+- C. Autopsy studies show that clinically important missed diagnoses no longer occur in ICU deaths. — T / F
+- D. Under a just-culture approach, both at-risk and reckless behaviour are managed by consoling the individual. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – Each interruption increases the risk of an administration error; quiet zones and "do not disturb" tabards are typical countermeasures.
+- B (False) – Units with a better teamwork climate (measured, for example, with the Safety Attitudes Questionnaire) report fewer errors and lower turnover.
+- C (False) – Autopsies still show important missed diagnoses (pulmonary embolism, myocardial infarction, pneumonia, aspergillosis) in a minority of ICU deaths.
+- D (False) – Human error is consoled, at-risk behaviour is coached, and reckless behaviour is sanctioned.
+
+**Ref:** Reason J. *BMJ* 2000;320:768–770; Valentin A, et al. SEE II. *BMJ* 2009;338:b814.
+
+Review: [W32/D3](#W32-D3)
+
+</details>
+
+**11.** A teaching hospital wants to reduce harm from information lost at shift change. In the multicentre study of the I-PASS structured handover programme for paediatric residents, what effect was reported?
+
+- A. Medical errors fell by 23 % and preventable adverse events by 30 %, without longer handovers
+- B. Medical errors fell, but handovers took twice as long
+- C. Errors did not change, although resident satisfaction improved
+- D. Preventable adverse drug events fell by 66 %
+- E. Errors fell only where handovers were done at the bedside with families present
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** In I-PASS (9 hospitals), the structured verbal and written handover reduced medical errors by 23 % and preventable adverse events by 30 %, and handover time did not increase.
+
+**Why not the others:**
+- B – Handover duration did not increase meaningfully.
+- C – Errors and preventable adverse events both fell.
+- D – A 66 % fall in preventable adverse drug events is the result of adding an ICU pharmacist to rounds (Leape, JAMA 1999).
+- E – The effect was not restricted to family-centred bedside handover.
+
+**Ref:** Starmer AJ, et al. I-PASS. *N Engl J Med* 2014;371:1803–1812.
+
+Review: [W32/D3](#W32-D3)
+
+</details>
+
+**12.** A 59-year-old woman with viral pneumonia received NIV through an oronasal mask for 3 days and was then intubated and ventilated prone for 4 days. Regarding pressure injuries in this setting:
+
+- A. Skin breakdown over the nasal bridge from the NIV mask is a medical-device-related pressure injury. — T / F
+- B. Facial pressure injuries are a recognised complication of prone positioning. — T / F
+- C. Shear and friction, as well as direct pressure, contribute to pressure-injury formation. — T / F
+- D. Prophylactic silicone foam dressings on the sacrum and heels are a recognised preventive measure. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – NPIAP/EPUAP 2019 recognises medical-device-related and mucosal pressure injuries; padding and rotating interfaces help prevent them.
+- B (True) – Prone positioning moves the load to the face, chest and knees.
+- C (True) – Pressure, shear and friction act alone or together, aggravated by moisture, hypoperfusion, vasopressors and malnutrition.
+- D (True) – Together with repositioning every 2–4 h, pressure-redistributing mattresses and heel off-loading. In DecubICUs, prevalence was 26.6 %, and stage III or worse carried an OR of 2.8 for death.
+
+**Ref:** Labeau SO, et al. DecubICUs. *Intensive Care Med* 2021;47:160–169.
+
+Review: [W32/D3](#W32-D3)
+
+</details>
+
+**13.** A 48-year-old previously healthy teacher survives 12 days of mechanical ventilation for septic shock, including 5 days of delirium. Regarding his expected cognitive outcome, based on the BRAIN-ICU cohort:
+
+- A. About 40 % of such survivors have global cognition at 3 months comparable to moderate traumatic brain injury. — T / F
+- B. About a quarter have scores at 3 months comparable to mild Alzheimer's disease. — T / F
+- C. Higher cumulative benzodiazepine dose was consistently the strongest independent predictor of impairment. — T / F
+- D. Impairment largely resolves by 12 months, when fewer than 10 % remain impaired. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – 40 % scored 1.5 SD below population norms at 3 months, in young and old patients alike.
+- B (True) – 26 % scored 2 SD below norms, similar to mild Alzheimer's disease.
+- C (False) – Longer duration of delirium was the independent risk factor; sedative doses were not consistently associated.
+- D (False) – At 12 months 34 % and 24 % remained below the two thresholds.
+
+**Ref:** Pandharipande PP, et al. BRAIN-ICU. *N Engl J Med* 2013;369:1306–1316.
+
+Review: [W32/D4](#W32-D4)
+
+</details>
+
+**14.** An ICU plans a survivorship programme for ventilated patients. Regarding the evidence for its components:
+
+- A. In a multicentre European RCT (Jones 2010), ICU diaries reduced new-onset PTSD from 13 % to 5 %. — T / F
+- B. In a French RCT of 657 ventilated patients (Garrouste-Orgeas 2019), diaries did not significantly reduce PTSD symptoms at 3 months. — T / F
+- C. Nurse-led ICU follow-up clinics improved the SF-36 physical component score at 12 months in the PRaCTICaL trial. — T / F
+- D. Medication review after discharge is recommended to stop drugs started in the ICU that are no longer needed, such as antipsychotics or proton-pump inhibitors. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – 352 patients in 6 European ICUs.
+- B (True) – About 30 % vs 35 %; the evidence for diaries is therefore inconsistent, although they are cheap and appreciated.
+- C (False) – PRaCTICaL (286 patients) found no improvement in HRQoL and no cost-effectiveness; follow-up services are still used to screen and refer.
+- D (True) – Medication reconciliation is part of post-ICU care, together with screening (HADS, IES-R) and geriatric follow-up of very old survivors.
+
+**Ref:** Jones C, et al. *Crit Care* 2010;14:R168; Garrouste-Orgeas M, et al. *JAMA* 2019;322:229–239; Cuthbertson BH, et al. *BMJ* 2009;339:b3723.
+
+Review: [W32/D4](#W32-D4)
+
+</details>
+
+**15.** The 52-year-old wife of a man who died in the ICU after a decision to withdraw treatment attends a bereavement follow-up 3 months later. All of the following are recognised risk factors for post-intensive care syndrome–family (PICS-F) EXCEPT:
+
+- A. Female sex
+- B. Being the patient's spouse
+- C. Inadequate communication with the ICU team
+- D. A higher level of education
+- E. Death of the patient after an end-of-life decision in which the relative was not involved
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Lower, not higher, education is the recognised risk factor for anxiety, depression and PTSD in relatives.
+
+**Why not the others:**
+- A – Female relatives are at higher risk.
+- B – Spouses carry more risk than more distant relatives.
+- C – Poor communication is a modifiable risk factor; structured communication during the stay is part of prevention.
+- E – Death, especially after a decision without family involvement, increases the risk; about a third of relatives have PTSD symptoms at 3 months.
+
+**Ref:** Davidson JE, et al. *Crit Care Med* 2012;40:618–624; Needham DM, et al. *Crit Care Med* 2012;40:502–509.
+
+Review: [W32/D4](#W32-D4)
+
+</details>
+
+**16.** A 41-year-old man who survived severe ARDS 5 years ago attends a follow-up clinic. Based on the Toronto 5-year ARDS cohort (Herridge, NEJM 2011):
+
+- A. His spirometry and lung volumes are likely to be near normal. — T / F
+- B. His 6-minute walk distance is likely to be about three-quarters of the predicted value. — T / F
+- C. Most survivors in the cohort had returned to work by 5 years. — T / F
+- D. His SF-36 physical component score is likely to have returned to population norms. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Lung function recovered to near normal; the limitation is not pulmonary.
+- B (True) – The 6-min walk distance was 76 % of predicted at 5 years, reflecting muscle weakness and wasting.
+- C (True) – 77 % had returned to work, although many patients and family members had depression or anxiety.
+- D (False) – The SF-36 physical component remained below normal at 5 years.
+
+**Ref:** Herridge MS, et al. *N Engl J Med* 2011;364:1293–1304.
+
+Review: [W32/D4](#W32-D4)
+
+</details>
+
+**17.** A 63-year-old man has been ventilated for 2 days for pneumonia. The ICU considers adding daily early in-bed cycle ergometry to usual physiotherapy. Which result did the CYCLE trial (NEJM Evidence 2024, about 360 ventilated patients) report?
+
+- A. Better physical function at hospital discharge and a shorter duration of ventilation
+- B. No difference in physical function 3 days after ICU discharge, with rare serious adverse events
+- C. More arrhythmias and desaturations than usual care, so cycling is contraindicated during ventilation
+- D. Less cognitive impairment at 1 year
+- E. A longer 6-minute walk distance at hospital discharge, confirming earlier single-centre data
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Adding early in-bed cycling to usual physiotherapy did not improve physical function measured 3 days after ICU discharge; serious adverse events were rare.
+
+**Why not the others:**
+- A – No functional benefit was shown.
+- C – The doubling of adverse events (9.2 % vs 4.1 %) was seen with intensive early active mobilisation in TEAM, not with cycling.
+- D – Reduced 1-year cognitive impairment (24 % vs 43 %) came from the single-centre early PT/OT trial of Patel (2023).
+- E – An improved 6-minute walk distance was reported by Burtin (2009, 90 patients), not by CYCLE.
+
+**Ref:** Kho ME, et al. CYCLE. *NEJM Evid* 2024;3:EVIDoa2400137; Burtin C, et al. *Crit Care Med* 2009;37:2499–2505.
+
+Review: [W32/D5](#W32-D5)
+
+</details>
+
+**18.** Regarding randomised evidence on mobilisation and rehabilitation:
+
+- A. In a single-centre trial of previously independent ventilated adults (Patel 2023), early physical and occupational therapy reduced cognitive impairment at 1 year (24 % vs 43 %). — T / F
+- B. Very early, high-dose out-of-bed mobilisation within 24 h of acute stroke (AVERT) improved the odds of a favourable outcome at 3 months. — T / F
+- C. Goal-directed mobilisation of surgical ICU patients (SOMS) shortened ICU stay. — T / F
+- D. An intensive physical therapy programme for acute respiratory failure (Moss 2016) improved physical function at 6 months. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – ICU-acquired weakness at 1 year was also lower (0 % vs 14 %), with adverse events in 6 % vs 0 %.
+- B (False) – AVERT reduced the odds of a favourable outcome – early is not always better.
+- C (True) – ICU stay was 7 vs 10 days, with higher mobility and better function at hospital discharge.
+- D (False) – Moss found no difference in physical function at 6 months.
+
+**Ref:** Patel BK, et al. *Lancet Respir Med* 2023;11:563–572; Schaller SJ, et al. SOMS. *Lancet* 2016;388:1377–1388; Moss M, et al. *Am J Respir Crit Care Med* 2016;193:1101–1110.
+
+Review: [W32/D5](#W32-D5)
+
+</details>
+
+**19.** A 57-year-old woman has been ventilated for 11 days for septic shock with multi-organ failure. She is still sedated (RASS −3) because of ventilator dyssynchrony, and the team suspects ICU-acquired weakness. Which approach to assessment is most appropriate now?
+
+- A. Calculate the MRC sum score now and diagnose ICU-acquired weakness if it is below 48/60
+- B. Measure handgrip strength; a value below 11 kg confirms the diagnosis
+- C. Wait until she is awake, because no test can help while she is sedated
+- D. Perform a muscle biopsy as the first-line test
+- E. Use nerve conduction studies/EMG (and muscle ultrasound to follow wasting), then confirm with the MRC sum score once she is awake and cooperative
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** The MRC sum score (< 48/60 on two occasions ≥ 24 h apart) requires an awake, cooperative patient. Electrophysiology does not need cooperation: it distinguishes polyneuropathy (reduced CMAP and SNAP) from myopathy (reduced CMAP, normal SNAP, reduced direct muscle excitability). Ultrasound tracks rectus femoris wasting.
+
+**Why not the others:**
+- A – At RASS −3 the MRC score is invalid.
+- B – Handgrip also requires cooperation, and the screening threshold for women is < 7 kg (< 11 kg is for men).
+- C – Electrophysiology and ultrasound can be used during sedation.
+- D – Biopsy is not a first-line test.
+
+**Ref:** Kress JP, Hall JB. *N Engl J Med* 2014;370:1626–1635.
+
+Review: [W32/D5](#W32-D5)
+
+</details>
+
+**20.** A 68-year-old man is recovering from 3 weeks of mechanical ventilation. Regarding adjuncts to his rehabilitation, all of the following statements are correct EXCEPT:
+
+- A. Inspiratory muscle training during difficult weaning improves maximal inspiratory pressure
+- B. Controlled mechanical ventilation can cause diaphragm disuse atrophy within days
+- C. Neuromuscular electrical stimulation is routinely recommended, because large RCTs showed improved function
+- D. A protein intake of about 1.2–2 g/kg/day in the recovery phase supports, but does not replace, exercise
+- E. Muscle ultrasound can quantify wasting even in sedated patients
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Small trials of NMES suggested less weakness and preserved muscle thickness, but larger RCTs and meta-analyses showed inconsistent or no functional benefit, so it is not routinely recommended.
+
+**Why not the others:**
+- A – Threshold-device training raises maximal inspiratory pressure; the effect on weaning duration is uncertain.
+- B – This is why "lung- and diaphragm-protective ventilation" avoids both over-assistance and excessive effort.
+- D – Nutrition supports, but cannot replace, exercise.
+- E – Rectus femoris cross-sectional area and quadriceps thickness can be measured without cooperation.
+
+**Ref:** Kress JP, Hall JB. *N Engl J Med* 2014;370:1626–1635; Lewis K, et al. PADIS focused update. *Crit Care Med* 2025;53:e711–e727.
+
+Review: [W32/D5](#W32-D5)
+
+</details>
+
+**21.** Investigators plan a cluster-randomised trial of a sedation protocol in which each participating ICU will enrol about 100 patients. An individually randomised trial would need 2,000 patients, and the intracluster correlation coefficient is estimated at 0.02. Approximately how many patients does the cluster trial need?
+
+- A. 2,000
+- B. 2,040
+- C. 4,000
+- D. 5,960
+- E. 8,000
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Outcomes within a cluster are correlated, so each patient adds less information. Design effect = 1 + (m − 1) × ICC = 1 + 99 × 0.02 = 2.98. Required sample = 2,000 × 2.98 ≈ 5,960 patients.
+
+**Why not the others:**
+- A – This ignores clustering and would leave the trial badly underpowered.
+- B – This uses 1 + ICC (1.02) as the design effect, omitting the cluster size.
+- C – This simply doubles the sample and underestimates the design effect.
+- E – This overestimates the inflation for this ICC and cluster size.
+
+**EDIC trap:** Cluster trials always need more patients than individually randomised trials – larger clusters and higher ICCs make it worse.
+
+**Ref:** Grimes DA, Schulz KF. *Lancet* 2002;359:57–61.
+
+Review: [W33/D1](#W33-D1)
+
+</details>
+
+**22.** Regarding sources of systematic error in ICU research:
+
+- A. Hand-hygiene compliance that rises only during announced audits illustrates the Hawthorne effect. — T / F
+- B. Patients enrolled because of a very high lactate whose next value is lower, even without treatment, illustrate regression to the mean. — T / F
+- C. Recall bias is mainly a problem of prospective cohort studies. — T / F
+- D. Increasing the sample size reduces attrition bias. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Behaviour changes because people know they are being observed; unobtrusive measurement limits it.
+- B (True) – Extreme values tend to move towards the average on re-measurement; only a control group separates this from a treatment effect.
+- C (False) – Recall bias affects case–control studies, in which cases remember past exposures better than controls.
+- D (False) – Bias is systematic error and is not reduced by a larger sample; attrition bias is limited by complete follow-up, ITT and sensitivity analyses.
+
+**Ref:** Grimes DA, Schulz KF. *Lancet* 2002;359:248–252; Sterne JAC, et al. RoB 2. *BMJ* 2019;366:l4898.
+
+Review: [W33/D1](#W33-D1)
+
+</details>
+
+**23.** A non-inferiority RCT compares a cheaper balanced crystalloid with Plasma-Lyte in 4,000 ICU patients. The pre-specified non-inferiority margin for 90-day mortality is 3 %. The risk difference (new − standard) is 0.8 % (95 % CI −1.2 to 2.8 %) in the intention-to-treat analysis and 1.5 % (95 % CI −0.8 to 3.8 %) in the per-protocol analysis. Which conclusion is most appropriate?
+
+- A. Non-inferiority is shown, because the ITT analysis is always decisive
+- B. Non-inferiority is not robustly shown: ITT is anti-conservative here, and the per-protocol upper bound exceeds the margin
+- C. The new fluid is superior, because the lower confidence limits are below zero
+- D. The new fluid is inferior, because the per-protocol point estimate is positive
+- E. Equivalence is shown, because both confidence intervals include zero
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Non-inferiority requires the upper CI bound for harm to lie below the margin. The ITT bound (2.8 %) does, but the per-protocol bound (3.8 %) does not. In non-inferiority trials, non-adherence makes the arms look alike, so ITT favours a false conclusion of non-inferiority; both analyses should agree.
+
+**Why not the others:**
+- A – ITT is the standard for superiority trials, but it is anti-conservative for non-inferiority.
+- C – Superiority would need the whole CI below zero.
+- D – A positive point estimate with a CI crossing zero does not show inferiority.
+- E – Equivalence requires the whole CI inside ± margin.
+
+**Ref:** Grimes DA, Schulz KF. *Lancet* 2002;359:57–61; Hopewell S, et al. CONSORT 2025. *BMJ* 2025;389:e081123.
+
+Review: [W33/D1](#W33-D1), [W33/D3](#W33-D3)
+
+</details>
+
+**24.** A database study of 9,000 ventilated patients reports that those who were mobilised out of bed at any time during their ICU stay had 45 % lower mortality than those never mobilised. All of the following would help to address immortal time bias EXCEPT:
+
+- A. A landmark analysis comparing patients according to their status on a fixed day
+- B. Modelling mobilisation as a time-dependent exposure
+- C. Emulating a target trial with eligibility, treatment assignment and start of follow-up aligned at time zero
+- D. Defining exposure only by information available at time zero, such as the mobilisation protocol assigned on day 1
+- E. Doubling the size of the database by adding a second national registry
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** To be mobilised, a patient has to survive long enough, so the exposed group is guaranteed a period without death. This is a systematic error, and more patients only make a biased estimate more precise.
+
+**Why not the others:**
+- A – A landmark analysis classifies patients at a fixed time and excludes earlier deaths from both groups.
+- B – Time-dependent exposure counts the pre-mobilisation time as unexposed.
+- C – Aligning time zero is the core of target trial emulation (Hernán & Robins), now reported with the 21-item TARGET 2025 guideline.
+- D – Using only baseline information avoids classifying patients by their future.
+
+**Ref:** Hernán MA, Robins JM. *Am J Epidemiol* 2016;183:758–764; Cashin AG, et al. TARGET. *JAMA* 2025;334:1084–1093.
+
+Review: [W33/D1](#W33-D1)
+
+</details>
+
+**25.** A 45-year-old ventilated man after abdominal surgery has a clinical pre-test probability of ventilator-associated pneumonia of 20 %. A new rapid test with a positive likelihood ratio of 6 is positive. What is the post-test probability of pneumonia?
+
+- A. 26 %
+- B. 50 %
+- C. 60 %
+- D. 75 %
+- E. 86 %
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Convert probability to odds, multiply by the LR, and convert back. Pre-test odds = 0.2 / 0.8 = 0.25; post-test odds = 0.25 × 6 = 1.5; probability = 1.5 / 2.5 = 60 %.
+
+**Why not the others:**
+- A – This adds 6 percentage points – LRs multiply odds, they do not add to probabilities.
+- B – This is roughly McGee's rule-of-thumb for an LR of 5 (+30 %), an approximation.
+- D – This overestimates the post-test odds.
+- E – 86 % is the result if the pre-test probability had been 50 % (odds 1 × 6 = 6 → 6/7).
+
+**EDIC trap:** Multiply odds, not probabilities; the same positive test means much less when pre-test probability is low.
+
+**Ref:** Grimes DA, Schulz KF. *Lancet* 2005;365:1500–1505.
+
+Review: [W33/D2](#W33-D2)
+
+</details>
+
+**26.** A diagnostic accuracy study of a urinary biomarker for sepsis-associated AKI is being appraised. Regarding bias in such studies:
+
+- A. If only biomarker-positive patients undergo the reference standard (partial verification), sensitivity is underestimated. — T / F
+- B. Using the biomarker result when adjudicating the reference diagnosis (incorporation bias) tends to underestimate accuracy. — T / F
+- C. Comparing very sick cases with healthy volunteers (spectrum bias) tends to overestimate sensitivity and specificity. — T / F
+- D. QUADAS-2 assesses risk of bias in five domains, including blinding of outcome assessors. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – T, D – F.**
+
+- A (False) – Partial (work-up) verification overestimates sensitivity and underestimates specificity, because false negatives are never found.
+- B (False) – Incorporation bias overestimates accuracy: the test is partly compared with itself.
+- C (True) – A "diagnostic case–control" design removes the difficult intermediate cases seen in practice.
+- D (False) – QUADAS-2 has four domains: patient selection, index test, reference standard, and flow and timing. STARD 2015 is the reporting checklist.
+
+**Ref:** Bossuyt PM, et al. STARD 2015. *BMJ* 2015;351:h5527; Grimes DA, Schulz KF. *Lancet* 2002;359:881–884.
+
+Review: [W33/D2](#W33-D2)
+
+</details>
+
+**27.** Two ICU nurses independently assess 120 patients with the CAM-ICU, and a new non-invasive cardiac output device is compared with thermodilution in the same unit. Regarding measures of agreement:
+
+- A. Agreement between the nurses on delirium (present/absent) beyond that expected by chance is measured by Cohen's kappa. — T / F
+- B. A kappa above 0.8 indicates very good agreement. — T / F
+- C. A correlation coefficient of 0.95 between the device and thermodilution shows that the two methods can be used interchangeably. — T / F
+- D. A Bland–Altman plot displays the mean bias and limits of agreement between the two cardiac output methods. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – Kappa corrects raw agreement for the agreement expected by chance alone.
+- B (True) – Values above 0.8 are conventionally "very good".
+- C (False) – Correlation measures association, not agreement: one method can read systematically 30 % higher and still correlate perfectly.
+- D (True) – Bias (mean difference) and 95 % limits of agreement show whether the difference is clinically acceptable; for continuous data the intraclass correlation is an alternative.
+
+**Ref:** Bossuyt PM, et al. STARD 2015. *BMJ* 2015;351:h5527; Ray P, et al. *Anesthesiology* 2010;112:1023–1040.
+
+Review: [W33/D2](#W33-D2)
+
+</details>
+
+**28.** A new point-of-care test for invasive candidiasis is evaluated in 200 ICU patients, 50 of whom have the disease. The test is positive in 40 of the patients with the disease and in 30 of those without it. What is its negative predictive value?
+
+- A. 57 %
+- B. 75 %
+- C. 80 %
+- D. 92 %
+- E. 96 %
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Diseased: TP 40, FN 10. Non-diseased (150): FP 30, TN 120. NPV = TN / (TN + FN) = 120 / 130 = 92 %.
+
+**Why not the others:**
+- A – This is the PPV: 40 / 70 = 57 %.
+- B – 75 % is the proportion without disease (150/200), not a test property.
+- C – Sensitivity (40/50), specificity (120/150) and accuracy (160/200) are all 80 % here – none of them is the NPV.
+- E – This overestimates the NPV for this table.
+
+**EDIC trap:** PPV and NPV depend on prevalence; in a population with less candidiasis the NPV would be even higher and the PPV lower.
+
+**Ref:** Grimes DA, Schulz KF. *Lancet* 2002;359:881–884.
+
+Review: [W33/D2](#W33-D2)
+
+</details>
+
+**29.** In an RCT of a new ventilation strategy, 28-day mortality is 50 % in the control group and 25 % in the intervention group. What is the odds ratio for death with the intervention?
+
+- A. 0.25
+- B. 0.33
+- C. 0.50
+- D. 0.67
+- E. 0.75
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Odds = p / (1 − p). Intervention: 0.25 / 0.75 = 0.333; control: 0.5 / 0.5 = 1.0. OR = 0.333 / 1.0 ≈ 0.33.
+
+**Why not the others:**
+- A – 0.25 is the absolute risk reduction expressed as a fraction (ARR 25 %, NNT 4).
+- C – 0.50 is the relative risk (25 % / 50 %).
+- D – This is not derived from these odds.
+- E – 0.75 is the survival in the intervention arm.
+
+**EDIC trap:** With common outcomes such as ICU mortality, the OR lies further from 1 than the RR and overstates the effect if read as a relative risk; OR ≈ RR only when the outcome is rare (< ~10 %).
+
+**Ref:** Davies HTO, et al. *BMJ* 1998;316:989–991.
+
+Review: [W33/D3](#W33-D3)
+
+</details>
+
+**30.** A meta-analysis reports, for a sepsis intervention, an absolute risk reduction in 90-day mortality of 2 % (95 % CI −1 % to 5 %). Regarding the number needed to treat and its application:
+
+- A. The point estimate of the NNT is 50. — T / F
+- B. The 95 % CI for the NNT runs from NNTB 20 through infinity to NNTH 100. — T / F
+- C. For a patient with a baseline risk of 50 % and a relative risk reduction of 20 %, the NNT would be 10. — T / F
+- D. Because the NNT is derived from relative effects, it does not depend on the follow-up period. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – NNT = 1 / ARR = 1 / 0.02 = 50.
+- B (True) – Reciprocals of the CI limits: 1 / 0.05 = 20 (benefit) and 1 / 0.01 = 100 (harm). Because the ARR CI crosses 0, the NNT interval passes through infinity (Altman).
+- C (True) – ARR = baseline risk × RRR = 0.5 × 0.2 = 10 %, so NNT = 10; high-risk patients gain more from the same relative effect.
+- D (False) – The NNT is derived from the absolute risk difference and always refers to a time horizon (here 90 days).
+
+**Ref:** Altman DG. *BMJ* 1998;317:1309–1312; Laupacis A, et al. *N Engl J Med* 1988;318:1728–1733.
+
+Review: [W33/D3](#W33-D3)
+
+</details>
+
+**31.** An RCT reports a neutral primary outcome, but its authors test 10 independent secondary outcomes, each at α = 0.05, and highlight the one that is "significant". If none of the interventions has a true effect, what is the approximate probability of at least one false-positive result?
+
+- A. 40 %
+- B. 5 %
+- C. 10 %
+- D. 50 %
+- E. 64 %
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** P(no false positive) = 0.95¹⁰ ≈ 0.60, so P(at least one) ≈ 1 − 0.60 = 40 %. Multiplicity inflates the type I error; secondary findings of a failed trial are only hypothesis-generating.
+
+**Why not the others:**
+- B – 5 % is the error rate per single test.
+- C – This would need about two tests.
+- D – This overestimates the probability for 10 tests.
+- E – 64 % is the figure for 20 independent tests.
+
+**EDIC trap:** Corrections include Bonferroni (α / k) and hierarchical (gatekeeping) testing of secondary outcomes.
+
+**Ref:** Pocock SJ, Stone GW. *N Engl J Med* 2016;375:861–870.
+
+Review: [W33/D3](#W33-D3)
+
+</details>
+
+**32.** A trial of a new antifungal strategy in ICU patients shows Kaplan–Meier survival curves and reports a hazard ratio for death of 0.80 (95 % CI 0.66–0.97). All of the following statements are correct EXCEPT:
+
+- A. The hazard ratio comes from a Cox proportional hazards model
+- B. It assumes that the ratio of hazards is roughly constant over time, so the curves should not cross
+- C. An HR of 0.80 means that exactly 20 % fewer patients had died by day 90
+- D. The 95 % CI excludes 1, so the result is significant at the 5 % level
+- E. The log-rank test compares the two survival curves
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** The HR is a ratio of instantaneous event rates throughout follow-up, not a risk ratio at a fixed time point. It may be close to the RR when events are uncommon, but it is not identical.
+
+**Why not the others:**
+- A – Cox regression on time-to-event data produces HRs.
+- B – Crossing curves suggest that the proportional hazards assumption is violated.
+- D – For ratios, a CI excluding 1 means p < 0.05.
+- E – The log-rank test is the usual comparison of Kaplan–Meier curves.
+
+**EDIC trap:** Case–control studies and logistic regression give ORs; cohort studies and RCTs give RRs; Cox regression gives HRs.
+
+**Ref:** Laupacis A, et al. *N Engl J Med* 1988;318:1728–1733; Guérin C, et al. PROSEVA. *N Engl J Med* 2013;368:2159–2168.
+
+Review: [W33/D3](#W33-D3)
+
+</details>
+
+**33.** A two-arm RCT of 800 patients reports lower 28-day mortality with a new drug (Fisher's exact p = 0.03). The fragility index is 4, and 9 patients were lost to follow-up. Which statement is correct?
+
+- A. The fragility quotient is 0.005, and because more patients were lost than the fragility index, the missing outcomes alone could overturn statistical significance
+- B. The result is robust, because a fragility index above 3 is the accepted threshold
+- C. The fragility index cannot be calculated with Fisher's exact test
+- D. A fragility quotient of 0.5 means that half of the patients would have to change outcome
+- E. Losses to follow-up are irrelevant, because the index concerns only the intervention arm
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Fragility quotient = FI / total sample = 4 / 800 = 0.005 (0.5 %). Four patients changing from survivor to death in the group with fewer events would make p ≥ 0.05; nine unknown outcomes are more than enough to do this.
+
+**Why not the others:**
+- B – There is no accepted threshold for "robust"; in multicentre critical care trials the median FI is only 2.
+- C – The FI is defined with Fisher's exact test.
+- D – The quotient is 0.005, not 0.5.
+- E – The FI changes events in the group with fewer events, which may be either arm; losses in both arms matter.
+
+**Ref:** Walsh M, et al. *J Clin Epidemiol* 2014;67:622–628; Ridgeon EE, et al. *Crit Care Med* 2016;44:1278–1284.
+
+Review: [W33/D4](#W33-D4)
+
+</details>
+
+**34.** Regarding Bayesian interpretation of critical care trials:
+
+- A. A Bayesian reanalysis of ANDROMEDA-SHOCK (HR 0.75, p = 0.06) found a high probability that targeting capillary refill time reduced mortality. — T / F
+- B. A Bayesian reanalysis of the ART trial found a high probability that prolonged high-pressure recruitment manoeuvres gave a clinically meaningful benefit. — T / F
+- C. A Bayes factor above 10 is conventionally regarded as strong evidence. — T / F
+- D. A 95 % credible interval means that 95 % of intervals from repeated trials would contain the true value. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – This contributed to the design of ANDROMEDA-SHOCK-2.
+- B (False) – Zampieri's reanalysis showed a high probability of harm and a very low probability of meaningful benefit across priors.
+- C (True) – The Bayes factor is the ratio of the likelihood of the data under two hypotheses – how much the data should shift our odds.
+- D (False) – That is the definition of a frequentist confidence interval. A credible interval gives a direct 95 % probability that the true value lies within it, given the model and prior.
+
+**Ref:** Zampieri FG, et al. *Am J Respir Crit Care Med* 2021;203:543–552; Goligher EC, et al. *JAMA* 2018;320:2251–2259.
+
+Review: [W33/D4](#W33-D4)
+
+</details>
+
+**35.** A Bayesian analysis of an RCT of a new vasopressor strategy in septic shock, using a minimally informative prior, reports posterior probabilities of 94 % for any mortality reduction (RR < 1), 40 % for an absolute risk reduction of at least 2 % (the pre-specified minimal clinically important difference) and 6 % for harm. Which interpretation is most appropriate?
+
+- A. The treatment is proven effective, because the probability of benefit exceeds 90 %
+- B. The corresponding two-sided p-value must be exactly 0.06
+- C. The treatment is probably harmful
+- D. About 94 % of treated patients will benefit
+- E. Some benefit is probable, but a clinically important benefit is less likely than not, so the case for meaningful benefit remains uncertain
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** A high probability of any benefit can coexist with a low probability of a meaningful benefit. Here a worthwhile effect is less likely than not.
+
+**Why not the others:**
+- A – Probabilities are not proof, and "any benefit" includes trivial effects.
+- B – Posterior probabilities and p-values answer different questions (P(hypothesis | data) vs P(data | H₀)); they cannot be converted exactly.
+- C – The probability of harm is only 6 %.
+- D – Posterior probabilities describe the average treatment effect, not the proportion of patients who respond.
+
+**Ref:** Zampieri FG, et al. *Am J Respir Crit Care Med* 2021;203:543–552; Wasserstein RL, Lazar NA. *Am Stat* 2016;70:129–133.
+
+Review: [W33/D4](#W33-D4)
+
+</details>
+
+**36.** A research network designs a platform trial for severe community-acquired pneumonia modelled on REMAP-CAP. All of the following are features of that design EXCEPT:
+
+- A. Response-adaptive randomisation favouring arms that are performing better
+- B. Several domains (e.g. antibiotics, corticosteroids, immunomodulation, anticoagulation) tested at the same time
+- C. Pre-specified posterior probability thresholds for superiority (e.g. > 99 %) and futility
+- D. A single final analysis after a fixed sample size, with no interim analyses
+- E. Type I error properties explored by simulation
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** REMAP-CAP is a Bayesian adaptive platform with frequent interim analyses; arms can be stopped or added when pre-specified probability thresholds are crossed.
+
+**Why not the others:**
+- A – Response-adaptive randomisation is a defining feature.
+- B – Patients can be randomised in several domains simultaneously.
+- C – For example, the IL-6 receptor antagonist domain reported posterior probabilities of superiority > 99.9 % (tocilizumab) and 99.5 % (sarilumab).
+- E – Because classical α control does not apply directly, operating characteristics are assessed by simulation.
+
+**EDIC trap:** RECOVERY was also a platform trial, but a frequentist large simple pragmatic one.
+
+**Ref:** Angus DC, et al. *Ann Am Thorac Soc* 2020;17:879–891; REMAP-CAP Investigators. *N Engl J Med* 2021;384:1491–1502.
+
+Review: [W33/D4](#W33-D4), [W33/D1](#W33-D1)
+
+</details>
+
+**37.** Regarding the elements of a forest plot of RCTs that report risk ratios for mortality:
+
+- A. The size of each square reflects the weight of that study. — T / F
+- B. The width of the diamond represents the 95 % CI of the pooled estimate. — T / F
+- C. The vertical line of no effect is drawn at 0. — T / F
+- D. When heterogeneity is present, a random-effects prediction interval is usually wider than the CI of the pooled estimate. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – Weights are usually the inverse of the variance, so large precise trials have large squares.
+- B (True) – The centre of the diamond is the pooled point estimate.
+- C (False) – For ratios (RR, OR, HR, on a log scale) the line of no effect is 1; it is 0 only for differences.
+- D (True) – The prediction interval shows where the effect in a new setting is expected to lie and is the most honest display of heterogeneity.
+
+**EDIC trap:** Always check which side is labelled "favours intervention".
+
+**Ref:** Higgins JPT, et al. *BMJ* 2003;327:557–560; Page MJ, et al. PRISMA 2020. *BMJ* 2021;372:n71.
+
+Review: [W33/D5](#W33-D5)
+
+</details>
+
+**38.** A network meta-analysis compares propofol, dexmedetomidine and midazolam for ICU sedation using direct and indirect comparisons. Regarding this and related methods:
+
+- A. Indirect comparisons are valid only if effect modifiers are similarly distributed across the comparisons (transitivity). — T / F
+- B. SUCRA rankings establish which drug is definitively best. — T / F
+- C. An individual patient data meta-analysis cannot perform patient-level subgroup analyses. — T / F
+- D. A fixed-effect model gives small studies more weight than a random-effects model. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – Transitivity, together with consistency between direct and indirect estimates, is required.
+- B (False) – Rankings are easily over-interpreted; they ignore the size and precision of differences.
+- C (False) – Patient-level subgroup and time-to-event analyses with consistent definitions are the main advantage of IPD meta-analysis.
+- D (False) – The reverse: the random-effects model adds between-study variance (τ²), making weights more similar, so small studies gain relative weight.
+
+**Ref:** Higgins JPT, et al. *BMJ* 2003;327:557–560; Guyatt G, et al. Core GRADE 1. *BMJ* 2025;389:e081903.
+
+Review: [W33/D5](#W33-D5)
+
+</details>
+
+**39.** A guideline panel issues a STRONG recommendation although the certainty of the evidence is low. According to GRADE, which situation best justifies this?
+
+- A. Most panel members are personally convinced by their clinical experience
+- B. A life-threatening condition in which a low-risk, inexpensive intervention may help
+- C. A large observational cohort shows a small benefit (RR 0.90)
+- D. An expensive intervention with uncertain benefit and possible harm
+- E. Several small RCTs with high heterogeneity (I² 80 %) all suggesting benefit
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** GRADE allows strong recommendations with low or very low certainty in a few "paradigmatic situations", e.g. a life-threatening situation in which a low-risk intervention may help, or low-certainty benefit set against high-certainty harm or cost (strong against).
+
+**Why not the others:**
+- A – Opinion does not replace the Evidence-to-Decision framework.
+- C – Observational evidence starts low and is not upgraded for a small effect (a large effect needs RR < 0.5).
+- D – This situation fits a conditional recommendation or one against the intervention.
+- E – Unexplained heterogeneity leads to downgrading for inconsistency.
+
+**Ref:** Guyatt GH, et al. *BMJ* 2008;336:924–926; Guyatt G, et al. Core GRADE 1. *BMJ* 2025;389:e081903.
+
+Review: [W33/D5](#W33-D5)
+
+</details>
+
+**40.** A meta-analysis of 6 small RCTs of a new fluid in sepsis reports I² = 0 % and a pooled RR for mortality of 0.88 (95 % CI 0.75–1.03). Regarding its interpretation:
+
+- A. An I² of 0 % in 6 small trials proves the absence of heterogeneity. — T / F
+- B. The result shows that the fluid reduces mortality by 12 %. — T / F
+- C. Egger's test reliably detects publication bias with these 6 trials. — T / F
+- D. Switching to a random-effects model will make the confidence interval narrower. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – F, D – F.**
+
+- A (False) – I² and Cochran's Q are imprecise and have low power with few studies; τ² and the prediction interval describe heterogeneity better.
+- B (False) – The CI includes 1, so the effect may range from a 25 % reduction to a 3 % increase; this is inconclusive, and imprecision would also downgrade certainty.
+- C (False) – Egger's regression test is meaningful only with at least 10 studies.
+- D (False) – With τ² ≈ 0 the random-effects result is essentially the same; when heterogeneity is present, its CI is wider, never narrower.
+
+**Ref:** Higgins JPT, et al. *BMJ* 2003;327:557–560; Egger M, et al. *BMJ* 1997;315:629–634.
+
+Review: [W33/D5](#W33-D5)
+
+</details>
+
+**41.** A 2-year-old girl with pneumonia is treated with high-flow nasal cannula; her SpO₂ is 92 % on FiO₂ 0.46 (SpO₂/FiO₂ 200). She receives no vasoactive drug, her lactate is 3.8 mmol/L and her MAP is normal for age. Platelets are 85 × 10⁹/L, INR 1.2, D-dimer 3.5 mg/L FEU and fibrinogen 250 mg/dL; GCS is 14 with reactive pupils. What is her Phoenix Sepsis Score and category?
+
+- A. PSS 3 – sepsis without septic shock
+- B. PSS 4 – septic shock, because lactate is above 2 mmol/L
+- C. PSS 2 – sepsis, because the respiratory component scores 0 when the child is not ventilated
+- D. PSS 4 – sepsis, because an SpO₂/FiO₂ of 148–220 scores 2 respiratory points
+- E. PSS 1 – no sepsis, because D-dimer is not part of the score
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Respiratory: SpO₂/FiO₂ < 292 on any respiratory support = 1 point (without invasive ventilation the maximum is 1). Coagulation: platelets < 100 (1) + D-dimer > 2 mg/L FEU (1) = 2. Cardiovascular 0 (lactate < 5, no vasoactive, normal MAP), neurological 0 (GCS > 10). PSS 3 ≥ 2 = sepsis; no cardiovascular point = no septic shock.
+
+**Why not the others:**
+- B – The Phoenix lactate threshold is 5 mmol/L, not 2.
+- C – Any respiratory support with an S/F < 292 scores 1.
+- D – 2 or 3 respiratory points require invasive ventilation.
+- E – D-dimer is one of the four coagulation items.
+
+**Ref:** Schlapbach LJ, et al. *JAMA* 2024;331:665–674; Sanchez-Pinto LN, et al. *JAMA* 2024;331:675–686.
+
+Review: [W34/D1](#W34-D1)
+
+</details>
+
+**42.** Regarding the 2024 Phoenix criteria for paediatric sepsis:
+
+- A. Variables that were not measured score 0. — T / F
+- B. The SpO₂/FiO₂ ratio is used only when SpO₂ is 97 % or less. — T / F
+- C. In the higher-resource derivation sites, children meeting Phoenix sepsis criteria had an in-hospital mortality of about 7 %. — T / F
+- D. The criteria apply to neonates during their birth hospitalisation. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – The score can therefore be calculated with whatever data are available, which matters in low-resource settings.
+- B (True) – Above 97 % the oxyhaemoglobin dissociation curve is flat and the ratio is unreliable.
+- C (True) – Mortality was 7.1 % in higher-resource and 28.5 % in lower-resource settings (septic shock 10.8 % and 33.5 %).
+- D (False) – Phoenix covers children < 18 years but excludes neonates during the birth hospitalisation and those with a post-conceptional age < 37 weeks.
+
+**Ref:** Schlapbach LJ, et al. *JAMA* 2024;331:665–674; Sanchez-Pinto LN, et al. *JAMA* 2024;331:675–686.
+
+Review: [W34/D1](#W34-D1)
+
+</details>
+
+**43.** A 6-year-old boy with steroid-dependent nephrotic syndrome, on long-term prednisolone, develops septic shock from peritonitis. After 40 mL/kg crystalloid he needs adrenaline 0.1 µg/kg/min, and his blood pressure is now stable. What is the most appropriate approach to corticosteroids?
+
+- A. No hydrocortisone, because SSC 2026 suggests against it once haemodynamics are stable
+- B. Give hydrocortisone only after a random cortisol confirms adrenal insufficiency
+- C. Give high-dose methylprednisolone 30 mg/kg
+- D. Give stress-dose IV hydrocortisone, because chronic steroid use puts him at risk of adrenal insufficiency
+- E. Give fludrocortisone alone
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** SSC 2026 suggests against routine hydrocortisone when fluids and vasoactives restore stability. Stress-dose hydrocortisone remains indicated for suspected or documented adrenal insufficiency – chronic steroid use, hypopituitarism, congenital adrenal hyperplasia or purpura fulminans.
+
+**Why not the others:**
+- A – The "suggest against" applies to children without risk factors for adrenal insufficiency.
+- B – Treatment should not wait for a test in a child at clear risk.
+- C – High-dose methylprednisolone has no role in septic shock.
+- E – A mineralocorticoid alone does not replace the missing glucocorticoid.
+
+**EDIC trap:** Etomidate is also avoided for intubation (adrenal suppression); ketamine is preferred.
+
+**Ref:** Weiss SL, et al. SSC children 2026. *Pediatr Crit Care Med* 2026.
+
+Review: [W34/D1](#W34-D1)
+
+</details>
+
+**44.** Regarding fluids and vasoactive drugs in paediatric septic shock (SSC 2026 and recent trials):
+
+- A. In PRoMPT BOLUS (8,482 children), major adverse kidney events within 30 days did not differ between balanced fluid and 0.9 % saline. — T / F
+- B. SSC 2026 recommends adrenaline over noradrenaline as the first-line vasoactive drug for all children. — T / F
+- C. Where intensive care is unavailable, SSC 2026 strongly recommends against fluid boluses in children with sepsis but without hypotension. — T / F
+- D. Crystalloids are suggested in preference to albumin for initial resuscitation. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – 3.4 % vs 3.0 % (RR 1.1; 95 % CI 0.88–1.4), with no mortality difference; either fluid is acceptable.
+- B (False) – In 2026 there was insufficient evidence to choose: adrenaline suits low-output "cold" shock, noradrenaline vasodilated "warm" shock. Dopamine is no longer used (Ventura 2015).
+- C (True) – Based on FEAST (48-h mortality 10.6 % and 10.5 % with boluses vs 7.3 % without); the only high-certainty recommendation in the guideline.
+- D (True) – Conditional, moderate certainty; balanced crystalloids are weakly preferred to saline.
+
+**Ref:** Weiss SL, et al. *Pediatr Crit Care Med* 2026; Maitland K, et al. FEAST. *N Engl J Med* 2011;364:2483–2495; Balamuth F, et al. PRoMPT BOLUS. *N Engl J Med* 2026.
+
+Review: [W34/D1](#W34-D1)
+
+</details>
+
+**45.** A 4-year-old boy (16 kg) with myocarditis has a broad-complex tachycardia at 240/min. He has a palpable pulse but poor perfusion and is drowsy. After sedation, synchronised cardioversion is planned. What is the energy of the first shock according to ERC 2025?
+
+- A. 8 J
+- B. 16 J
+- C. 32 J
+- D. 64 J
+- E. 120 J
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Synchronised cardioversion in children starts at 1 J/kg (16 J) and is increased to 2 J/kg if unsuccessful.
+
+**Why not the others:**
+- A – 0.5 J/kg is below the recommended starting energy.
+- C – 2 J/kg (32 J) is the second attempt.
+- D – 4 J/kg (64 J) is the unsynchronised defibrillation energy for pulseless VF/VT.
+- E – This is in the adult range and far above the weight-based dose.
+
+**EDIC trap:** In refractory VF (more than 5 shocks), ERC 2025 allows stepwise escalation of defibrillation energy up to 8 J/kg (max 360 J).
+
+**Ref:** Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W34/D2](#W34-D2)
+
+</details>
+
+**46.** A previously well 6-year-old girl of average build needs emergency intubation, and no length-based tape is available. Regarding age-based estimates (ERC/APLS):
+
+- A. Her estimated weight by the formula for 5–12 years is about 25 kg. — T / F
+- B. A cuffed tracheal tube with an internal diameter of 5.0 mm is appropriate. — T / F
+- C. The oral tube depth at the lips is about 15 cm. — T / F
+- D. If she had a cardiac arrest, the adrenaline dose would be about 250 µg. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – (3 × age) + 7 = 25 kg.
+- B (True) – Cuffed ID ≈ age/4 + 3.5 = 5.0 mm; cuffed tubes are recommended beyond the neonatal period, with cuff pressure monitored.
+- C (True) – Oral depth ≈ age/2 + 12 = 15 cm; confirm with capnography and chest radiograph.
+- D (True) – 10 µg/kg × 25 kg = 250 µg (maximum 1 mg).
+
+**EDIC trap:** ERC prefers length-based tapes or dosing apps to age formulae when available.
+
+**Ref:** Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W34/D2](#W34-D2)
+
+</details>
+
+**47.** A 10-year-old boy (30 kg) with anorexia nervosa and severe vomiting has a pulseless cardiac arrest; his potassium is 1.9 mmol/L. Alongside CPR, which potassium dose is recommended?
+
+- A. 3 mmol (0.1 mmol/kg) as a slow bolus
+- B. 10 mmol over 1 h
+- C. 30 mmol (1 mmol/kg, maximum 30 mmol): 2 mmol/min for 10 min, then the remainder
+- D. 60 mmol (2 mmol/kg) over 10 min
+- E. No potassium; give calcium chloride instead
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** In hypokalaemic arrest, ERC gives potassium 1 mmol/kg (maximum 30 mmol) IV at 2 mmol/min for 10 min, then the rest of the dose.
+
+**Why not the others:**
+- A – This dose is far too small to correct life-threatening hypokalaemia.
+- B – An hour-long infusion is too slow during cardiac arrest.
+- D – This exceeds both the weight-based dose and the maximum.
+- E – Calcium is used for hyperkalaemia; here potassium is the reversible cause.
+
+**EDIC trap:** Hypo- and hyperkalaemia belong to the "4 H" – look for reversible causes in every arrest.
+
+**Ref:** Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W34/D2](#W34-D2)
+
+</details>
+
+**48.** An 11-year-old boy with gastroenteritis arrives in hypovolaemic shock. In the ERC 2025 approach to shock in children, all of the following are correct EXCEPT:
+
+- A. In adolescents, the maximum single bolus is 500 mL
+- B. In cardiogenic shock, smaller boluses such as 5 mL/kg are given with careful reassessment
+- C. Noradrenaline is the first-line vasopressor if shock persists after about 30–40 mL/kg
+- D. Intraosseous access is used if IV access fails after 2 attempts or 5 minutes
+- E. The standard bolus is 20 mL/kg of 0.9 % saline
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** ERC 2025 uses boluses of 10 mL/kg of balanced isotonic crystalloid, reassessing after each, up to 40–60 mL/kg in the first hour.
+
+**Why not the others:**
+- A – The adolescent maximum was increased to 500 mL in 2025.
+- B – Smaller boluses avoid worsening a failing ventricle.
+- C – Noradrenaline is the first-line vasopressor, adrenaline the first-line inotrope, milrinone the inodilator.
+- D – Intraosseous access avoids delays in a shocked child.
+
+**Ref:** Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W34/D2](#W34-D2)
+
+</details>
+
+**49.** A 6-year-old boy has had influenza for 3 days. Over 12 hours he develops a barking cough, stridor, high fever and thick purulent secretions, and he looks toxic. Nebulised adrenaline produces no improvement. What is the most likely diagnosis and management?
+
+- A. Bacterial tracheitis – intubation is often needed, with anti-staphylococcal antibiotics and bronchoscopic toilet
+- B. Viral croup – repeat nebulised adrenaline, give dexamethasone and discharge after 4 h
+- C. Epiglottitis caused by *Haemophilus influenzae* b – examine the throat to confirm
+- D. Inhaled foreign body – urgent rigid bronchoscopy
+- E. Acute severe asthma – IV magnesium sulphate
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Bacterial tracheitis (mainly *Staphylococcus aureus* and streptococci, often after viral croup or influenza) starts like croup, but the child becomes toxic, has purulent secretions and does not respond to nebulised adrenaline.
+
+**Why not the others:**
+- B – Viral croup responds well to adrenaline, and the child is not toxic.
+- C – Epiglottitis develops over hours with drooling and no cough; the throat is never examined.
+- D – A foreign body causes sudden choking, not fever and toxicity.
+- E – Stridor is extrathoracic and inspiratory; asthma causes expiratory wheeze.
+
+**Ref:** Gates A, et al. *Cochrane Database Syst Rev* 2018;8:CD001955.
+
+Review: [W34/D3](#W34-D3)
+
+</details>
+
+**50.** A 4-year-old boy with pneumonia receives full-face-mask NIV with CPAP 6 cm H₂O on day 2. His PaO₂/FiO₂ is 220, the chest radiograph shows a new right lower lobe consolidation only, and cardiac function is normal. Regarding PALICC-2:
+
+- A. He meets the criteria for PARDS, although the opacity is unilateral. — T / F
+- B. If he were on high-flow nasal cannula at 1 L/kg/min with the same oxygenation, he would meet "possible PARDS". — T / F
+- C. If he were intubated with an oxygenation index of 17, he would have severe PARDS. — T / F
+- D. Surfactant is suggested routinely for severe PARDS. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – PALICC-2 requires only new opacities; on full-face-mask NIV/CPAP ≥ 5 cm H₂O, a P/F ≤ 300 (or S/F ≤ 250) qualifies.
+- B (False) – "Possible PARDS" requires HFNC ≥ 1.5 L/kg/min (or ≥ 30 L/min), or nasal CPAP/BiPAP.
+- C (True) – OI = FiO₂ × mean airway pressure × 100 / PaO₂; OI ≥ 16 (or OSI ≥ 12) is severe.
+- D (False) – PALICC-2 recommends against routine surfactant; prone positioning and HFOV are neither recommended nor discouraged.
+
+**Ref:** Emeriaud G, et al. PALICC-2. *Pediatr Crit Care Med* 2023;24:143–168.
+
+Review: [W34/D3](#W34-D3)
+
+</details>
+
+**51.** A previously healthy 20-month-old boy had a sudden choking episode while eating peanuts 2 days ago and has coughed since. He has right-sided wheeze and reduced air entry on the right, and an expiratory chest radiograph shows a hyperinflated right lung. SpO₂ is 95 % in air and he is coughing effectively. What is the most appropriate management?
+
+- A. Nebulised salbutamol and oral prednisolone
+- B. Dexamethasone and nebulised adrenaline
+- C. Back blows and chest thrusts in the emergency department
+- D. Rigid bronchoscopy under general anaesthesia
+- E. High-flow nasal cannula and observation
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Sudden choking at a typical age (1–3 years), unilateral wheeze and air-trapping (ball-valve effect) indicate an inhaled foreign body, which is removed by rigid bronchoscopy.
+
+**Why not the others:**
+- A – Bronchodilators and steroids treat asthma and delay diagnosis.
+- B – This is croup treatment; the obstruction is intrathoracic.
+- C – Back blows and thrusts are first aid for acute obstruction with an ineffective cough, not for a stable child with a distal bronchial foreign body.
+- E – Support does not remove the cause and risks complete obstruction or pneumonia.
+
+**Ref:** Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W34/D3](#W34-D3)
+
+</details>
+
+**52.** A 2-year-old girl with moderate croup is treated in the emergency department. All of the following statements are correct EXCEPT:
+
+- A. A single oral dose of dexamethasone 0.15 mg/kg appears similarly effective to 0.6 mg/kg
+- B. Humidified air reduces croup scores and is recommended
+- C. Nebulised adrenaline acts within 10–30 min and lasts about 2 h, so the child is observed for 2–4 h
+- D. Heliox can reduce the work of breathing as a bridge
+- E. If intubation is needed, a tube 0.5–1 mm smaller than predicted is used
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Humidified air has no proven benefit in croup.
+
+**Why not the others:**
+- A – Corticosteroids are given for all severities; lower doses appear similar, and prednisolone or nebulised budesonide are alternatives.
+- C – The so-called rebound is a return to baseline, not a worsening, but observation is needed.
+- D – Heliox lowers turbulent-flow resistance while steroids take effect.
+- E – Intubation (needed in < 1–3 % of admitted children) uses a smaller tube because of subglottic oedema; extubation follows when a leak develops.
+
+**Ref:** Bjornson CL, et al. *N Engl J Med* 2004;351:1306–1313; Gates A, et al. *Cochrane Database Syst Rev* 2018;8:CD001955.
+
+Review: [W34/D3](#W34-D3)
+
+</details>
+
+**53.** A 5-year-old girl (20 kg) is on day 1 after an appendicectomy and has been receiving 0.18 % saline with 4 % glucose. She has a generalised seizure; plasma sodium is 119 mmol/L and glucose 6 mmol/L. After airway support and a benzodiazepine, what is the most appropriate next treatment?
+
+- A. Restrict fluids to two-thirds of maintenance and recheck sodium in 6 h
+- B. Give 0.9 % saline 20 mL/kg over 1 h
+- C. Give furosemide with 0.9 % saline
+- D. Give 3 % saline to bring the sodium to 135 mmol/L within 6 h
+- E. Give 3 % saline 2–3 mL/kg (40–60 mL) over 10 min, repeated up to 2–3 times until the seizures stop, aiming for a rise of about 5 mmol/L
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Acute symptomatic hyponatraemia causes cerebral oedema; a hypertonic bolus (maximum ~100 mL) aims for a rapid rise of about 5 mmol/L. After that, correction is limited to < 8–10 mmol/L per 24 h, and maintenance fluid is changed to an isotonic solution.
+
+**Why not the others:**
+- A – Fluid restriction is far too slow for a seizing child.
+- B – Isotonic saline raises sodium only slightly and adds volume.
+- C – Diuretics have no role in acute symptomatic treatment.
+- D – This overshoots the safe correction limit and risks osmotic demyelination.
+
+**EDIC trap:** Hypotonic maintenance fluid plus non-osmotic ADH secretion after surgery causes hospital-acquired hyponatraemia – PIMS: hyponatraemia 4 % with Plasma-Lyte vs 11 % with 0.45 % saline.
+
+**Ref:** Feld LG, et al. *Pediatrics* 2018;142:e20183083; McNab S, et al. PIMS. *Lancet* 2015;385:1190–1197.
+
+Review: [W34/D4](#W34-D4)
+
+</details>
+
+**54.** A 15-year-old obese boy with type 2 diabetes presents with glucose 48 mmol/L, osmolality 352 mOsm/kg, pH 7.32, bicarbonate 19 mmol/L and small ketones. Regarding the hyperglycaemic hyperosmolar state (HHS):
+
+- A. These values meet the criteria for HHS rather than DKA. — T / F
+- B. His fluid deficit is likely to be larger than in typical DKA, around 12–15 %. — T / F
+- C. Insulin is started later than in DKA – when glucose no longer falls with fluids alone – and at a lower rate (0.025–0.05 U/kg/h). — T / F
+- D. Rhabdomyolysis, a malignant hyperthermia-like syndrome and thrombosis are recognised complications. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – HHS: glucose > 33.3 mmol/L, osmolality > 320 mOsm/kg, pH > 7.25, bicarbonate > 15 mmol/L and only small ketones.
+- B (True) – Boluses are ≥ 20 mL/kg, and the deficit is replaced over 24–48 h.
+- C (True) – Fluid alone lowers glucose; early insulin causes rapid osmolar shifts and circulatory collapse.
+- D (True) – Monitor CK and temperature, and watch for venous thrombosis.
+
+**Ref:** Glaser N, et al. ISPAD 2022. *Pediatr Diabetes* 2022;23:835–856.
+
+Review: [W34/D4](#W34-D4)
+
+</details>
+
+**55.** A 20-month-old girl with developmental regression and suspected mitochondrial disease has been convulsing for 20 min despite two doses of benzodiazepine. Which second-line drug is most appropriate?
+
+- A. A third dose of benzodiazepine
+- B. Valproate 40 mg/kg
+- C. Levetiracetam 40–60 mg/kg
+- D. A propofol infusion as the next step
+- E. No further drug until 30 minutes of seizure activity (t2) have passed
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Levetiracetam, phenytoin and valproate are equivalent as second-line agents (ConSEPT, EcLiPSE, ESETT – about half of patients stop seizing). Levetiracetam is often preferred because it can be infused quickly, needs no ECG monitoring and has fewer adverse effects.
+
+**Why not the others:**
+- A – More than two benzodiazepine doses cause respiratory depression without benefit.
+- B – Valproate is avoided in suspected mitochondrial or liver disease and in children < 2 years with a possible metabolic disorder.
+- D – Anaesthetic infusions are third-line (refractory) treatment, and propofol is used cautiously in children.
+- E – Treatment starts at 5 min (t1); t2 marks the risk of long-term damage, not a time to wait for.
+
+**Ref:** Kapur J, et al. ESETT. *N Engl J Med* 2019;381:2103–2113; Dalziel SR, et al. ConSEPT. *Lancet* 2019;393:2135–2145.
+
+Review: [W34/D4](#W34-D4)
+
+</details>
+
+**56.** Regarding the management of a 7-year-old child with suspected bacterial meningitis or with severe traumatic brain injury:
+
+- A. In meningitis, dexamethasone 0.15 mg/kg 6-hourly for 4 days should be started before or with the first antibiotic dose. — T / F
+- B. Lumbar puncture should be delayed if there are signs of raised ICP, coagulopathy, shock or prolonged seizures. — T / F
+- C. In severe TBI, the 2019 Brain Trauma Foundation paediatric guideline sets a minimum CPP of 60 mm Hg. — T / F
+- D. Prophylactic hypothermia to 32–33 °C is recommended after severe TBI to improve outcome. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Beyond the neonatal period, with ceftriaxone 80–100 mg/kg (± vancomycin); aciclovir if encephalitis is possible.
+- B (True) – Antibiotics must not wait for the puncture.
+- C (False) – The minimum CPP is 40 mm Hg, with an age-related target of 40–50 mm Hg; ICP is treated at ≥ 20 mm Hg.
+- D (False) – Prophylactic hypothermia is not recommended: Hutchison (32.5 °C) showed a trend to higher mortality (21 % vs 12 %), and Cool Kids was stopped for futility.
+
+**Ref:** Kochanek PM, et al. *Pediatr Crit Care Med* 2019;20(3S Suppl 1):S1–S82.
+
+Review: [W34/D4](#W34-D4)
+
+</details>
+
+**57.** A 5-month-old infant is investigated for possible physical abuse. Regarding skeletal and skin findings and their interpretation:
+
+- A. Classic metaphyseal lesions have low specificity for abuse, because they are common after accidental falls. — T / F
+- B. Posterior rib fractures are usually obvious on the first skeletal survey, so a repeat survey adds little. — T / F
+- C. The skeletal survey should be repeated after 11–14 days to detect healing fractures and clarify equivocal findings. — T / F
+- D. The colour of a bruise allows its age to be estimated reliably. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – T, D – F.**
+
+- A (False) – Classic metaphyseal ("corner" or "bucket-handle") lesions are highly specific for abuse.
+- B (False) – Posterior rib fractures, caused by squeezing the chest, are often occult acutely and become visible as they heal.
+- C (True) – A standardised survey (not a "babygram") is done in all children < 2 years with suspected abuse and repeated at 11–14 days.
+- D (False) – Bruises cannot be dated reliably by colour.
+
+**Ref:** Christian CW. *Pediatrics* 2015;135:e1337–e1354.
+
+Review: [W34/D5](#W34-D5)
+
+</details>
+
+**58.** A 7-month-old boy with macrocephaly and developmental delay has bilateral subdural collections and enlarged Sylvian fissures on MRI. There are no fractures, bruises or retinal haemorrhages, and coagulation studies are normal. Which additional investigation addresses an important medical mimic of abusive head trauma?
+
+- A. Urine organic acids for glutaric aciduria type 1
+- B. Sweat chloride test
+- C. Thyroid function tests
+- D. Karyotype for Down syndrome
+- E. Serum lactate dehydrogenase
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Glutaric aciduria type 1 causes macrocephaly, widened CSF spaces and subdural collections that can be mistaken for abuse. Urine organic acids are part of the work-up of any infant with subdural haemorrhage, alongside coagulation studies and a bone profile.
+
+**Why not the others:**
+- B – Cystic fibrosis does not cause subdural collections.
+- C – Thyroid disease is not an AHT mimic.
+- D – A karyotype does not explain subdural collections.
+- E – This is not a targeted test for any mimic.
+
+**EDIC trap:** A possible mimic does not end the evaluation – skeletal survey, ophthalmology within 24 h and safeguarding procedures still apply.
+
+**Ref:** Choudhary AK, et al. *Pediatr Radiol* 2018;48:1048–1065; Christian CW. *Pediatrics* 2015;135:e1337–e1354.
+
+Review: [W34/D5](#W34-D5)
+
+</details>
+
+**59.** A 3-month-old girl with an acute subdural haemorrhage is being evaluated for abusive head trauma (AHT). Regarding the clinical features and their interpretation:
+
+- A. In Maguire's pooled analysis, three or more of six features (apnoea, retinal haemorrhage, rib fractures, long-bone fractures, seizures, head/neck bruising) gave a positive predictive value for AHT above 85 %. — T / F
+- B. Retinal haemorrhages typical of AHT are few and confined to the posterior pole. — T / F
+- C. Short falls from a bed or sofa commonly cause severe intracranial injury with extensive retinal haemorrhage. — T / F
+- D. Apnoea at presentation is strongly associated with AHT. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – Retinal haemorrhage or rib fracture together with any one other feature also gave a PPV above 85 %.
+- B (False) – AHT typically causes multiple, multilayered haemorrhages extending to the ora serrata, sometimes with retinoschisis.
+- C (False) – The 2018 multi-society consensus states that short falls very rarely cause such injuries.
+- D (True) – Apnoea had an OR of about 6.9 and contributes to hypoxic–ischaemic injury.
+
+**Ref:** Maguire SA, et al. *Pediatrics* 2011;128:e550–e564; Choudhary AK, et al. *Pediatr Radiol* 2018;48:1048–1065.
+
+Review: [W34/D5](#W34-D5)
+
+</details>
+
+**60.** A ventilated 3-year-old with meningococcal sepsis is to be moved 60 km to a regional PICU by a specialist retrieval team. All of the following are appropriate EXCEPT:
+
+- A. Securing two reliable vascular access sites before departure
+- B. Continuous end-tidal CO₂ monitoring throughout
+- C. Carrying equipment, oxygen and batteries for the journey plus a 30–50 % reserve
+- D. Choosing a helicopter, because air transport is always faster door-to-door for distances under 100 km
+- E. Allowing a parent to accompany the child when this is safe and feasible
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** For distances under about 80–100 km, door-to-door time and the delay in mobilising an aircraft often favour road. Helicopters suit long distances or difficult terrain.
+
+**Why not the others:**
+- A – Two secure IV/IO sites, with vasoactive infusions on syringe drivers and spare syringes, are standard.
+- B – Continuous ETCO₂ is mandatory for ventilated transfers.
+- C – Reserves cover delays and equipment failure.
+- E – Family-centred care supports parental presence when safe.
+
+**EDIC trap:** Specialist retrieval teams were associated with lower risk-adjusted mortality (OR 0.58), but time-critical neurosurgical transfers go with the local team.
+
+**Ref:** Ramnarayan P, et al. *Lancet* 2010;376:698–704; Orr RA, et al. *Pediatrics* 2009;124:40–48.
+
+Review: [W34/D5](#W34-D5)
+
+</details>
+
+**61.** A 13-year-old girl (40 kg) with new-onset type 1 diabetes presents with DKA: pH 7.08, bicarbonate 6 mmol/L, K⁺ 4.6 mmol/L. The registrar, who usually treats adults, is planning the insulin infusion. Which plan follows the ISPAD 2022 paediatric guideline?
+
+- A. Insulin bolus 0.1 U/kg, followed immediately by 0.1 U/kg/h
+- B. Insulin 0.05–0.1 U/kg/h, started 1 h after fluid therapy has begun, with no bolus
+- C. Insulin 0.1 U/kg/h started at the same time as the first fluid bolus
+- D. Sodium bicarbonate first, because the pH is below 7.1
+- E. No potassium in the fluids until the serum level falls below 3.5 mmol/L
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** ISPAD 2022 starts regular insulin at 0.05–0.1 U/kg/h 1 h after fluids have begun, with no bolus, because a bolus or very early insulin increases the risk of cerebral injury and hypokalaemia. Adult practice (JBDS/2024 consensus) uses a fixed-rate infusion of 0.1 U/kg/h, also without a bolus, started with fluid resuscitation.
+
+**Why not the others:**
+- A – A bolus is not used in children.
+- C – This is adult-style timing; in children insulin waits 1 h.
+- D – Bicarbonate is associated with cerebral injury and is reserved for life-threatening hyperkalaemia or cardiovascular collapse.
+- E – Potassium (40 mmol/L) is added once K⁺ is < 5.5 mmol/L and urine output is confirmed; total-body K⁺ is depleted.
+
+**Ref:** Glaser N, et al. ISPAD 2022. *Pediatr Diabetes* 2022;23:835–856; Dhatariya KK, JBDS. *Diabet Med* 2022;39:e14788.
+
+Review: [W34/D4](#W34-D4), [W19/D1](#W19-D1)
+
+</details>
+
+**62.** Regarding severe traumatic brain injury in adults (Brain Trauma Foundation, 4th edition) compared with children (BTF paediatric guideline, 2019):
+
+- A. Adults are treated at an ICP above 22 mm Hg, whereas the paediatric guideline uses 20 mm Hg. — T / F
+- B. The adult CPP target is 60–70 mm Hg, and the paediatric minimum CPP is also 60 mm Hg. — T / F
+- C. Corticosteroids are recommended in paediatric but not in adult TBI. — T / F
+- D. Prophylactic hyperventilation to a PaCO₂ below 30 mm Hg is recommended in children during the first 48 h. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – BTF 4th edition moved the adult threshold from 20 to 22 mm Hg; many older trials (DECRA, Eurotherm) used 20.
+- B (False) – The paediatric minimum CPP is 40 mm Hg, with an age-related target of 40–50 mm Hg.
+- C (False) – Steroids are not recommended in either age group; CRASH showed higher mortality in adults.
+- D (False) – Prophylactic severe hyperventilation is avoided in both; brief hyperventilation is used only for impending herniation.
+
+**Ref:** Carney N, et al. *Neurosurgery* 2017;80:6–15; Kochanek PM, et al. *Pediatr Crit Care Med* 2019;20(3S Suppl 1):S1–S82.
+
+Review: [W15/D1](#W15-D1), [W34/D4](#W34-D4)
+
+</details>
+
+**63.** A 7-year-old girl with pneumonia is on high-flow nasal cannula at 1.5 L/kg/min. Her SpO₂/FiO₂ is 230, the chest radiograph shows a new left lower lobe consolidation only, and echocardiography is normal. How should her condition be classified?
+
+- A. Not PARDS, because the opacity is unilateral
+- B. Severe PARDS, because the SpO₂/FiO₂ is below 250
+- C. Not PARDS, because PALICC-2 requires invasive ventilation
+- D. ARDS according to the adult global definition, because she is on high-flow oxygen
+- E. "Possible PARDS" under PALICC-2, although she would not meet the adult Berlin or global ARDS definitions because the opacity is not bilateral
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** PALICC-2 accepts new (not necessarily bilateral) opacities and defines "possible PARDS" for children on nasal CPAP/BiPAP or HFNC ≥ 1.5 L/kg/min (or ≥ 30 L/min) who meet the oxygenation thresholds (S/F ≤ 250). Both adult definitions require bilateral opacities.
+
+**Why not the others:**
+- A – Bilaterality is not required in children.
+- B – Severity is graded by OI/OSI only in invasively ventilated children (OI ≥ 16 or OSI ≥ 12 = severe).
+- C – Non-invasive and "possible" categories exist.
+- D – The global definition also needs bilateral opacities (or bilateral ultrasound findings).
+
+**Ref:** Emeriaud G, et al. PALICC-2. *Pediatr Crit Care Med* 2023;24:143–168; Matthay MA, et al. *Am J Respir Crit Care Med* 2024;209:37–47.
+
+Review: [W34/D3](#W34-D3), [W10/D1](#W10-D1)
+
+</details>
+
+**64.** Regarding sepsis definitions in adults (Sepsis-3, SOFA-2) and in children (Phoenix 2024):
+
+- A. Adult Sepsis-3 septic shock requires a lactate above 4 mmol/L despite adequate fluids. — T / F
+- B. Under Phoenix, a child with suspected infection, a Phoenix Sepsis Score ≥ 2 and a lactate of 6 mmol/L has septic shock even without vasoactive drugs. — T / F
+- C. SOFA-2 bases its cardiovascular component on the combined noradrenaline and adrenaline dose. — T / F
+- D. Both definitions require an acute increase of at least 2 points from the baseline organ score. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – T, C – T, D – F.**
+
+- A (False) – Sepsis-3 septic shock = vasopressor for MAP ≥ 65 mm Hg and lactate > 2 mmol/L despite adequate fluids.
+- B (True) – A lactate of 5–10.9 mmol/L scores 1 cardiovascular point, and any cardiovascular point in a child with sepsis defines septic shock; no fluid volume is required.
+- C (True) – Mechanical circulatory support scores 4.
+- D (False) – Sepsis-3 uses an acute SOFA increase ≥ 2; Phoenix uses an absolute score ≥ 2.
+
+**Ref:** Singer M, et al. *JAMA* 2016;315:801–810; Ranzani OT, et al. *JAMA* 2025;334:2090–2103; Schlapbach LJ, et al. *JAMA* 2024;331:665–674.
+
+Review: [W01/D1](#W01-D1), [W34/D1](#W34-D1)
+
+</details>
+
+**65.** A 7-year-old boy (24 kg) develops stridor, wheeze and hypotension 10 minutes after eating peanuts at a hospital café. Which initial adrenaline dose is most appropriate?
+
+- A. 150 µg IM
+- B. 500 µg IM
+- C. 300 µg IM into the anterolateral thigh, repeated after 5 min if there is no improvement
+- D. 1 mg IV bolus
+- E. 240 µg (10 µg/kg) as an IV bolus
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** IM adrenaline into the thigh is the first-line treatment. Children receive 0.01 mg/kg or age-banded doses: 150 µg under 6 years, 300 µg at 6–12 years, 500 µg over 12 years. The dose is repeated after 5 min if needed; failure after two IM doses calls for an IV adrenaline infusion in critical care.
+
+**Why not the others:**
+- A – This is the dose for children under 6 years.
+- B – This is the adolescent/adult dose.
+- D – 1 mg IV is the cardiac-arrest dose and must never be given to a patient with a pulse.
+- E – 10 µg/kg IV is the paediatric arrest dose; IV boluses in anaphylaxis are small and given only by experts.
+
+**Ref:** Muraro A, et al. EAACI 2021. *Allergy* 2022;77:357–377; Djakow J, et al. ERC 2025 PLS. *Resuscitation* 2025;215(Suppl 1):110767.
+
+Review: [W30/D4](#W30-D4), [W34/D2](#W34-D2)
+
+</details>
+
+**66.** PECARN FLUID randomised children with DKA in a 2 × 2 factorial design comparing 0.45 % with 0.9 % saline and fast with slow rehydration. Which assumption is most important for analysing both comparisons within the same trial?
+
+- A. There is no meaningful interaction between the two interventions
+- B. The outcome is reversible, as in a crossover design
+- C. The intracluster correlation coefficient between centres is zero
+- D. Each child receives both fluid types in sequence
+- E. A non-inferiority margin has been pre-specified for each comparison
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** A factorial trial tests two interventions at once by comparing each across the levels of the other; this is efficient only if their effects do not interact. PECARN FLUID found clinically apparent brain injury in 0.9 % and a GCS decline below 14 in 3.5 %, with no difference between arms – fluid restriction is unnecessary.
+
+**Why not the others:**
+- B – Reversibility is the requirement of crossover trials, which cannot be used for outcomes such as brain injury or death.
+- C – Randomisation was by patient, not by cluster.
+- D – This describes a crossover design.
+- E – Factorial trials can test superiority; PECARN FLUID was not a non-inferiority trial.
+
+**Ref:** Kuppermann N, et al. PECARN FLUID. *N Engl J Med* 2018;378:2275–2287; Grimes DA, Schulz KF. *Lancet* 2002;359:57–61.
+
+Review: [W34/D4](#W34-D4), [W33/D1](#W33-D1)
+
+</details>
+
+**67.** A ventilated 9-year-old with severe traumatic brain injury and a drained right pneumothorax is to be flown to a regional centre in a cabin pressurised to about 8,000 ft. Regarding the transfer:
+
+- A. Gas volumes expand by about 30 % at this cabin altitude, so tube cuff pressure should be monitored or the cuff filled with saline. — T / F
+- B. The chest drain should be clamped during the flight to prevent air entering the pleural space. — T / F
+- C. Continuous end-tidal CO₂ monitoring is mandatory. — T / F
+- D. Neuroprotective targets include a PaCO₂ of 4.5–5.0 kPa and a CPP of at least 40 mm Hg. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – T.**
+
+- A (True) – Boyle's law: gas in the pleura, bowel, cuffs and IV bags expands as pressure falls.
+- B (False) – A drain is never clamped during transport; it needs a one-way (Heimlich) valve or a drainage system, otherwise a tension pneumothorax may develop.
+- C (True) – Capnography is required in every ventilated transfer, both intra- and inter-hospital.
+- D (True) – Together with Na⁺ 145–150 mmol/L, head-up position and a collar if spinal injury is suspected.
+
+**Ref:** Warren J, et al. *Crit Care Med* 2004;32:256–262; Ramnarayan P, et al. *Lancet* 2010;376:698–704.
+
+Review: [W32/D2](#W32-D2), [W34/D5](#W34-D5)
+
+</details>
+
+**68.** A 68-year-old woman with sodium 112 mmol/L and a 4-year-old boy with sodium 118 mmol/L both present with seizures. Regarding the treatment of hyponatraemia in adults and children, all of the following are correct EXCEPT:
+
+- A. In the adult, 150 mL of 3 % saline is given over 20 min and can be repeated up to three times
+- B. In the child, 3 % saline 2–3 mL/kg (maximum ~100 mL) is given over 10 min
+- C. In both, the initial target is a rise in sodium of about 5 mmol/L
+- D. Once the seizures stop, sodium may be raised by up to 15 mmol/L in the first 24 h, because osmotic demyelination occurs only in chronic alcoholics
+- E. Hypokalaemia, alcoholism, malnutrition and liver disease increase the risk of osmotic demyelination
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** After the initial rise, correction is limited to ≤ 10 mmol/L in the first 24 h (≤ 8 mmol/L per 24 h thereafter) in adults, and to < 8–10 mmol/L per 24 h in children. Osmotic demyelination can follow overcorrection in any chronic hyponatraemia.
+
+**Why not the others:**
+- A – This is the ESICM/ESE/ERBP regimen for severe symptoms, regardless of chronicity.
+- B – This is the paediatric equivalent; repeat up to 2–3 times until symptoms resolve.
+- C – About 5 mmol/L is enough to reduce cerebral oedema.
+- E – These risk factors (and Na⁺ ≤ 105 mmol/L) call for a more cautious limit of about 8 mmol/L per 24 h.
+
+**Ref:** Spasovski G, et al. *Intensive Care Med* 2014;40:320–331; Sterns RH. *N Engl J Med* 2015;372:55–65.
+
+Review: [W06/D1](#W06-D1), [W34/D4](#W34-D4)
+
+</details>
+
+**69.** A 24-bed ICU has a CLABSI rate of 4 per 1,000 catheter-days and launches a quality improvement programme. All of the following statements are correct EXCEPT:
+
+- A. The CVC-related bloodstream infection rate is one of the nine ESICM quality indicators
+- B. In 3SITES, the femoral site had the lowest combined rate of bloodstream infection and symptomatic DVT
+- C. In CLEAN, chlorhexidine–alcohol skin antisepsis reduced catheter-related bloodstream infection compared with povidone iodine–alcohol (HR 0.21)
+- D. In the Keystone project, the median CLABSI rate fell from 2.7 to 0 per 1,000 catheter-days at 3 months
+- E. Empowering nurses to stop a non-compliant insertion was part of the Keystone intervention
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** In 3SITES the composite of CRBSI and symptomatic DVT was lowest with subclavian catheters (1.5 vs 3.6 jugular vs 4.6 femoral per 1,000 catheter-days), at the cost of more pneumothoraces.
+
+**Why not the others:**
+- A – It is an outcome indicator, together with SMR, 48-h readmission and unplanned extubation.
+- C – CRBSI was 0.28 vs 1.32 per 1,000 catheter-days, with more skin reactions.
+- D – The mean fell from 7.7 to 1.4 at 16–18 months.
+- E – The five-item bundle (hand hygiene, full barrier precautions, chlorhexidine, avoiding the femoral site, removing unnecessary catheters) was combined with a checklist and safety-culture work.
+
+**Ref:** Pronovost P, et al. *N Engl J Med* 2006;355:2725–2732; Parienti JJ, et al. *N Engl J Med* 2015;373:1220–1229; Mimoz O, et al. *Lancet* 2015;386:2069–2077.
+
+Review: [W03/D1](#W03-D1), [W32/D3](#W32-D3)
+
+</details>
+
+**70.** Regarding sedation, delirium and long-term outcomes in ventilated adults:
+
+- A. Higher compliance with the ABCDEF bundle was shown in large RCTs to reduce mortality. — T / F
+- B. PADIS 2018 recommends deep sedation (RASS −3 to −4) as the default target. — T / F
+- C. In BRAIN-ICU, a longer duration of delirium was independently associated with worse cognition at 3 and 12 months. — T / F
+- D. The PADIS 2025 focused update makes a strong recommendation for routine antipsychotics to treat delirium. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – T, D – F.**
+
+- A (False) – The association between ABCDEF compliance and lower mortality, less delirium, coma and restraint comes from observational data (ICU Liberation Collaborative, > 15,000 patients).
+- B (False) – PADIS suggests light sedation (RASS −2 to 0) unless deep sedation is specifically indicated, with propofol or dexmedetomidine rather than benzodiazepines.
+- C (True) – Delirium duration is the key modifiable risk factor for long-term cognitive impairment.
+- D (False) – The 2025 update makes no recommendation for or against antipsychotics; it suggests dexmedetomidine over propofol for light sedation, melatonin for sleep and enhanced mobilisation.
+
+**Ref:** Devlin JW, et al. *Crit Care Med* 2018;46:e825–e873; Lewis K, et al. *Crit Care Med* 2025;53:e711–e727; Pandharipande PP, et al. *N Engl J Med* 2013;369:1306–1316.
+
+Review: [W16/D1](#W16-D1), [W32/D4](#W32-D4), [W32/D5](#W32-D5)
+
+</details>
