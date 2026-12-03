@@ -8,7 +8,7 @@ Original practice questions for the European Diploma in Intensive Care (EDIC) Pa
 
 | | |
 |---|---|
-| Sets | 365 (daily lessons W01–W14, weekly & monthly reviews, case-style sets) |
-| MCQs | 3899 (single best answer + 4-statement true/false) |
+| Sets | 371 (daily lessons W01–W14, weekly & monthly reviews, case-style sets) |
+| MCQs | 3998 (single best answer + 4-statement true/false) |
 
 Not medical advice; check current local protocols.
