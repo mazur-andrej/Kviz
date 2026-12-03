@@ -518,8 +518,12 @@ function janek(){if(JLOCK){janekLock();return}setNav('aca');const xs=DATA.filter
   const byD={};xs.forEach(x=>{const d=(x.questions[0]||{}).dom||'Other';(byD[d]=byD[d]||[]).push(x)});
   app.innerHTML=`<h1>Janek otázky</h1><p class="sub">Extra questions from Janek, word for word, with the original feedback and references. ${xs.length} set${xs.length===1?'':'s'} · ${n} questions${done.length?` · ${done.length} done`:''}. As in the original, a Type A question may have 4 options and a K′ question a different number of statements.</p>
   ${xs.length?Object.entries(byD).map(([d,ys])=>`<div class="week"><h3>${esc(d)}</h3>${ys.map(y=>rowH(Object.assign({},y,{title:y.title.replace(/^Janek otázky · /,'')}))).join('')}</div>`).join(''):'<p class="note">No sets yet.</p>'}
-  ${n>=10?`<p style="margin-top:16px"><button class="btn ghost" id="aMix">Shuffle all Janek questions (${n})</button></p>`:''}`;
-  const b=document.getElementById('aMix');if(b)b.onclick=()=>{cur=virtualSet('janmix-'+Date.now(),'mis','Janek otázky – all shuffled',shuf(xs.flatMap(x=>x.questions)));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
+  ${n>=10?`<h2>Mixed test</h2><div class="card" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label for="aN">Questions:</label>
+    <input id="aN" type="number" inputmode="numeric" min="1" max="${n}" value="${Math.min(20,n)}" style="width:5.5em;font:16px 'IBM Plex Sans',system-ui,sans-serif;padding:8px;border:1.5px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)">
+    <span class="note">${[10,20,50].filter(v=>v<n).map(v=>`<a href="javascript:void(0)" data-an="${v}" style="color:var(--teal)">${v}</a>`).concat(`<a href="javascript:void(0)" data-an="${n}" style="color:var(--teal)">all ${n}</a>`).join(' · ')}</span>
+    <button class="btn" id="aMix">Start shuffled test</button></div>`:''}`;
+  app.querySelectorAll('[data-an]').forEach(a=>a.onclick=()=>{document.getElementById('aN').value=a.dataset.an});
+  const b=document.getElementById('aMix');if(b)b.onclick=()=>{const N=Math.max(1,Math.min(n,parseInt(document.getElementById('aN').value,10)||20));cur=virtualSet('janmix-'+Date.now(),'mis',`Janek otázky – ${N} shuffled questions`,shuf(xs.flatMap(x=>x.questions)).slice(0,N));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
 }
 function setNav(w){[['nHome','home'],['nAca','aca'],['nBook','book'],['nProg','prog'],['nMock','mock'],['nMis','mis']].forEach(([i,k])=>document.getElementById(i).setAttribute('aria-current',w===k))}
 function route(){if(TIMER){clearInterval(TIMER);TIMER=null}const h=location.hash.slice(1);if(h==='scores')progress();else if(h==='book'){bDone=false;bookHub()}else if(h.startsWith('book-')){if(bAns._id!==h.slice(5))bDone=false;bookSet(h.slice(5))}else if(h==='janek')janek();else if(h==='cases')cases();else if(h==='mock')mock();else if(h==='mistakes')mistakes();else if(h&&BY[h])lesson(h);else home();scrollTo(0,0)}
