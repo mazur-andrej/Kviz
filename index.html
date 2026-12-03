@@ -77,7 +77,7 @@ textarea{width:100%;min-height:120px;font:16px/1.45 "IBM Plex Sans",system-ui,sa
 </head>
 <body>
 <header class="top"><b style="white-space:nowrap">EDIC I <span>· daily</span></b>
-<nav><button id="nHome" aria-current="true">Plan</button><button id="nAca">Janek</button><button id="nMock">Mock</button><button id="nMis">Mistakes</button><button id="nProg">Scores</button></nav></header>
+<nav><button id="nHome" aria-current="true">Plan</button><button id="nAca">Janek</button><button id="nBook">📕</button><button id="nMock">Mock</button><button id="nMis">Mistakes</button><button id="nProg">Scores</button></nav></header>
 <main id="app"><p class="sub">Loading questions…</p></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 <script>
@@ -104,7 +104,7 @@ function score(q,ans){
   const n=q.answer.length,c=q.answer.filter((v,i)=>ans[i]===v).length;
   return c===n?1:(n>=4&&c===n-1)?.5:0;
 }
-function label(x){return x.kind==='sim'?'Mock exam':x.kind==='mis'?'Mistakes':x.kind==='janek'?'Janek':x.id.startsWith('extra')?'Bonus':x.kind==='monthly'?'Monthly':x.kind==='review'?'Review':x.kind==='mock'?'Mock':x.id.split('-')[1]}
+function label(x){return x.kind==='book'?'Benington':x.kind==='sim'?'Mock exam':x.kind==='mis'?'Mistakes':x.kind==='janek'?'Janek':x.id.startsWith('extra')?'Bonus':x.kind==='monthly'?'Monthly':x.kind==='review'?'Review':x.kind==='mock'?'Mock':x.id.split('-')[1]}
 
 /* case-style sets (bstyle-<day>) are appended to their day's questions; sets for days not written yet stay in #cases */
 function mergeCases(){const ids=new Set(DATA.map(x=>x.id));
@@ -117,7 +117,7 @@ function cases(){setNav('home');const xs=DATA.filter(x=>x.id.startsWith('bstyle'
 function home(){
   setNav('home');
   const next=DATA.find(x=>x.date>=today&&x.questions.length)||DATA.find(x=>!ATT[x.id])||DATA[0];
-  const weeks={};DATA.filter(x=>!x.id.startsWith('bstyle')&&x.kind!=='janek').forEach(x=>{const w=x.kind==='monthly'?'Monthly reviews':x.id.startsWith('extra')?'Bonus workshops':'Week '+x.id.slice(1,3);(weeks[w]=weeks[w]||[]).push(x)});
+  const weeks={};DATA.filter(x=>!x.id.startsWith('bstyle')&&x.kind!=='janek'&&x.kind!=='book').forEach(x=>{const w=x.kind==='monthly'?'Monthly reviews':x.id.startsWith('extra')?'Bonus workshops':'Week '+x.id.slice(1,3);(weeks[w]=weeks[w]||[]).push(x)});
   const a=ATT[next.id];
   app.innerHTML=`<h1>Next up</h1>
   <div class="card today"><div><div class="sub">${fmtD(next.date)} · ${label(next)}</div>
@@ -141,12 +141,13 @@ function lesson(id){
 }
 function render(){
   const x=cur;
-  app.innerHTML=`<p class="sub">${x.kind==='janek'?'<a href="#janek" style="color:var(--teal)">← Janek otázky</a>':'<a href="#" style="color:var(--teal)">← Plan</a>'}${x.date?' · '+fmtD(x.date):''} · ${label(x)}</p>
+  app.innerHTML=`<p class="sub">${x.kind==='book'?'<a href="#book" style="color:var(--teal)">← Benington</a>'+(BY[x.id.slice(3)]?` · <a href="#${x.id.slice(3)}" style="color:var(--teal)">lesson</a>`:''):x.kind==='janek'?'<a href="#janek" style="color:var(--teal)">← Janek otázky</a>':'<a href="#" style="color:var(--teal)">← Plan</a>'}${x.date?' · '+fmtD(x.date):''} · ${label(x)}</p>
   <h1>${esc(x.title)}</h1>
+  ${!x.body&&BY['bk-'+x.id]?`<p style="margin:0 0 12px"><a class="btn ghost" href="#bk-${x.id}" style="text-decoration:none;display:inline-block">📕 Benington questions for this topic (${BY['bk-'+x.id].questions.length}) →</a></p>`:''}
   ${x.body?`<div class="tabs" role="tablist"><button role="tab" id="tR" aria-selected="${tab==='read'}">Read</button><button role="tab" id="tQ" aria-selected="${tab==='quiz'}">Questions (${x.questions.length}${x.open.length?' + '+x.open.length:''})</button>${BY['bstyle-'+x.id]&&!CASES['bstyle-'+x.id]?`<button role="tab" id="tS">Case-style (${BY['bstyle-'+x.id].questions.length})</button>`:''}${(BOOK[x.id]||[]).length?`<button role="tab" id="tB">📕 Benington (${BOOK[x.id].length})</button>`:''}</div>`:''}
   <div id="pane"></div>`;
   if(x.body){document.getElementById('tR').onclick=()=>{tab='read';render()};document.getElementById('tQ').onclick=()=>{tab='quiz';render()}
-    const tb=document.getElementById('tB');if(tb)tb.onclick=()=>{location.hash='book-'+x.id};const ts=document.getElementById('tS');if(ts)ts.onclick=()=>{location.hash='bstyle-'+x.id}}
+    const tb=document.getElementById('tB');if(tb)tb.onclick=()=>{location.hash=(BY['bk-'+x.id]?'bk-':'book-')+x.id};const ts=document.getElementById('tS');if(ts)ts.onclick=()=>{location.hash='bstyle-'+x.id}}
   const pane=document.getElementById('pane');
   if(tab==='read'){pane.innerHTML=`<div class="md">${linkFix(md(x.body))}</div><p><button class="btn" id="go">Go to questions →</button></p>`;
     document.getElementById('go').onclick=()=>{tab='quiz';render();scrollTo(0,0)};return}
@@ -171,8 +172,8 @@ function qH(q,i){
   else{body=q.options.map((o,j)=>{const v=a?a[j]:null,L='ABCDEF'[j];
     const st=submitted?(v===q.answer[j]?'good':'bad'):'';
     return `<div class="kst ${st}" style="${st?'padding-inline:8px;border-radius:8px':''}"><span><b>${L}.</b> ${mdi(o)}${submitted?`<br><span class="mark" style="color:${v===q.answer[j]?'var(--ok)':'var(--red)'}">${v===q.answer[j]?'✓':'✗'} you: ${v?(v==='T'?'True':'False'):'—'} · correct: ${q.answer[j]==='T'?'True':'False'}</span>`:''}</span><span class="tf">${['T','F'].map(t=>`<button data-q="${q.n}" data-j="${j}" data-v="${t}" aria-pressed="${v===t}" ${submitted?'disabled':''}>${t}</button>`).join('')}</span></div>`}).join('')}
-  return `<div class="q ${cls}" id="q${q.n}"><div class="h">Q${q.n}${q.cs?' · <span style="color:var(--teal)">Case-style</span>':''}${submitted?` · <span style="color:${res===1?'var(--ok)':res===.5?'var(--half)':'var(--red)'};font-weight:700">${res===1?'✓ correct (1 pt)':res===.5?`½ – ${q.answer.length-1} of ${q.answer.length} right (0.5 pt)`:'✗ wrong (0 pt)'}</span>`:''}</div>
-  <div>${md(q.stem)}</div>${body}${submitted?`<div class="expl">${linkFix(md((q.type==='A'?'**'+q.answer+'.** ':'**'+q.answer.map((v,j)=>'ABCDEF'[j]+' – '+v).join(', ')+'.** ')+q.expl))}</div>`:''}</div>`;
+  return `<div class="q ${cls}" id="q${q.n}"><div class="h">Q${q.n}${q.cs?' · <span style="color:var(--teal)">Case-style</span>':''}${q.bk?` · <span style="color:var(--teal)">📕 ${esc(q.bk.ref)} · p. ${q.bk.page}</span>`:''}${submitted?` · <span style="color:${res===1?'var(--ok)':res===.5?'var(--half)':'var(--red)'};font-weight:700">${res===1?'✓ correct (1 pt)':res===.5?`½ – ${q.answer.length-1} of ${q.answer.length} right (0.5 pt)`:'✗ wrong (0 pt)'}</span>`:''}</div>
+  <div>${md(q.stem)}</div>${q.bk?`<p style="margin:0 0 6px"><button class="btn ghost" data-bkpg="${q.bk.pdf}" style="padding:4px 10px;font-size:13px">📄 Show page</button></p>`:''}${body}${submitted?`<div class="expl">${linkFix(md((q.type==='A'?'**'+q.answer+'.** ':'**'+q.answer.map((v,j)=>'ABCDEF'[j]+' – '+v).join(', ')+'.** ')+q.expl))}</div>`:''}</div>`;
 }
 function oH(o){const a=(answers['O'+o.n]||{});
   return `<div class="q" id="o${o.n}"><div class="h">Open question ${o.n}</div><div>${md(o.q)}</div>
@@ -187,6 +188,7 @@ function bind(){
   app.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{const k='O'+t.dataset.o;answers[k]=Object.assign(answers[k]||{},{text:t.value})});
   app.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>{const e=document.getElementById('om'+b.dataset.model);e.hidden=!e.hidden});
   app.querySelectorAll('[data-grade]').forEach(b=>b.onclick=()=>gradeOpen(+b.dataset.grade,b));
+  app.querySelectorAll('[data-bkpg]').forEach(b=>b.onclick=()=>bkShowPage(+b.dataset.bkpg,b));
   document.getElementById('sub').onclick=()=>{if(submitted){answers={};submitted=false;render();scrollTo(0,0);return}submit()};
 }
 function count(){const x=cur,done=x.questions.filter(q=>{const a=answers[q.n];return q.type==='A'?!!a:Array.isArray(a)&&a.every(v=>v)}).length;
@@ -255,8 +257,9 @@ function mistakes(){
   document.getElementById('mDue').onclick=()=>go(due);document.getElementById('mAll').onclick=()=>go(all);
 }
 /* ---------- mock exam: 100 Q, 3 h, ≤ 50 K′, blueprint-weighted ---------- */
-function mockPool(scope){const ok=x=>x.kind!=='mock'||true;
-  return DATA.filter(x=>scope==='all'||(x.date&&x.date<=today)||ATT[x.id]).flatMap(x=>x.questions).filter(q=>!CTX.test(q.stem))}
+const mockBk=()=>{try{return localStorage.getItem('edic-mock-bk')!=='0'}catch(e){return true}};
+function mockPool(scope){const bk=mockBk();
+  return DATA.filter(x=>(bk||x.kind!=='book')&&(scope==='all'||(x.date&&x.date<=today)||ATT[x.id])).flatMap(x=>x.questions).filter(q=>!CTX.test(q.stem))}
 function buildMock(pool,N){
   const byD={};pool.forEach(q=>{(byD[q.dom||'Other']=byD[q.dom||'Other']||[]).push(q)});Object.keys(byD).forEach(d=>byD[d]=shuf(byD[d]));
   const pick=[],used=new Set();let k=0;const kMax=Math.floor(N/2);
@@ -273,6 +276,7 @@ function mock(){
   <h2>Start a new mock</h2>
   <label class="opt"><input type="radio" name="scope" value="studied" checked><span>Topics studied so far (${pS} questions available)</span></label>
   <label class="opt"><input type="radio" name="scope" value="all"><span>Everything in the bank (${pA} questions)</span></label>
+  ${DATA.some(x=>x.kind==='book')?`<label class="opt"><input type="checkbox" id="mBk" ${mockBk()?'checked':''}><span>Include 📕 Benington book questions (${DATA.filter(x=>x.kind==='book').reduce((t,x)=>t+x.questions.length,0)}) – 5 statements / 5 options, as in the book</span></label>`:''}
   <label class="opt"><input type="radio" name="size" value="100" checked><span>Full: 100 questions · 3 h</span></label>
   <label class="opt"><input type="radio" name="size" value="50"><span>Half: 50 questions · 1 h 30 min</span></label>
   <p><button class="btn" id="mGo">Start mock</button></p>
@@ -282,6 +286,7 @@ function mock(){
     const qs=buildMock(pool,Math.min(N,pool.length));const m={keys:qs.map(q=>q.key),start:Date.now(),mins:Math.round(qs.length*1.8),answers:{}};
     try{localStorage.setItem('edic-mock',JSON.stringify(m))}catch(e){}startMock(m)};
   if(saved)document.getElementById('mRes').onclick=()=>startMock(saved);
+  const mb=document.getElementById('mBk');if(mb)mb.onchange=()=>{try{localStorage.setItem('edic-mock-bk',mb.checked?'1':'0')}catch(e){}mock()};
 }
 function alertBox(t){const p=document.createElement('p');p.className='note';p.style.color='var(--red)';p.textContent=t;app.appendChild(p)}
 function startMock(m){const qs=m.keys.map(k=>QK[k]).filter(Boolean);
@@ -293,16 +298,104 @@ function tick(){if(TIMER)clearInterval(TIMER);const end=cur.start+cur.mins*60000
     const r=Math.max(0,end-Date.now()),h=Math.floor(r/3600000),mi=Math.floor(r%3600000/60000),se=Math.floor(r%60000/1000);
     el.textContent=`${h}:${String(mi).padStart(2,'0')}:${String(se).padStart(2,'0')}`;el.style.color=r<600000?'var(--red)':'';
     if(r<=0){clearInterval(TIMER);TIMER=null;submit()}};f();TIMER=setInterval(f,1000)}
-/* ---------- Benington (2015) book: answer from your copy, marked against the 2026 key ---------- */
-function bookHub(){setNav('home');const W=BOOK._weeks||{};
-  const ids=Object.keys(BOOK).filter(k=>/^W\d\d-D\d$/.test(k)&&BOOK[k].length).sort();
-  const byW={};ids.forEach(k=>{(byW[k.slice(0,3)]=byW[k.slice(0,3)]||[]).push(k)});
-  app.innerHTML=`<p class="sub"><a href="#" style="color:var(--teal)">← Plan</a></p><h1>📕 Benington – ICM MCQs (2015)</h1>
-  <p class="sub">Each topic has two sets: <b>book questions</b> (read the question in your copy – paper · question · page – tick your answer here, submit) and <b>case-style questions</b> (original questions on the same topics, fully in the app – ideal on the phone). Marking uses the <b>2026</b> key; where the book is outdated you get a ⚠ note. Explanations are written fresh (not from the book).</p>
-  ${Object.entries(byW).map(([w,ks])=>{const n=+w.slice(1);const t=(W[n]||[''])[0];
-    return `<h2>${w} · ${esc(t)}</h2>`+ks.map(k=>{const r=ATT['book-'+k];const d=+k.slice(-1);const top=((W[n]||[])[1]||[])[d-1]||'';
-      return `<a class="row" href="#book-${k}" style="text-decoration:none;color:inherit"><span class="d">D${d}</span><span>${esc(top)} <span class="note">· ${BOOK[k].length} Q</span></span><span class="s">${r?r.pct+'%':''}</span></a>${BY['bstyle-'+k]?`<a class="row" href="#bstyle-${k}" style="text-decoration:none;color:inherit;padding-left:2.2em"><span></span><span class="note">↳ Case-style questions (${BY['bstyle-'+k].questions.length}, no book needed)</span><span class="s">${ATT['bstyle-'+k]?ATT['bstyle-'+k].pct+'%':''}</span></a>`:''}`}).join('')}).join('')}
-  ${(BOOK.general||[]).length?`<h2>General</h2><a class="row" href="#book-general" style="text-decoration:none;color:inherit"><span></span><span>Other topics · ${BOOK.general.length} Q</span><span class="s">${ATT['book-general']?ATT['book-general'].pct+'%':''}</span></a>`:''}`;}
+/* ---------- Benington (2015) book ----------
+   The book text is never in this repo. After the password unlocks the map (refs, 2026 keys, our explanations),
+   you load YOUR OWN copy of the PDF once per device; the questions are read out of it in the browser and kept
+   only in this browser's storage (IndexedDB). Without the PDF, the old answer-only mode (#book-<day>) still works. */
+const PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/legacy/build/';
+let BKX=null,BKPM=null,BKN=0;
+function idb(){return new Promise((ok,no)=>{const r=indexedDB.open('edic-book',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+async function idbGet(k){try{const d=await idb();return await new Promise(ok=>{const r=d.transaction('kv').objectStore('kv').get(k);r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)})}catch(e){return null}}
+async function idbPut(k,v){const d=await idb();return new Promise((ok,no)=>{const t=d.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
+async function idbDel(k){try{const d=await idb();await new Promise(ok=>{const t=d.transaction('kv','readwrite');t.objectStore('kv').delete(k);t.oncomplete=ok;t.onerror=ok})}catch(e){}}
+async function pdfjsLib(){const m=await import(PDFJS+'pdf.min.mjs');m.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.mjs';return m}
+/* text extraction – tested against all 270 mapped questions */
+function pageLines(items){
+  const rows=[];
+  for(const it of items){if(!it.str||!it.str.trim())continue;const x=it.transform[4],y=it.transform[5];
+    let r=rows.find(r=>Math.abs(r.y-y)<3);if(!r){r={y,c:[]};rows.push(r)}r.c.push({x,s:it.str,w:it.width||0})}
+  rows.sort((a,b)=>b.y-a.y);
+  const out=[];rows.forEach(r=>{r.c.sort((a,b)=>a.x-b.x);let o='',end=null,tail=null;
+    r.c.forEach((c,ci)=>{const t=c.s.trim(),gap=end===null?0:c.x-end;
+      if(r.c.length>1&&/^(Paper [123]|Questions|Answers)$/.test(t))return;
+      if(gap>20&&ci===r.c.length-1&&/^\d{1,3}$/.test(t)){tail=t;return}
+      if(end!==null&&gap>1.5&&!/\s$/.test(o))o+=' ';o+=c.s;end=c.x+c.w});
+    o=o.replace(/\s+/g,' ').trim();if(o)out.push(o);if(tail)out.push(tail)});
+  return out}
+function bkIndex(pages){const pm={};pages.forEach((ls,i)=>{const cand=ls.slice(-2).concat(ls.slice(0,2));for(const l of cand){if(/^\d{1,3}$/.test(l)){pm[+l]=i;break}}});return pm}
+const BK_SEC=/^(Answers?\b|Paper [123] answers|(Single|Multiple)\b.*(answer|choice|true|false))/i;
+const BK_HDR=/^(Paper [123]\b.*|Intensive Care Medicine MCQs.*|Questions|\d{1,3})$/;
+function bkPage(pages,pm,i){const ls=(pages[i]||[]).slice(),ip={};for(const k in pm)ip[pm[k]]=+k;const exp=ip[i]||(ip[i-1]?ip[i-1]+1:ip[i+1]?ip[i+1]-1:null);
+  if(exp&&ls.length){const j=ls.length-1;ls[j]=ls[j].replace(new RegExp('\\s+'+exp+'$'),'')}return ls}
+function bkExtract(pages,pm,ref,page){
+  const n=+(/Q(\d+)/.exec(ref)[1]);
+  for(const d of [0,-1,1]){const i=pm[page+d];if(i===undefined)continue;
+    const ls=bkPage(pages,pm,i).concat(bkPage(pages,pm,i+1)).filter(l=>!BK_HDR.test(l));
+    const st=ls.findIndex(l=>new RegExp('^'+n+'\\s+\\S').test(l));if(st<0)continue;
+    const nx=new RegExp('^'+(n+1)+'\\s+\\S');let en=ls.findIndex((l,j)=>j>st&&(nx.test(l)||BK_SEC.test(l)));if(en<0)en=ls.length;
+    const blk=ls.slice(st,en);blk[0]=blk[0].replace(new RegExp('^'+n+'\\s+'),'');
+    const stem=[],opts=[];let c=null;
+    for(const l of blk){const m=/^([a-e])[\.\)]\s*(.*)$/.exec(l);
+      if(m&&m[1].charCodeAt(0)-97===opts.length){c={k:m[1],t:m[2]};opts.push(c)}
+      else if(c)c.t+=' '+l;else stem.push(l)}
+    if(opts.length===5)return{stem:stem.join(' ').replace(/- (?=[a-z])/g,'-').trim(),opts:opts.map(o=>o.t.trim()),pdf:i}}
+  return null}
+const bkRefs=()=>Object.entries(BOOK).filter(([k])=>k!=='_weeks').flatMap(([k,v])=>v.map(q=>Object.assign({lid:k},q)));
+async function bkImport(file,msg){
+  const lib=await pdfjsLib();msg('Opening the PDF…');
+  const data=new Uint8Array(await file.arrayBuffer());
+  const doc=await lib.getDocument({data:data.slice(),disableFontFace:true,isEvalSupported:false}).promise;
+  const pages=[];for(let p=1;p<=doc.numPages;p++){const pg=await doc.getPage(p);pages.push(pageLines((await pg.getTextContent()).items));if(p%10===0)msg(`Reading page ${p} of ${doc.numPages}…`)}
+  const pm=bkIndex(pages),X={};let ok=0;
+  bkRefs().forEach(q=>{const r=bkExtract(pages,pm,q.ref,q.page);if(r){X[q.ref]=r;ok++}});
+  if(ok<10)throw new Error('This PDF does not look like the Benington book (found '+ok+' questions).');
+  await idbPut('x',X);await idbPut('pm',pm);try{await idbPut('pdf',data)}catch(e){}
+  BKX=X;BKPM=pm;return ok}
+const bkEsc=s=>esc(s).replace(/([\\`*_\[\]#|~])/g,'\\$1');
+function bkSets(){if(!BKX)return[];const W=BOOK._weeks||{};const out=[];
+  Object.entries(BOOK).forEach(([k,qs])=>{if(k==='_weeks')return;const day=DATA.find(x=>x.id===k)||{};
+    const doms={};((day.questions||[]).concat((DATA.find(x=>x.id==='bstyle-'+k)||{}).questions||[])).forEach(q=>{if(q.dom)doms[q.dom]=(doms[q.dom]||0)+1});
+    const dom=Object.entries(doms).sort((a,b)=>b[1]-a[1]).map(e=>e[0])[0]||'Other';
+    const n=+(k.match(/^W(\d\d)/)||[0,0])[1],d=+(k.match(/D(\d)$/)||[0,0])[1];const top=n?(((W[n]||[])[1]||[])[d-1]||day.title||k):'Other topics';
+    const items=qs.filter(q=>BKX[q.ref]).map((q,i)=>{const x=BKX[q.ref],K=q.type==='MTF';
+      const ex=(q.expl||'').split('\n').filter(l=>l.trim()).map(l=>(K?'- ':'')+bkEsc(l)).join(K?'\n':'\n\n');
+      return {n:i+1,type:K?'K':'A',stem:bkEsc(x.stem),options:x.opts.map(bkEsc),answer:K?q.key.toUpperCase().split(''):q.key.toUpperCase(),
+        expl:(q.warn?`**${q.warn_level==='outdated'?'⚠ Outdated in the book':'Note'}:** ${bkEsc(q.warn)}\n\n`:'')+ex+(q.key!==q.book_key?`\n\n*Book key (2015): ${esc(q.book_key)} · current key: ${esc(q.key)}*`:'')+`\n\n*Book explanation: p. ${q.answer_page}*`,
+        key:'bk-'+q.ref,dom,bk:{ref:q.ref,page:q.page,pdf:x.pdf}}});
+    if(items.length)out.push({id:'bk-'+k,kind:'book',title:'📕 Benington · '+(k==='general'?'Other topics':k+' · '+top),date:day.date||'',body:'',open:[],questions:items})});
+  return out}
+async function loadBook(){let pw=null;try{pw=localStorage.getItem('edic-janek-pw')}catch(e){}if(!pw)return;
+  try{const r=await fetch('book.enc.json');if(!r.ok)return;BOOK=await jDec(await r.json(),pw)}catch(e){BOOK={};return}
+  BKN=bkRefs().length;const X=await idbGet('x');if(X){BKX=X;BKPM=await idbGet('pm')}}
+function bkAdd(){const xs=bkSets();DATA=DATA.filter(x=>x.kind!=='book').concat(xs);xs.forEach(x=>{BY[x.id]=x;x.questions.forEach(q=>{q.src=x.id;QK[q.key]=q})})}
+async function bkShowPage(pdfIdx,btn){const box=document.getElementById('bkPg');if(box)box.remove();
+  const data=await idbGet('pdf');if(!data){alertBox('The PDF is not stored on this device – load it again in the 📕 tab.');return}
+  btn.disabled=true;try{const lib=await pdfjsLib();const doc=await lib.getDocument({data:data.slice(),isEvalSupported:false}).promise;const pg=await doc.getPage(pdfIdx+1);
+    const w=Math.min(app.clientWidth,900),v=pg.getViewport({scale:1}),sc=w/v.width*(devicePixelRatio||1),vp=pg.getViewport({scale:sc});
+    const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;cv.style.width='100%';cv.style.border='1px solid var(--rule)';cv.style.borderRadius='8px';
+    await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+    const d=document.createElement('div');d.id='bkPg';d.style.margin='8px 0';const c=document.createElement('button');c.className='btn ghost';c.textContent='Close page';c.onclick=()=>d.remove();
+    d.appendChild(cv);d.appendChild(c);btn.closest('.q').appendChild(d);d.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){alertBox('Could not show the page: '+e.message)}
+  btn.disabled=false}
+function bookHub(){setNav('book');
+  if(JLOCK||!BKN){app.innerHTML=`<h1>📕 Benington</h1><p class="sub">Questions from your own copy of Benington et al., <i>Intensive Care Medicine MCQs</i> (tfm 2015), marked against the 2026 key with our explanations. Locked with the same password as the Janek sets.</p>`;
+    if(JLOCK){app.insertAdjacentHTML('beforeend','<p><a class="btn" href="#janek">Enter the password →</a></p>')}else app.insertAdjacentHTML('beforeend','<p class="note">Not available.</p>');return}
+  const xs=DATA.filter(x=>x.kind==='book'),nq=xs.reduce((t,x)=>t+x.questions.length,0),done=xs.filter(x=>ATT[x.id]).length;
+  const ids=Object.keys(BOOK).filter(k=>k!=='_weeks'&&BOOK[k].length).sort();const W=BOOK._weeks||{};
+  const load=`<div class="card"><b>${BKX?'Book loaded on this device':'Load your book once on this device'}</b>
+    <p class="note" style="margin:6px 0 10px">${BKX?`${nq} of ${BKN} questions were read from your PDF. Choose the file again if you switch to a different copy.`:`Choose your PDF of the book. It is read here in the browser and kept only on this device – nothing is uploaded. Takes about a minute on a phone. On another device or browser, load it again.`}</p>
+    <label class="btn ${BKX?'ghost':''}" style="display:inline-block;cursor:pointer">${BKX?'Load again':'Load book PDF'}<input id="bkF" type="file" accept="application/pdf,.pdf" hidden></label>
+    ${BKX?' <button class="btn ghost" id="bkDel">Remove from this device</button>':''}<p id="bkM" class="note" aria-live="polite"></p></div>`;
+  const list=BKX?`<h2>By topic</h2>${(()=>{const byW={};xs.forEach(x=>{const w=x.id.slice(3,6);(byW[w]=byW[w]||[]).push(x)});
+      return Object.entries(byW).sort().map(([w,ys])=>{const n=+w.slice(1);return `<div class="week"><h3>${/^W\d\d$/.test(w)?w+' · '+esc((W[n]||[''])[0]):'Other topics'}</h3>${ys.map(y=>rowH(Object.assign({},y,{title:y.title.replace(/^📕 Benington · /,'')}))).join('')}</div>`}).join('')})()}
+    <p style="margin-top:16px"><button class="btn ghost" id="bkMix">Shuffle all book questions (${nq})</button></p>`
+    :`<h2>Without the PDF</h2><p class="note">Answer-only mode: open your paper copy at the page shown and tick your answers here.</p>${ids.map(k=>`<a class="row" href="#book-${k}"><span class="d">${k==='general'?'—':k.slice(4)}</span><span>${esc(k==='general'?'Other topics':k+' · '+((((W[+k.slice(1,3)]||[])[1]||[])[+k.slice(-1)-1])||''))}</span><span class="s">${BOOK[k].length}Q</span></a>`).join('')}`;
+  app.innerHTML=`<h1>📕 Benington</h1><p class="sub">Benington et al., <i>Intensive Care Medicine MCQs</i> (tfm 2015). Marking uses the <b>2026</b> key; where the book is outdated you get a ⚠ note. Explanations are ours, not the book's. ${BKX?`${xs.length} sets · ${nq} questions${done?` · ${done} done`:''}.`:''}</p>${load}${list}`;
+  const f=document.getElementById('bkF'),m=document.getElementById('bkM');
+  f.onchange=async()=>{if(!f.files[0])return;m.style.color='';try{const ok=await bkImport(f.files[0],t=>m.textContent=t);bkAdd();m.textContent=`Done – ${ok} questions ready.`;bookHub()}catch(e){m.style.color='var(--red)';m.textContent='Could not read the book: '+(e.message||e)}};
+  const del=document.getElementById('bkDel');if(del)del.onclick=async()=>{await idbDel('x');await idbDel('pm');await idbDel('pdf');BKX=null;DATA=DATA.filter(x=>x.kind!=='book');bookHub()};
+  const mix=document.getElementById('bkMix');if(mix)mix.onclick=()=>{cur=virtualSet('bkmix-'+Date.now(),'mis','📕 Benington – all shuffled',shuf(xs.flatMap(x=>x.questions)));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
+}
 function bookSet(lid){setNav('home');const qs=BOOK[lid]||[];const W=BOOK._weeks||{};
   const n=+(lid.match(/^W(\d\d)/)||[0,0])[1],d=+(lid.match(/D(\d)$/)||[0,0])[1];const top=n?(((W[n]||[])[1]||[])[d-1]||''):'Other topics';
   const prev=ATT['book-'+lid];if(!bDone&&bAns._id!==lid){bAns={_id:lid};}
@@ -385,7 +478,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 function progress(){
   setNav('prog');
   const xs=DATA.concat(Object.values(CASES)).filter(x=>ATT[x.id]);const tot=xs.reduce((t,x)=>t+ATT[x.id].score,0),max=xs.reduce((t,x)=>t+ATT[x.id].max,0);
-  const by={};xs.forEach(x=>{const w=x.kind==='monthly'?'Monthly':x.kind==='janek'?'Janek':x.id.startsWith('extra')?'Bonus':'W'+x.id.slice(1,3);(by[w]=by[w]||{s:0,m:0});by[w].s+=ATT[x.id].score;by[w].m+=ATT[x.id].max});
+  const by={};xs.forEach(x=>{const w=x.kind==='monthly'?'Monthly':x.kind==='janek'?'Janek':x.kind==='book'?'Book':x.id.startsWith('extra')?'Bonus':'W'+x.id.slice(1,3);(by[w]=by[w]||{s:0,m:0});by[w].s+=ATT[x.id].score;by[w].m+=ATT[x.id].max});
   const A=xs.reduce((t,x)=>t+(ATT[x.id].byType||{}).A||0,0),K=xs.reduce((t,x)=>t+(ATT[x.id].byType||{}).K||0,0);
   const nA=xs.reduce((t,x)=>t+x.questions.filter(q=>q.type==='A').length,0),nK=xs.reduce((t,x)=>t+x.questions.filter(q=>q.type==='K').length,0);
   const QR=qResults(),dom={};Object.entries(QR).forEach(([k,v])=>{const q=QK[k];if(!q)return;const d=q.dom||'Other';(dom[d]=dom[d]||{s:0,m:0});dom[d].s+=v;dom[d].m+=1});
@@ -422,11 +515,12 @@ function janek(){if(JLOCK){janekLock();return}setNav('aca');const xs=DATA.filter
   ${n>=10?`<p style="margin-top:16px"><button class="btn ghost" id="aMix">Shuffle all Janek questions (${n})</button></p>`:''}`;
   const b=document.getElementById('aMix');if(b)b.onclick=()=>{cur=virtualSet('janmix-'+Date.now(),'mis','Janek otázky – all shuffled',shuf(xs.flatMap(x=>x.questions)));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
 }
-function setNav(w){[['nHome','home'],['nAca','aca'],['nProg','prog'],['nMock','mock'],['nMis','mis']].forEach(([i,k])=>document.getElementById(i).setAttribute('aria-current',w===k))}
-function route(){if(TIMER){clearInterval(TIMER);TIMER=null}const h=location.hash.slice(1);if(h==='scores')progress();else if(h==='book'){bDone=false;bookHub()}else if(h.startsWith('book-')){if(bAns._id!==h.slice(5))bDone=false;bookSet(h.slice(5))}else if(h==='janek')janek();else if(h==='cases')cases();else if(h==='mock')mock();else if(h==='mistakes')mistakes();else if(h&&BY[h])lesson(h);else{home();const c=app.querySelector('.card.today');const n=Object.keys(BOOK).filter(k=>k!=='_weeks').reduce((t,k)=>t+BOOK[k].length,0);if(c&&n)c.insertAdjacentHTML('afterend',`<p style="margin:10px 0 0"><a class="btn ghost" href="#book" style="text-decoration:none;display:inline-block">📕 Benington book by topic (${n} Q) →</a></p>`)}scrollTo(0,0)}
+function setNav(w){[['nHome','home'],['nAca','aca'],['nBook','book'],['nProg','prog'],['nMock','mock'],['nMis','mis']].forEach(([i,k])=>document.getElementById(i).setAttribute('aria-current',w===k))}
+function route(){if(TIMER){clearInterval(TIMER);TIMER=null}const h=location.hash.slice(1);if(h==='scores')progress();else if(h==='book'){bDone=false;bookHub()}else if(h.startsWith('book-')){if(bAns._id!==h.slice(5))bDone=false;bookSet(h.slice(5))}else if(h==='janek')janek();else if(h==='cases')cases();else if(h==='mock')mock();else if(h==='mistakes')mistakes();else if(h&&BY[h])lesson(h);else home();scrollTo(0,0)}
 document.getElementById('nHome').onclick=()=>{location.hash='';route()};
 document.getElementById('nProg').onclick=()=>{location.hash='scores'};
 document.getElementById('nAca').onclick=()=>{location.hash='janek'};
+document.getElementById('nBook').onclick=()=>{location.hash='book'};document.getElementById('nBook').setAttribute('aria-label','Benington');
 document.getElementById('nMock').onclick=()=>{location.hash='mock'};
 document.getElementById('nMis').onclick=()=>{location.hash='mistakes'};
 addEventListener('hashchange',route);
@@ -437,7 +531,8 @@ addEventListener('hashchange',route);
   try{DATA=await (await fetch('questions.json')).json()}catch(e){app.innerHTML='<p>Could not load questions.</p>';return}
   BOOK={}
   await loadJanek();
-  mergeCases();DATA.forEach(x=>{BY[x.id]=x;x.questions.forEach(q=>{q.src=x.id;QK[q.key]=q})});Object.values(CASES).forEach(c=>{BY[c.id]=c});seedSRS();misBadge();route();gsSync();
+  await loadBook();
+  mergeCases();DATA=DATA.concat(bkSets());DATA.forEach(x=>{BY[x.id]=x;x.questions.forEach(q=>{q.src=x.id;QK[q.key]=q})});Object.values(CASES).forEach(c=>{BY[c.id]=c});seedSRS();misBadge();route();gsSync();
   if(window.claude){
     claude.use('sample').then(s=>{sample=s;if(cur&&tab==='quiz')app.querySelectorAll('[data-grade]').forEach(b=>b.hidden=!s)}).catch(()=>{});
     const t=setTimeout(()=>{},10000);
