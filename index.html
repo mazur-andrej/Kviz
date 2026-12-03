@@ -386,15 +386,21 @@ function bookHub(){setNav('book');
     <p class="note" style="margin:6px 0 10px">${BKX?`${nq} of ${BKN} questions were read from your PDF. Choose the file again if you switch to a different copy.`:`Choose your PDF of the book. It is read here in the browser and kept only on this device – nothing is uploaded. Takes about a minute on a phone. On another device or browser, load it again.`}</p>
     <label class="btn ${BKX?'ghost':''}" style="display:inline-block;cursor:pointer">${BKX?'Load again':'Load book PDF'}<input id="bkF" type="file" accept="application/pdf,.pdf" hidden></label>
     ${BKX?' <button class="btn ghost" id="bkDel">Remove from this device</button>':''}<p id="bkM" class="note" aria-live="polite"></p></div>`;
-  const list=BKX?`<h2>By topic</h2>${(()=>{const byW={};xs.forEach(x=>{const w=x.id.slice(3,6);(byW[w]=byW[w]||[]).push(x)});
+  const list=BKX?`<h2>Mixed test</h2><div class="card" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label for="bkN">Questions:</label>
+    <input id="bkN" type="number" inputmode="numeric" min="1" max="${nq}" value="${Math.min(20,nq)}" style="width:5.5em;font:16px 'IBM Plex Sans',system-ui,sans-serif;padding:8px;border:1.5px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)">
+    <span class="note">${[10,20,50].filter(v=>v<nq).map(v=>`<a href="javascript:void(0)" data-bkn="${v}" style="color:var(--teal)">${v}</a>`).concat(`<a href="javascript:void(0)" data-bkn="${nq}" style="color:var(--teal)">all ${nq}</a>`).join(' · ')}</span>
+    <button class="btn" id="bkMix">Start shuffled test</button></div>
+    <h2>By topic</h2>${(()=>{const byW={};xs.forEach(x=>{const w=x.id.slice(3,6);(byW[w]=byW[w]||[]).push(x)});
       return Object.entries(byW).sort().map(([w,ys])=>{const n=+w.slice(1);return `<div class="week"><h3>${/^W\d\d$/.test(w)?w+' · '+esc((W[n]||[''])[0]):'Other topics'}</h3>${ys.map(y=>rowH(Object.assign({},y,{title:y.title.replace(/^📕 Benington · /,'')}))).join('')}</div>`}).join('')})()}
-    <p style="margin-top:16px"><button class="btn ghost" id="bkMix">Shuffle all book questions (${nq})</button></p>`
+`
     :`<h2>Without the PDF</h2><p class="note">Answer-only mode: open your paper copy at the page shown and tick your answers here.</p>${ids.map(k=>`<a class="row" href="#book-${k}"><span class="d">${k==='general'?'—':k.slice(4)}</span><span>${esc(k==='general'?'Other topics':k+' · '+((((W[+k.slice(1,3)]||[])[1]||[])[+k.slice(-1)-1])||''))}</span><span class="s">${BOOK[k].length}Q</span></a>`).join('')}`;
   app.innerHTML=`<h1>📕 Benington</h1><p class="sub">Benington et al., <i>Intensive Care Medicine MCQs</i> (tfm 2015). Marking uses the <b>2026</b> key; where the book is outdated you get a ⚠ note. Explanations are ours, not the book's. ${BKX?`${xs.length} sets · ${nq} questions${done?` · ${done} done`:''}.`:''}</p>${load}${list}`;
   const f=document.getElementById('bkF'),m=document.getElementById('bkM');
   f.onchange=async()=>{if(!f.files[0])return;m.style.color='';try{const ok=await bkImport(f.files[0],t=>m.textContent=t);bkAdd();m.textContent=`Done – ${ok} questions ready.`;bookHub()}catch(e){m.style.color='var(--red)';m.textContent='Could not read the book: '+(e.message||e)}};
   const del=document.getElementById('bkDel');if(del)del.onclick=async()=>{await idbDel('x');await idbDel('pm');await idbDel('pdf');BKX=null;DATA=DATA.filter(x=>x.kind!=='book');bookHub()};
-  const mix=document.getElementById('bkMix');if(mix)mix.onclick=()=>{cur=virtualSet('bkmix-'+Date.now(),'mis','📕 Benington – all shuffled',shuf(xs.flatMap(x=>x.questions)));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
+  app.querySelectorAll('[data-bkn]').forEach(a=>a.onclick=()=>{document.getElementById('bkN').value=a.dataset.bkn});
+  const mix=document.getElementById('bkMix');if(mix)mix.onclick=()=>{const N=Math.max(1,Math.min(nq,parseInt(document.getElementById('bkN').value,10)||20));
+    cur=virtualSet('bkmix-'+Date.now(),'mis',`📕 Benington – ${N} shuffled questions`,shuf(xs.flatMap(x=>x.questions)).slice(0,N));answers={};submitted=false;tab='quiz';render();scrollTo(0,0)};
 }
 function bookSet(lid){setNav('home');const qs=BOOK[lid]||[];const W=BOOK._weeks||{};
   const n=+(lid.match(/^W(\d\d)/)||[0,0])[1],d=+(lid.match(/D(\d)$/)||[0,0])[1];const top=n?(((W[n]||[])[1]||[])[d-1]||''):'Other topics';
@@ -519,8 +525,8 @@ function setNav(w){[['nHome','home'],['nAca','aca'],['nBook','book'],['nProg','p
 function route(){if(TIMER){clearInterval(TIMER);TIMER=null}const h=location.hash.slice(1);if(h==='scores')progress();else if(h==='book'){bDone=false;bookHub()}else if(h.startsWith('book-')){if(bAns._id!==h.slice(5))bDone=false;bookSet(h.slice(5))}else if(h==='janek')janek();else if(h==='cases')cases();else if(h==='mock')mock();else if(h==='mistakes')mistakes();else if(h&&BY[h])lesson(h);else home();scrollTo(0,0)}
 document.getElementById('nHome').onclick=()=>{location.hash='';route()};
 document.getElementById('nProg').onclick=()=>{location.hash='scores'};
-document.getElementById('nAca').onclick=()=>{location.hash='janek'};
-document.getElementById('nBook').onclick=()=>{location.hash='book'};document.getElementById('nBook').setAttribute('aria-label','Benington');
+document.getElementById('nAca').onclick=()=>{if(location.hash==='#janek')route();else location.hash='janek'};
+document.getElementById('nBook').onclick=()=>{if(location.hash==='#book')route();else location.hash='book'};document.getElementById('nBook').setAttribute('aria-label','Benington');
 document.getElementById('nMock').onclick=()=>{location.hash='mock'};
 document.getElementById('nMis').onclick=()=>{location.hash='mistakes'};
 addEventListener('hashchange',route);
