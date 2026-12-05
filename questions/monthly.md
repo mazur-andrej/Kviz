@@ -14105,7 +14105,7 @@ Review: [W07/D4](#W07-D4)
 
 </details>
 
-**6.** A 66-year-old man is 6 hours after aortic valve replacement and CABG in the cardiac ICU. He has epicardial pacing wires and his chest drains have produced 900 mL in 4 h. He suddenly loses his pulse. Regarding resuscitation after cardiac surgery (EACTS/ERC):
+**6.** A 66-year-old man is 6 hours after aortic valve replacement and CABG in the cardiac ICU. He has epicardial pacing wires and his chest drains have produced 900 mL in 4 h. He suddenly loses his pulse. Regarding resuscitation after cardiac surgery (STS/ERC):
 
 - A. If the rhythm is VF or pulseless VT, up to three successive (stacked) shocks should be delivered before external chest compressions are started. — T / F
 - B. If there is no return of spontaneous circulation, emergency resternotomy should be performed within about 5 minutes, ideally in the ICU. — T / F
@@ -14123,7 +14123,7 @@ Review: [W07/D4](#W07-D4)
 
 **EDIC trap:** Post-cardiac-surgery arrest differs from standard ALS: stacked shocks, pacing first if wires are present, and resternotomy within 5 minutes.
 
-**Ref:** EACTS Clinical Guidelines Committee. *Eur J Cardiothorac Surg* 2017;52:1028–1036; Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support. *Resuscitation* 2025;215 Suppl 1:110769.
+**Ref:** Society of Thoracic Surgeons Task Force on Resuscitation After Cardiac Surgery. *Ann Thorac Surg* 2017;103:1005–1020; Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support. *Resuscitation* 2025;215 Suppl 1:110769.
 
 Review: [W26/D2](#W26-D2), [W09/D5](#W09-D5)
 
@@ -14588,7 +14588,7 @@ Review: [W37/D4](#W37-D4)
 - D – *S. maltophilia* is resistant to ceftriaxone.
 - E – This is a bacterial bloodstream infection; an empirical antifungal adds nothing.
 
-**Ref:** Tamma PD, et al. IDSA guidance on the treatment of antimicrobial-resistant Gram-negative infections. *Clin Infect Dis* 2024 (online July 2024; ciae403).
+**Ref:** Tamma PD, et al. IDSA guidance on the treatment of antimicrobial-resistant Gram-negative infections. *Clin Infect Dis* 2024 (online August 2024; ciae403).
 
 Review: [W02/D3](#W02-D3), [W25/D5](#W25-D5)
 
@@ -15112,7 +15112,7 @@ Review: [W15/D4](#W15-D4)
 **A – T, B – T, C – F, D – F.**
 
 - A (True) – Ketamine gives dissociative anaesthesia and analgesia with sympathomimetic effects; subanaesthetic doses are opioid-sparing.
-- B (True) – 22.1 vs 17.0 %, especially in sepsis and high APACHE II. In patients with depleted catecholamines its direct negative inotropic effect can be unmasked.
+- B (True) – Cardiovascular collapse during intubation 22.1 vs 17.0 %. In patients with depleted catecholamines its direct negative inotropic effect can be unmasked.
 - C (False) – In ventilated patients with controlled PaCO₂, ketamine does not raise ICP meaningfully and maintains MAP and CPP; it is acceptable in brain injury.
 - D (False) – 28-day in-hospital mortality was 28.1 vs 29.1 % (no difference); neither drug is clearly superior.
 
