@@ -13972,3 +13972,1728 @@ Review: [W03/D1](#W03-D1), [W32/D3](#W32-D3)
 Review: [W16/D1](#W16-D1), [W32/D4](#W32-D4), [W32/D5](#W32-D5)
 
 </details>
+
+
+## Monthly review – August (Sat 28 Aug 2027)
+
+**1.** A 67-year-old man receiving nivolumab plus ipilimumab for metastatic melanoma (last dose 3 weeks ago) is admitted with breathlessness, bilateral ptosis and proximal muscle weakness. Troponin T is 1,850 ng/L, creatine kinase (CK) 6,400 U/L, the ECG shows a new right bundle branch block, coronary angiography shows no obstructive disease and the LVEF is 40 %. His vital capacity has fallen from 2.6 to 1.7 L over 12 h. What is the most appropriate management?
+
+- A. Continue immunotherapy and start bisoprolol and ramipril as for new heart failure
+- B. Stop the checkpoint inhibitor permanently, start IV methylprednisolone 500–1,000 mg/day, and monitor vital capacity and rhythm closely in the ICU
+- C. Oral prednisolone 1 mg/kg/day and an outpatient cardiac MRI in 2 weeks
+- D. Pyridostigmine alone, because the weakness is myasthenic
+- E. Withhold immunosuppression until an endomyocardial biopsy confirms the diagnosis
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Myocarditis caused by immune-checkpoint inhibitors (ICI) is rare but often fulminant, and it frequently overlaps with myositis (high CK) and a myasthenia-like syndrome (ptosis, falling vital capacity). Treatment is to stop the ICI permanently and give high-dose IV methylprednisolone (500–1,000 mg/day for 3–5 days, then taper), with ICU monitoring for complete heart block, ventricular arrhythmias and respiratory muscle failure. Second-line options for steroid-refractory disease include abatacept and mycophenolate.
+
+**Why not the others:**
+- A – Re-exposure to the ICI is contraindicated and standard heart-failure drugs do not treat the inflammation.
+- C – Oral 1 mg/kg is too little for myocarditis with conduction disease and respiratory muscle involvement; delay increases mortality.
+- D – Pyridostigmine may help the neuromuscular component, but it does not treat the myocarditis or myositis, and it can increase secretions.
+- E – Biopsy helps when the diagnosis is uncertain, but treatment must not wait in a patient who is deteriorating.
+
+**EDIC trap:** A new conduction block with CK elevation in a patient on ICI = think "myocarditis–myositis–myasthenia overlap" and measure vital capacity.
+
+**Ref:** Lyon AR, et al. 2022 ESC Guidelines on cardio-oncology. *Eur Heart J* 2022;43:4229–4361; Schulz-Menger J, et al. 2025 ESC Guidelines for myocarditis and pericarditis. *Eur Heart J* 2025;46:3952–4041.
+
+Review: [W37/D2](#W37-D2), [W16/D3](#W16-D3)
+
+</details>
+
+**2.** Regarding drug choice and blood-pressure targets in hypertensive emergencies:
+
+- A. In severe hypertension of pre-eclampsia, IV labetalol, IV hydralazine or oral nifedipine are acceptable first-line drugs. — T / F
+- B. Sodium nitroprusside is the preferred agent in pregnancy because of its very short half-life. — T / F
+- C. In hypertensive acute pulmonary oedema, mean arterial pressure (MAP) should be lowered by about 50 % within the first hour. — T / F
+- D. Before IV thrombolysis for ischaemic stroke, blood pressure must be lowered below 140/90 mmHg. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – These three drugs are recommended for acute severe hypertension (≥ 160/110 mmHg) in pregnancy, usually with magnesium sulphate for seizure prophylaxis.
+- B (False) – Nitroprusside is avoided in pregnancy because of the risk of fetal cyanide toxicity; it is a last resort only.
+- C (False) – A general rule is a 20–25 % fall in MAP over the first hours. In acute pulmonary oedema systolic pressure is lowered promptly (to < 140 mmHg) with nitrates and diuretics, but a 50 % fall in MAP risks organ hypoperfusion.
+- D (False) – The threshold before thrombolysis is < 185/110 mmHg, then < 180/105 mmHg for 24 h.
+
+**Ref:** McEvoy JW, et al. 2024 ESC Guidelines for elevated blood pressure and hypertension. *Eur Heart J* 2024;45:3912–4018; Powers WJ, et al. *Stroke* 2019;50:e344–e418.
+
+Review: [W08/D4](#W08-D4), [W25/D1](#W25-D1)
+
+</details>
+
+**3.** A 41-year-old woman has a CT scan for abdominal pain that shows a 5-cm right adrenal mass. Shortly afterwards she develops a severe headache, sweating, BP 238/132 mmHg, sinus tachycardia at 142/min and pulmonary oedema. She reports months of paroxysmal palpitations. Plasma metanephrines are pending. Which initial antihypertensive strategy is most appropriate?
+
+- A. IV esmolol bolus and infusion
+- B. IV metoprolol 5 mg, repeated every 5 minutes
+- C. IV furosemide 80 mg and morphine
+- D. IV phentolamine (or another α-blocker such as urapidil), adding a β-blocker for tachycardia only once α-blockade is established
+- E. Urgent laparoscopic adrenalectomy the same day
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** This is a phaeochromocytoma crisis (catecholamine excess). The first step is α-adrenergic blockade – IV phentolamine, or urapidil, with nitroprusside or nicardipine as alternatives. A β-blocker may then be added for tachycardia, but only after α-blockade.
+
+**Why not the others:**
+- A, B – A β-blocker without α-blockade leaves α-mediated vasoconstriction unopposed and can make hypertension and pulmonary oedema worse.
+- C – Diuretics are not the main treatment: these patients are usually volume-depleted from chronic vasoconstriction, and morphine can release histamine and trigger catecholamine release.
+- E – Surgery is done electively after 1–2 weeks of α-blockade and volume repletion; emergency surgery in crisis carries high mortality.
+
+**EDIC trap:** The same rule applies to cocaine and amphetamine toxicity – α-blockade, benzodiazepines and vasodilators, not a β-blocker alone.
+
+**Ref:** Lenders JW, et al. Endocrine Society guideline on phaeochromocytoma and paraganglioma. *J Clin Endocrinol Metab* 2014;99:1915–1942; McEvoy JW, et al. *Eur Heart J* 2024;45:3912–4018.
+
+Review: [W08/D4](#W08-D4)
+
+</details>
+
+**4.** A 74-year-old woman with known heart failure with reduced ejection fraction (LVEF 30 %) arrives with acute pulmonary oedema: RR 32/min, SpO₂ 86 % on a 15 L/min reservoir mask, BP 168/94 mmHg and warm peripheries. According to current ESC heart-failure guidance, all of the following are appropriate EXCEPT:
+
+- A. An IV loop diuretic at 1–2 times her usual daily oral dose
+- B. Non-invasive ventilation (CPAP or pressure support) for respiratory distress
+- C. Routine IV morphine to relieve breathlessness and anxiety
+- D. An IV nitrate, because systolic pressure is above 110 mmHg
+- E. Starting an SGLT2 inhibitor during the admission once she is stable
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Routine opioids are not recommended (class III). In registries they are associated with more mechanical ventilation, longer stay and higher mortality, and they cause nausea and respiratory depression.
+
+**Why not the others:**
+- A – IV loop diuretics are class I; the first dose is 1–2 times the oral daily dose (furosemide 20–40 mg if diuretic-naive).
+- B – NIV is suggested for respiratory distress (IIa); 3CPO showed faster physiological improvement, although mortality was unchanged.
+- D – Vasodilators may be considered when SBP > 110 mmHg (IIb), especially with hypertensive pulmonary oedema.
+- E – SGLT2 inhibitors started in hospital are recommended (class I) once the patient is stable.
+
+**Ref:** Køber L, et al. 2026 ESC Guidelines for heart failure. *Eur Heart J* 2026;47:5346–5457; McDonagh TA, et al. *Eur Heart J* 2021;42:3599–3726; Gray A, et al. 3CPO. *N Engl J Med* 2008;359:142–151.
+
+Review: [W07/D4](#W07-D4), [W39/D1](#W39-D1)
+
+</details>
+
+**5.** A 69-year-old man with decompensated heart failure and peripheral oedema receives IV furosemide 80 mg (twice his usual oral dose). Two hours later his spot urine sodium is 38 mmol/L, and urine output over the first 6 hours averages 60 mL/h. Creatinine has risen from 120 to 140 µmol/L, K⁺ is 4.1 mmol/L and BP 128/76 mmHg. What is the most appropriate next step?
+
+- A. Double the IV loop-diuretic dose (for example furosemide 160 mg) and reassess natriuresis
+- B. Continue the same dose, because the response cannot be judged before 24 h
+- C. Stop the diuretic because of worsening renal function
+- D. Start ultrafiltration
+- E. Add low-dose ("renal") dopamine
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** The ESC/Heart Failure Association algorithm checks natriuresis early: a spot urine sodium < 50–70 mmol/L at 2 h, or urine output < 100–150 mL/h over the first 6 h, means an insufficient response, and the loop-diuretic dose is doubled. If the response is still insufficient, a second diuretic is added (acetazolamide – ADVOR – or a thiazide).
+
+**Why not the others:**
+- B – Waiting 24 h delays decongestion; the response is judged at 2 and 6 h.
+- C – A small creatinine rise during effective decongestion is common and is not, by itself, a reason to stop diuretics.
+- D – Ultrafiltration is not first-line; in CARRESS-HF it was not better than stepped diuretics and caused more adverse events.
+- E – Low-dose dopamine did not improve decongestion or renal function (ROSE-AHF).
+
+**Ref:** Mullens W, et al. *Eur J Heart Fail* 2019;21:137–155; Mullens W, et al. ADVOR. *N Engl J Med* 2022;387:1185–1195; Bart BA, et al. CARRESS-HF. *N Engl J Med* 2012;367:2296–2304.
+
+Review: [W07/D4](#W07-D4)
+
+</details>
+
+**6.** A 66-year-old man is 6 hours after aortic valve replacement and CABG in the cardiac ICU. He has epicardial pacing wires and his chest drains have produced 900 mL in 4 h. He suddenly loses his pulse. Regarding resuscitation after cardiac surgery (EACTS/ERC):
+
+- A. If the rhythm is VF or pulseless VT, up to three successive (stacked) shocks should be delivered before external chest compressions are started. — T / F
+- B. If there is no return of spontaneous circulation, emergency resternotomy should be performed within about 5 minutes, ideally in the ICU. — T / F
+- C. Tamponade after cardiac surgery can be caused by a localised clot, so transthoracic echo may miss it and transoesophageal echo may be needed. — T / F
+- D. If the rhythm is asystole or severe bradycardia and pacing wires are present, pacing should be attempted promptly (at maximal output) before or while starting compressions. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – In a monitored, witnessed VF/pVT arrest after cardiac surgery, three rapid shocks are given within about 1 minute, because external compressions risk damage to grafts, valves and the sternal wires.
+- B (True) – Early resternotomy treats tamponade and bleeding and allows internal massage and defibrillation; the ICU team should be trained to do it.
+- C (True) – A posterior or localised clot can compress one chamber; classic echo signs and pulsus paradoxus may be absent, especially in ventilated patients.
+- D (True) – With epicardial wires, pacing (DDD or VVI at high output) is the first step for asystole or extreme bradycardia.
+
+**EDIC trap:** Post-cardiac-surgery arrest differs from standard ALS: stacked shocks, pacing first if wires are present, and resternotomy within 5 minutes.
+
+**Ref:** EACTS Clinical Guidelines Committee. *Eur J Cardiothorac Surg* 2017;52:1028–1036; Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support. *Resuscitation* 2025;215 Suppl 1:110769.
+
+Review: [W26/D2](#W26-D2), [W09/D5](#W09-D5)
+
+</details>
+
+**7.** A 52-year-old woman with idiopathic pulmonary arterial hypertension (on macitentan and tadalafil) has pneumonia and worsening hypoxaemia on HFNO. BP is 92/58 mmHg and HR 118/min. Echo shows a dilated right ventricle, a D-shaped left ventricle and a TAPSE of 11 mm. Intubation is planned. Which approach is most appropriate?
+
+- A. A rapid 1-L fluid bolus before induction to protect preload
+- B. Induction with propofol 2 mg/kg for smooth intubation conditions
+- C. After intubation, high PEEP (15–18 cmH₂O) and permissive hypercapnia (PaCO₂ 8–9 kPa)
+- D. Stop the pulmonary vasodilators while she is ventilated
+- E. Start noradrenaline before induction to keep systemic pressure above pulmonary pressure, use reduced-dose, haemodynamically stable induction, and avoid hypoxaemia and hypercapnia
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** The failing right ventricle depends on coronary perfusion, which needs systemic pressure above pulmonary pressure. Induction drugs, positive pressure and hypoxaemia/hypercapnia can all cause sudden RV collapse and arrest. A vasopressor is started before induction, drug doses are reduced, oxygenation is optimised, and ventilation avoids high plateau pressure, high PEEP and hypercapnia.
+
+**Why not the others:**
+- A – Fluid loading a dilated, failing RV pushes the septum further left and can lower cardiac output.
+- B – A full propofol dose causes vasodilatation and hypotension, which can start the RV ischaemia spiral.
+- C – High intrathoracic pressure and hypercapnia raise pulmonary vascular resistance.
+- D – Stopping chronic pulmonary vasodilators can cause rebound pulmonary hypertension; they are continued (enterally or replaced by IV/inhaled drugs).
+
+**Ref:** Humbert M, et al. 2022 ESC/ERS Guidelines for pulmonary hypertension. *Eur Heart J* 2022;43:3618–3731; Harjola VP, et al. *Eur J Heart Fail* 2016;18:226–241.
+
+Review: [W07/D5](#W07-D5), [W12/D3](#W12-D3)
+
+</details>
+
+**8.** A 63-year-old man with a dual-chamber pacemaker is ventilated in the ICU with septic shock from methicillin-susceptible *Staphylococcus aureus* (MSSA) native mitral valve endocarditis. He receives vancomycin. Regarding his management:
+
+- A. Switching to flucloxacillin (or cefazolin) is preferred, because these are more effective than vancomycin for MSSA. — T / F
+- B. New prolongation of the PR interval or AV block suggests perivalvular extension (abscess) and is an indication for urgent transoesophageal echo. — T / F
+- C. Adding gentamicin is recommended for native-valve staphylococcal endocarditis to speed clearance of bacteraemia. — T / F
+- D. If the pacemaker leads are infected, complete device and lead extraction is needed, not antibiotics alone. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – Antistaphylococcal β-lactams kill MSSA faster and are associated with lower mortality than vancomycin.
+- B (True) – Conduction disease in aortic or mitral endocarditis suggests a root or annular abscess, which is an urgent surgical indication.
+- C (False) – Gentamicin is no longer recommended for native-valve staphylococcal endocarditis: it adds nephrotoxicity without clinical benefit.
+- D (True) – Cardiac implantable electronic device (CIED) infection needs complete removal of the system, with temporary pacing if the patient is dependent and re-implantation after negative cultures.
+
+**Ref:** Delgado V, et al. 2023 ESC Guidelines for endocarditis. *Eur Heart J* 2023;44:3948–4042.
+
+Review: [W37/D1](#W37-D1), [W08/D5](#W08-D5)
+
+</details>
+
+**9.** A 58-year-old woman on day 4 after hip replacement collapses on the ward. She is in pulseless electrical activity; during a rhythm check, bedside echo shows a markedly dilated right ventricle. Pulmonary embolism is the presumed cause, and alteplase is given during CPR. According to ERC guidance, how long should CPR be continued after thrombolysis before stopping is considered?
+
+- A. 10 minutes
+- B. 60–90 minutes
+- C. Thrombolysis is contraindicated within 2 weeks of surgery, so only heparin should be given
+- D. A second dose of alteplase after 5 minutes, then stop if there is no ROSC
+- E. Adrenaline should be withheld after thrombolysis, and CPR stopped after 20 minutes
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Thrombolytic drugs need time to work, so ERC guidance suggests continuing CPR for 60–90 minutes after thrombolysis before stopping. Mechanical CPR helps to maintain quality, and extracorporeal CPR or surgical/catheter embolectomy may be considered in selected patients.
+
+**Why not the others:**
+- A – Too short for the drug to act.
+- C – Recent surgery is a relative contraindication. In cardiac arrest from PE the benefit outweighs the bleeding risk.
+- D – There is no evidence for a fixed second dose followed by early cessation.
+- E – Standard ALS, including adrenaline, continues alongside thrombolysis.
+
+**Ref:** Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support. *Resuscitation* 2025;215 Suppl 1:110769; Lott C, et al. ERC Guidelines 2021 cardiac arrest in special circumstances. *Resuscitation* 2021;161:152–219.
+
+Review: [W09/D1](#W09-D1), [W08/D2](#W08-D2)
+
+</details>
+
+**10.** A 57-year-old woman with septic shock and ARDS is monitored with transpulmonary thermodilution (TPTD). Regarding interpretation of TPTD variables:
+
+- A. An extravascular lung water index (EVLWI) above about 10 mL/kg indicates pulmonary oedema. — T / F
+- B. A pulmonary vascular permeability index (PVPI) above about 3 suggests permeability (non-cardiogenic) oedema. — T / F
+- C. The global end-diastolic volume index remains accurate during femoral venovenous ECMO, because the circuit does not affect the indicator curve. — T / F
+- D. Calibrated pulse-contour cardiac output does not need recalibration after major changes in vascular tone or volume status. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Normal EVLWI is about 3–7 mL/kg; values > 10 mL/kg mean pulmonary oedema and are associated with mortality.
+- B (True) – PVPI (EVLW / pulmonary blood volume) > 3 suggests increased permeability; < 2–3 suggests hydrostatic oedema.
+- C (False) – An ECMO circuit, large shunts, aortic aneurysm and severe valve regurgitation distort the thermodilution curve.
+- D (False) – Pulse-contour analysis drifts when vascular compliance changes (vasopressor changes, fluids). Recalibrate after major haemodynamic changes and at regular intervals.
+
+**Ref:** Monnet X, et al. ESICM guidelines on circulatory shock and haemodynamic monitoring 2025. *Intensive Care Med* 2025;51:1971–2012; Jozwiak M, et al. *Crit Care Med* 2013;41:472–480.
+
+Review: [W04/D3](#W04-D3)
+
+</details>
+
+**11.** A 78-year-old man admitted with pneumonia develops complete heart block with a broad-complex ventricular escape rhythm at 32/min. BP is 74/40 mmHg and he is confused. Two doses of atropine 500 µg have had no effect. What is the most appropriate next step?
+
+- A. Further atropine up to a total of 3 mg
+- B. IV amiodarone 300 mg
+- C. Wait for transvenous pacing in the catheter laboratory the next morning
+- D. IV aminophylline
+- E. Start transcutaneous pacing (or an adrenaline or isoprenaline infusion) as a bridge to urgent transvenous pacing
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** A broad-complex escape rhythm means the block is below the bundle of His, where atropine (which acts on the AV node) usually does not work. With shock, he needs a bridge – transcutaneous pacing with analgesia/sedation, or a chronotropic infusion (adrenaline 2–10 µg/min or isoprenaline) – and urgent transvenous pacing.
+
+**Why not the others:**
+- A – More atropine is unlikely to help an infranodal block and delays effective treatment.
+- B – Amiodarone suppresses the escape rhythm and can cause asystole.
+- C – He has adverse features (shock, confusion) and needs pacing now.
+- D – Aminophylline is used in selected cases (e.g. after heart transplantation or spinal cord injury), but it is not the next step here.
+
+**EDIC trap:** Atropine is the first drug for symptomatic bradycardia, but do not rely on it in broad-QRS complete heart block or after heart transplantation.
+
+**Ref:** Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support. *Resuscitation* 2025;215 Suppl 1:110769; Glikson M, et al. 2021 ESC Guidelines on cardiac pacing. *Eur Heart J* 2021;42:3427–3520.
+
+Review: [W08/D1](#W08-D1)
+
+</details>
+
+**12.** A 55-year-old man has been on peripheral venoarterial (VA) ECMO for 5 days for cardiogenic shock after a myocardial infarction. A weaning trial is planned. Regarding assessment of readiness to wean:
+
+- A. During the trial, ECMO flow is reduced step by step to about 1–1.5 L/min while haemodynamics and echo are reassessed. — T / F
+- B. An aortic (LV outflow tract) velocity–time integral of at least about 10 cm on low flow supports successful decannulation. — T / F
+- C. A rising lactate during the low-flow trial is expected and supports decannulation. — T / F
+- D. Native lung function need not be assessed before decannulation, because the lungs are bypassed during VA-ECMO. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Weaning trials test how the native heart copes with less support.
+- B (True) – Restored pulsatility, LVEF > 20–25 %, LVOT VTI ≥ 10 cm and stable MAP on low-dose support predict successful weaning; severe RV failure argues against it.
+- C (False) – Rising lactate means the native heart cannot maintain perfusion, so the trial has failed.
+- D (False) – After decannulation the native lungs must oxygenate all the blood, so gas exchange must be adequate on safe ventilator settings. Severe lung injury may need a switch to VV-ECMO instead.
+
+**Ref:** Aissaoui N, et al. *Intensive Care Med* 2011;37:1738–1745.
+
+Review: [W07/D2](#W07-D2)
+
+</details>
+
+**13.** A 66-year-old man with a previous anterior myocardial infarction (LVEF 30 %) develops a regular broad-complex tachycardia at 175/min on day 2 after a laparotomy. He is alert, BP 112/70 mmHg, with no chest pain or pulmonary oedema. K⁺ is 4.2 mmol/L and Mg²⁺ 0.9 mmol/L. What is the most appropriate initial treatment?
+
+- A. IV verapamil 5 mg
+- B. IV adenosine 6 mg, then IV verapamil if adenosine fails
+- C. Treat as ventricular tachycardia: synchronised cardioversion under sedation, or IV amiodarone 300 mg over 10–20 minutes
+- D. IV flecainide 2 mg/kg
+- E. Immediate unsynchronised defibrillation at 360 J
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** A regular broad-complex tachycardia in a patient with structural heart disease is ventricular tachycardia until proven otherwise. If he is stable, ESC 2022 recommends synchronised cardioversion as first-line when sedation risk is low; ERC also accepts IV amiodarone 300 mg over 10–20 minutes. If he deteriorates (shock, syncope, ischaemia, heart failure), cardioversion becomes immediate.
+
+**Why not the others:**
+- A, B – Verapamil given in VT can cause collapse because it is a negative inotrope and vasodilator. Adenosine is sometimes used diagnostically for a regular monomorphic rhythm, but verapamil must not follow.
+- D – Class IC drugs are contraindicated after myocardial infarction and with reduced LVEF.
+- E – Unsynchronised shocks are for pulseless VT/VF or polymorphic VT; a stable patient with a pulse needs synchronised cardioversion.
+
+**Ref:** Zeppenfeld K, et al. 2022 ESC Guidelines for ventricular arrhythmias. *Eur Heart J* 2022;43:3997–4126; Soar J, et al. ERC Guidelines 2025. *Resuscitation* 2025;215 Suppl 1:110769.
+
+Review: [W08/D1](#W08-D1), [W29/D5](#W29-D5)
+
+</details>
+
+**14.** A 71-year-old woman develops sudden cardiogenic shock and a new systolic murmur 4 days after a late-presenting anterior STEMI. Regarding the mechanical complications of myocardial infarction:
+
+- A. With a ventricular septal rupture, a pulmonary artery catheter shows an oxygen saturation step-up from the right atrium to the right ventricle or pulmonary artery. — T / F
+- B. Acute mitral regurgitation from papillary muscle rupture can produce giant v waves on the pulmonary artery wedge pressure trace. — T / F
+- C. Free-wall rupture typically presents with sudden tamponade and pulseless electrical activity. — T / F
+- D. An intra-aortic balloon pump is contraindicated in ventricular septal rupture because it increases the left-to-right shunt. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Oxygenated LV blood crosses into the RV, raising RV and pulmonary artery saturation.
+- B (True) – Large v waves reflect the regurgitant volume entering a non-compliant left atrium (but are not specific).
+- C (True) – Free-wall rupture, sometimes contained (pseudoaneurysm), causes haemopericardium; it needs emergency surgery.
+- D (False) – Afterload reduction with an IABP (or other mechanical support) reduces the shunt and is used as a bridge to surgery (ESC: mechanical support as a bridge, IIa).
+
+**Ref:** Byrne RA, et al. 2023 ESC Guidelines for acute coronary syndromes. *Eur Heart J* 2023;44:3720–3826; Damluji AA, et al. *Circulation* 2021;144:e16–e35.
+
+Review: [W07/D3](#W07-D3), [W39/D1](#W39-D1)
+
+</details>
+
+**15.** A 79-year-old woman with chronic kidney disease (eGFR 35 mL/min/1.73 m²) has native aortic valve endocarditis. Four of four blood cultures grow *Enterococcus faecalis* susceptible to ampicillin, without high-level aminoglycoside resistance. She is in the ICU with heart failure awaiting surgical assessment. Which antibiotic regimen is preferred?
+
+- A. Vancomycin plus gentamicin
+- B. Ceftriaxone alone
+- C. Daptomycin monotherapy
+- D. Amoxicillin (or ampicillin) plus ceftriaxone for 6 weeks
+- E. Amoxicillin plus gentamicin for 6 weeks with daily gentamicin levels
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Amoxicillin/ampicillin plus ceftriaxone (double β-lactam) is as effective as amoxicillin plus gentamicin for *E. faecalis* endocarditis and causes much less nephrotoxicity. It is preferred for most patients and especially for those with renal impairment. The two β-lactams act together by saturating different penicillin-binding proteins.
+
+**Why not the others:**
+- A – Vancomycin is for β-lactam allergy or resistance; combined with gentamicin it is highly nephrotoxic.
+- B – Enterococci are intrinsically resistant to cephalosporins; ceftriaxone works only in synergy with amoxicillin.
+- C – Daptomycin is an alternative for resistant strains, not first-line.
+- E – Effective, but 6 weeks of gentamicin in CKD carries a high risk of further renal injury and ototoxicity.
+
+**Ref:** Delgado V, et al. 2023 ESC Guidelines for endocarditis. *Eur Heart J* 2023;44:3948–4042; Fernández-Hidalgo N, et al. *Clin Infect Dis* 2013;56:1261–1268.
+
+Review: [W37/D1](#W37-D1), [W08/D5](#W08-D5)
+
+</details>
+
+**16.** A 46-year-old man returns from 3 weeks of trekking in rural northern Thailand. Ten days later he has fever, headache, a maculopapular rash and lymphadenopathy, then bilateral infiltrates that require intubation. Platelets are 60 × 10⁹/L and ALT 240 U/L. A painless black-crusted lesion is found in his left groin. Malaria tests are negative. After 48 h of meropenem he has not improved. Which addition is most appropriate?
+
+- A. Doxycycline (IV or enteral)
+- B. IV artesunate
+- C. IV aciclovir
+- D. Ceftriaxone instead of meropenem
+- E. Oseltamivir
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Fever, rash, lymphadenopathy, pneumonitis, thrombocytopenia and an eschar after rural travel in Asia suggest scrub typhus (*Orientia tsutsugamushi*). It is an intracellular bacterium that does not respond to β-lactams. Treatment is doxycycline (azithromycin in pregnancy). In the INTREST trial in severe scrub typhus, IV doxycycline plus azithromycin improved a composite outcome compared with either drug alone.
+
+**Why not the others:**
+- B – Malaria tests are negative and an eschar is not a feature of malaria.
+- C – HSV or varicella would not explain the eschar and the picture.
+- D – Another β-lactam will not cover rickettsial infection.
+- E – Influenza does not explain the eschar, rash and lymphadenopathy.
+
+**EDIC trap:** Look for an eschar in the groin, axilla and under the waistband – it is easily missed. Fever plus "no response to β-lactams" in a traveller from Asia means doxycycline.
+
+**Ref:** Varghese GM, et al. INTREST. *N Engl J Med* 2023;388:792–803.
+
+Review: [W37/D4](#W37-D4)
+
+</details>
+
+**17.** A 31-year-old woman with dengue (NS1 antigen positive) is in shock on day 6 of illness. Over 8 h she has received 40 mL/kg of crystalloid. Her haematocrit rose from 40 % to 51 % on admission but has now fallen to 36 %, while she remains shocked: HR 132/min, BP 84/66 mmHg, lactate 4.8 mmol/L. There is no visible bleeding; platelets are 18 × 10⁹/L. What is the most appropriate next step?
+
+- A. A further 20 mL/kg crystalloid bolus, because she is still in shock
+- B. Switch to 6 % hydroxyethyl starch
+- C. Transfuse red cells (or fresh whole blood) for suspected occult haemorrhage
+- D. Platelet transfusion to above 50 × 10⁹/L
+- E. IV methylprednisolone
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** In dengue shock, a rising haematocrit means plasma leakage and calls for more fluid. A haematocrit that falls while the patient stays unstable despite adequate fluids suggests significant (often occult, e.g. gastrointestinal or retroperitoneal) bleeding, and WHO advises blood transfusion.
+
+**Why not the others:**
+- A – More crystalloid without blood will dilute her further and add to fluid overload in the leak phase.
+- B – HES is harmful in critically ill patients and offers no advantage here.
+- D – Prophylactic platelets do not prevent bleeding in dengue (ADEPT) and the problem now is red-cell loss.
+- E – Corticosteroids are not recommended in dengue.
+
+**Ref:** World Health Organization. *Dengue: guidelines for diagnosis, treatment, prevention and control.* Geneva: WHO; 2009; Lye DC, et al. ADEPT. *Lancet* 2017;389:1611–1618.
+
+Review: [W37/D4](#W37-D4)
+
+</details>
+
+**18.** A 26-year-old man returns from Karachi with 9 days of rising fever, headache, abdominal pain, constipation and a relative bradycardia. He becomes hypotensive and is admitted to the ICU. Regarding enteric (typhoid) fever:
+
+- A. Extensively drug-resistant *Salmonella* Typhi from Pakistan is resistant to ceftriaxone, so meropenem (± azithromycin) is the appropriate empirical choice. — T / F
+- B. Intestinal perforation typically occurs in the first week of illness. — T / F
+- C. Fluoroquinolone resistance is widespread in isolates from South Asia. — T / F
+- D. A negative blood culture excludes typhoid fever. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – The extensively drug-resistant (XDR) strain from Pakistan carries an ESBL and resistance to fluoroquinolones; carbapenems and azithromycin remain active.
+- B (False) – Perforation and haemorrhage from ulcerated Peyer's patches in the terminal ileum typically occur in weeks 2–3.
+- C (True) – Ciprofloxacin is no longer reliable for empirical treatment of infections acquired in South Asia.
+- D (False) – Blood culture sensitivity is only about 40–80 % (lower after antibiotics); bone-marrow culture is more sensitive.
+
+**Ref:** Crump JA, et al. *Clin Microbiol Rev* 2015;28:901–937; Klemm EJ, et al. *mBio* 2018;9:e00105-18.
+
+Review: [W37/D4](#W37-D4)
+
+</details>
+
+**19.** A 48-year-old woman with aneurysmal subarachnoid haemorrhage has had an external ventricular drain (EVD) for 9 days. She develops fever of 38.9 °C and her GCS falls. CSF from the drain shows 1,800 white cells/µL (90 % neutrophils), glucose 0.8 mmol/L (plasma 7 mmol/L), protein 2.4 g/L and Gram-negative rods. What is the most appropriate management?
+
+- A. Intraventricular gentamicin alone, keeping the same EVD
+- B. Remove the infected EVD (replace it if drainage is still needed) and start IV meropenem (or cefepime/ceftazidime) plus vancomycin, narrowing when cultures return
+- C. Oral ciprofloxacin
+- D. Observe – the CSF changes are explained by blood in the ventricles
+- E. Ceftriaxone alone
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** This is healthcare-associated ventriculitis. Empirical therapy must cover staphylococci (vancomycin) and Gram-negatives including *Pseudomonas* (meropenem, cefepime or ceftazidime), and the infected device should be removed. Intraventricular antibiotics are added only when the response to systemic therapy is poor or when a drug penetrates the CSF badly.
+
+**Why not the others:**
+- A – Intraventricular therapy is an adjunct, not a substitute for systemic treatment and device removal.
+- C – Oral ciprofloxacin is not adequate for a ventriculitis in a critically ill patient.
+- D – Blood raises CSF cells and protein, but very low glucose, high neutrophil count, clinical deterioration and a positive Gram stain mean infection.
+- E – Ceftriaxone does not cover *Pseudomonas* or methicillin-resistant staphylococci.
+
+**Ref:** Tunkel AR, et al. IDSA guidelines for healthcare-associated ventriculitis and meningitis. *Clin Infect Dis* 2017;64:e34–e65.
+
+Review: [W03/D2](#W03-D2)
+
+</details>
+
+**20.** A 64-year-old 80-kg man has septic shock from suspected *Pseudomonas* ventilator-associated pneumonia in an ICU with high resistance rates. He is to receive a β-lactam plus amikacin. Creatinine is 190 µmol/L (AKI stage 2) and he is on noradrenaline. What is the most appropriate first amikacin dose?
+
+- A. 7.5 mg/kg every 12 hours
+- B. 15 mg/kg, halved because of AKI
+- C. 5 mg/kg once, then wait for a level
+- D. 25–30 mg/kg as a single dose, with the next dose timed by therapeutic drug monitoring because of AKI
+- E. No bolus; start a continuous infusion
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Aminoglycosides are concentration-dependent (target peak/MIC ≥ 8–10). In septic shock the volume of distribution is increased, so a high first dose (amikacin 25–30 mg/kg, gentamicin 5–7 mg/kg) is needed whatever the renal function. AKI affects clearance, so it changes the **interval** (guided by levels), not the first dose.
+
+**Why not the others:**
+- A, B, C – These doses are too low for the high volume of distribution in shock and will miss the PK/PD target.
+- E – Continuous infusion abolishes the high peak that aminoglycosides need and raises trough levels (more toxicity).
+
+**EDIC trap:** "Renal failure → reduce the dose" applies to maintenance, never to the loading dose.
+
+**Ref:** Abdul-Aziz MH, et al. *Intensive Care Med* 2020;46:1127–1153; Roberts JA, et al. *Lancet Infect Dis* 2014;14:498–509.
+
+Review: [W02/D1](#W02-D1), [W28/D1](#W28-D1)
+
+</details>
+
+**21.** A 61-year-old man on 30 mg/day of prednisolone and mycophenolate for vasculitis has 5 days of increasing breathlessness and dry cough. SpO₂ is 86 % on air and CT shows bilateral ground-glass opacities with subpleural sparing. Regarding suspected *Pneumocystis jirovecii* pneumonia (PJP) without HIV:
+
+- A. Serum β-D-glucan has high sensitivity, so a normal value makes PJP unlikely. — T / F
+- B. First-line treatment is high-dose trimethoprim-sulfamethoxazole (15–20 mg/kg/day of the trimethoprim component). — T / F
+- C. Adjunctive corticosteroids are routinely recommended in non-HIV PJP, as they are in HIV-associated PJP. — T / F
+- D. *Pneumocystis* is routinely grown in culture from bronchoalveolar lavage fluid. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – β-D-glucan is sensitive (about 90 %) but not specific (also raised in other fungal infections, haemodialysis membranes, albumin and IVIG).
+- B (True) – Usually for 21 days, with dose adjustment in renal failure; alternatives include primaquine plus clindamycin and IV pentamidine.
+- C (False) – Steroids reduce mortality in HIV-associated PJP with PaO₂ < 70 mmHg; in non-HIV patients the evidence is weak and conflicting, so they are not routine. (Patients already on steroids usually continue at least their maintenance dose.)
+- D (False) – *Pneumocystis* cannot be cultured routinely; diagnosis uses PCR or immunofluorescence on BAL or induced sputum.
+
+**Ref:** Maschmeyer G, et al. ECIL-5 guidelines on PJP in non-HIV patients. *J Antimicrob Chemother* 2016;71:2405–2413; Azoulay É, et al. *Intensive Care Med* 2020;46:298–314.
+
+Review: [W03/D4](#W03-D4), [W25/D5](#W25-D5)
+
+</details>
+
+**22.** A 38-year-old man was treated in the ICU for severe falciparum malaria (initial parasitaemia 14 %) with IV artesunate, followed by a full oral artemisinin-based combination therapy, and was discharged home on day 7. On day 16 he returns with fatigue and dark urine. Hb has fallen from 11.2 to 7.4 g/dL; LDH is 1,450 U/L, haptoglobin is undetectable, reticulocytes are raised and the direct antiglobulin test is weakly positive. Blood films show no parasites. What is the most likely diagnosis and management?
+
+- A. Recrudescent malaria – restart IV artesunate
+- B. Haemolysis caused by quinine – switch drug
+- C. Haemolytic uraemic syndrome – start plasma exchange
+- D. Warm autoimmune haemolytic anaemia – high-dose steroids and rituximab
+- E. Post-artesunate delayed haemolysis – supportive care, transfusion if needed and weekly Hb and LDH; no further antimalarial treatment
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Post-artesunate delayed haemolysis (PADH) occurs 1–4 weeks after treatment, mostly in patients with high parasitaemia. Artesunate "pits" parasites out of infected red cells, which are returned to the circulation and destroyed days later. It is self-limiting; some patients need transfusion. A weakly positive direct antiglobulin test is described in PADH. Hb and LDH should be checked weekly for 4 weeks after treatment.
+
+**Why not the others:**
+- A – No parasites are seen, so this is not recrudescence.
+- B – He did not receive quinine.
+- C – No thrombocytopenia or AKI is described, and the timing fits PADH.
+- D – Immunosuppression is not indicated for typical PADH.
+
+**Ref:** World Health Organization. *WHO guidelines for malaria.* Geneva: WHO; 2023; Jauréguiberry S, et al. *Blood* 2014;124:167–175.
+
+Review: [W37/D1](#W37-D1)
+
+</details>
+
+**23.** A 44-year-old man who had a splenectomy after trauma 8 years ago presents with fever, hypotension and a petechial rash 12 hours after flu-like symptoms. Regarding overwhelming post-splenectomy infection (OPSI):
+
+- A. *Streptococcus pneumoniae* is the most frequent cause. — T / F
+- B. Vaccination against pneumococcus, meningococcus and *Haemophilus influenzae* type b is recommended for asplenic patients. — T / F
+- C. The risk of OPSI disappears 2 years after splenectomy. — T / F
+- D. Empirical antibiotics (e.g. ceftriaxone, with vancomycin where pneumococcal resistance is common) should be given immediately, without waiting for investigations. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – Encapsulated organisms dominate, with pneumococcus causing about half of cases.
+- B (True) – Plus yearly influenza vaccine, patient education, an alert card and standby or prophylactic antibiotics.
+- C (False) – The risk is highest in the first 2 years but is lifelong.
+- D (True) – OPSI progresses within hours to purpura fulminans, DIC and multiple organ failure; mortality is up to 50 %.
+
+**Ref:** Rubin LG, Schaffner W. *N Engl J Med* 2014;371:349–356.
+
+Review: [W03/D4](#W03-D4)
+
+</details>
+
+**24.** A 29-year-old man is admitted with leptospirosis after flood-water exposure (jaundice, AKI, thrombocytopenia). Regarding his treatment and complications:
+
+- A. A Jarisch–Herxheimer reaction (fever, rigors, hypotension) can occur a few hours after the first dose of penicillin. — T / F
+- B. IV doxycycline is clearly superior to IV penicillin or ceftriaxone in severe disease. — T / F
+- C. The AKI is typically oliguric with hyperkalaemia. — T / F
+- D. Severe pulmonary haemorrhage syndrome can need lung-protective ventilation and, in selected patients, VV-ECMO. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – T.**
+
+- A (True) – Lysis of spirochaetes releases inflammatory mediators; the reaction is managed supportively and antibiotics are continued.
+- B (False) – IV penicillin G or ceftriaxone are standard for severe disease; doxycycline is mainly used for mild disease. No agent has been shown to be clearly superior.
+- C (False) – The typical AKI of leptospirosis is **non-oliguric with hypokalaemia** (proximal tubular dysfunction), although oliguric AKI occurs in severe cases.
+- D (True) – Pulmonary haemorrhage is the main cause of death; mortality is above 50 %.
+
+**Ref:** Haake DA, Levett PN. *Curr Top Microbiol Immunol* 2015;387:65–97; Brett-Major DM, Coldren R. *Cochrane Database Syst Rev* 2012;(2):CD008264.
+
+Review: [W37/D4](#W37-D4)
+
+</details>
+
+**25.** A 57-year-old woman ventilated for 12 days after a liver resection has been on meropenem for 6 days for presumed VAP. New fever and hypotension develop; blood cultures from the CVC and a peripheral vein grow *Stenotrophomonas maltophilia*. Which management is most appropriate?
+
+- A. Remove the CVC and switch to trimethoprim-sulfamethoxazole-based therapy (high dose, often in combination, e.g. with minocycline, levofloxacin or cefiderocol)
+- B. Continue meropenem and increase the dose to 2 g every 8 h
+- C. Add vancomycin
+- D. Switch to ceftriaxone
+- E. Add caspofungin
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** *S. maltophilia* is intrinsically resistant to carbapenems (L1 metallo-β-lactamase) and is selected by carbapenem therapy. Treatment is based on trimethoprim-sulfamethoxazole; IDSA guidance suggests combination therapy (with minocycline, levofloxacin, cefiderocol, or ceftazidime-avibactam plus aztreonam) for moderate–severe infection. An infected CVC should be removed.
+
+**Why not the others:**
+- B – Higher doses do not overcome intrinsic resistance.
+- C – Vancomycin has no Gram-negative activity.
+- D – *S. maltophilia* is resistant to ceftriaxone.
+- E – This is a bacterial bloodstream infection; an empirical antifungal adds nothing.
+
+**Ref:** Tamma PD, et al. IDSA guidance on the treatment of antimicrobial-resistant Gram-negative infections. *Clin Infect Dis* 2024 (online July 2024; ciae403).
+
+Review: [W02/D3](#W02-D3), [W25/D5](#W25-D5)
+
+</details>
+
+**26.** An ICU admits four patients on the same night: one with suspected cavitating pulmonary tuberculosis, one with *Clostridioides difficile* diarrhoea, one with seasonal influenza A pneumonia on HFNO, and one colonised with MRSA. Regarding the precautions they need:
+
+- A. The patient with suspected tuberculosis needs airborne precautions (FFP2/FFP3 respirator and, ideally, a negative-pressure single room). — T / F
+- B. Alcohol hand rub is adequate hand hygiene after caring for the patient with *C. difficile*. — T / F
+- C. The patient with influenza must be in a negative-pressure room for the whole admission. — T / F
+- D. Staff caring for the MRSA-colonised patient need FFP3 respirators for all contact. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – Tuberculosis, measles and varicella spread by small aerosols over distance; airborne precautions continue until infectiousness is excluded (e.g. negative sputum tests or adequate treatment).
+- B (False) – Alcohol does not kill *C. difficile* spores; soap-and-water hand washing, gloves and gowns, and sporicidal (chlorine) cleaning are needed.
+- C (False) – Influenza is spread mainly by droplets and contact; respirators are used for aerosol-generating procedures (intubation, bronchoscopy, and many units also for HFNO). A negative-pressure room is preferred when available but is not mandatory for every patient.
+- D (False) – MRSA needs contact precautions (gown, gloves, hand hygiene), not respirators.
+
+**Ref:** Siegel JD, et al. CDC/HICPAC guideline for isolation precautions, 2007; McDonald LC, et al. *Clin Infect Dis* 2018;66:e1–e48.
+
+Review: [W03/D5](#W03-D5), [W37/D1](#W37-D1)
+
+</details>
+
+**27.** A 35-year-old nurse returns from an Ebola outbreak in the Democratic Republic of the Congo and is confirmed to have Zaire ebolavirus disease. Regarding Ebola disease and its treatment:
+
+- A. In the PALM trial, mortality was lower with the monoclonal antibodies mAb114 (ansuvimab) and REGN-EB3 than with ZMapp or remdesivir. — T / F
+- B. Large gastrointestinal fluid losses with hypokalaemia and AKI are typical, and ICU-level supportive care lowers mortality. — T / F
+- C. The monoclonal antibodies are effective against Zaire ebolavirus but not against Sudan virus or Marburg virus. — T / F
+- D. The rVSV-ZEBOV vaccine is used for ring vaccination of contacts and for health-care workers. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – 28-day mortality was 35.1 % (mAb114) and 33.5 % (REGN-EB3) vs 49.7 % (ZMapp) and 53.1 % (remdesivir); patients with low viral loads did best.
+- B (True) – Losses of 5–10 L/day are possible; aggressive fluid and electrolyte replacement, RRT and ventilation reduce mortality.
+- C (True) – Both antibodies target the Zaire ebolavirus glycoprotein.
+- D (True) – rVSV-ZEBOV (Ervebo) protects against Zaire ebolavirus.
+
+**Ref:** Mulangu S, et al. PALM. *N Engl J Med* 2019;381:2293–2303; World Health Organization. *Therapeutics for Ebola virus disease.* WHO guideline 2022.
+
+Review: [W37/D4](#W37-D4)
+
+</details>
+
+**28.** A 67-year-old man with community-acquired pneumonia is assessed for ICU admission using the IDSA/ATS severity criteria. All of the following are MINOR criteria for severe community-acquired pneumonia EXCEPT:
+
+- A. Respiratory rate ≥ 30/min
+- B. PaO₂/FiO₂ ≤ 250 mmHg
+- C. Septic shock needing vasopressors
+- D. Blood urea nitrogen ≥ 20 mg/dL (urea ≥ 7 mmol/L)
+- E. Platelets < 100 × 10⁹/L
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Septic shock needing vasopressors is one of the two **major** criteria (with invasive mechanical ventilation). One major criterion, or at least three minor criteria, defines severe CAP.
+
+**Why not the others:** A, B, D and E are minor criteria. The full list is RR ≥ 30/min, PaO₂/FiO₂ ≤ 250, multilobar infiltrates, confusion, BUN ≥ 20 mg/dL, leucopenia (WBC < 4 × 10⁹/L), thrombocytopenia (< 100 × 10⁹/L), hypothermia (< 36 °C) and hypotension needing aggressive fluid resuscitation.
+
+**Ref:** Mandell LA, et al. *Clin Infect Dis* 2007;44 Suppl 2:S27–S72; Metlay JP, et al. *Am J Respir Crit Care Med* 2019;200:e45–e67.
+
+Review: [W12/D2](#W12-D2)
+
+</details>
+
+**29.** A 58-year-old woman with a BMI of 52 kg/m² is admitted drowsy (GCS 12) after 3 days of increasing somnolence. On 4 L/min oxygen: pH 7.26, PaCO₂ 10.1 kPa, HCO₃⁻ 34 mmol/L, PaO₂ 9.8 kPa. CT shows no lung disease; echo shows mild RV dilatation. What is the most appropriate initial respiratory support?
+
+- A. HFNO at 60 L/min with FiO₂ titrated to SpO₂ 98 %
+- B. Venturi mask with FiO₂ 0.6
+- C. Immediate intubation, because she is drowsy
+- D. Non-invasive ventilation with an expiratory pressure high enough to keep the upper airway open (often ≥ 8–10 cmH₂O) and inspiratory pressure titrated to ventilation, aiming for SpO₂ 88–92 %
+- E. CPAP 5 cmH₂O alone
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** This is acute-on-chronic hypercapnic failure from obesity hypoventilation syndrome (high bicarbonate = chronic component). NIV is first-line. Obese patients usually need a higher expiratory pressure (EPAP) to abolish upper-airway obstruction and atelectasis and a generous pressure-support gradient to raise tidal volume. The oxygen target is 88–92 %. Mild hypercapnic drowsiness is not a contraindication if the patient is monitored closely in the ICU.
+
+**Why not the others:**
+- A – High oxygen targets worsen hypercapnia (less hypoxic drive, more V/Q mismatch, Haldane effect); HFNO is not first-line for acidotic hypercapnia.
+- B – A high FiO₂ without ventilatory support worsens hypercapnia.
+- C – Intubation is for NIV failure, coma, inability to protect the airway or haemodynamic instability; obesity also makes intubation riskier.
+- E – Low CPAP alone does not correct hypoventilation.
+
+**Ref:** Davidson AC, et al. BTS/ICS guideline for ventilatory management of acute hypercapnic respiratory failure. *Thorax* 2016;71 Suppl 2:ii1–ii35; Mokhlesi B, et al. *Am J Respir Crit Care Med* 2019;200:e6–e24.
+
+Review: [W11/D2](#W11-D2), [W12/D1](#W12-D1)
+
+</details>
+
+**30.** Regarding oxygen targets in specific conditions:
+
+- A. In COPD and other patients at risk of hypercapnia, the usual target is SpO₂ 88–92 %. — T / F
+- B. In carbon monoxide poisoning, 100 % oxygen should be given whatever the SpO₂. — T / F
+- C. In paraquat poisoning, high inspired oxygen should be avoided unless the patient is severely hypoxaemic. — T / F
+- D. After return of spontaneous circulation, ERC–ESICM 2025 recommends SpO₂ 100 % for the first 24 h. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Controlled oxygen reduces the risk of hypercapnic acidosis (BTS 2017, GOLD).
+- B (True) – Pulse oximetry overestimates oxygen saturation in CO poisoning; 100 % oxygen shortens the half-life of carboxyhaemoglobin (from about 5 h to about 1 h).
+- C (True) – Paraquat generates free radicals, and oxygen increases lung toxicity; low FiO₂ is used unless hypoxaemia is life-threatening.
+- D (False) – Post-ROSC targets are SpO₂ 94–98 % (PaO₂ about 10–13 kPa); both hypoxaemia and hyperoxaemia are avoided.
+
+**Ref:** O'Driscoll BR, et al. BTS guideline for oxygen use. *Thorax* 2017;72 Suppl 1:ii1–ii90; Nolan JP, et al. ERC–ESICM 2025 post-resuscitation care. *Resuscitation* 2025;215 Suppl 1:110809.
+
+Review: [W11/D2](#W11-D2), [W24/D4](#W24-D4), [W09/D2](#W09-D2)
+
+</details>
+
+**31.** A 45-year-old with severe ARDS is on high-frequency oscillatory ventilation (HFOV) as rescue therapy in a centre that still uses it: mean airway pressure 30 cmH₂O, frequency 6 Hz, amplitude 80 cmH₂O, FiO₂ 0.6. Oxygenation is acceptable, but PaCO₂ rises to 9.5 kPa with pH 7.18. Which change will most effectively increase CO₂ clearance?
+
+- A. Decrease the frequency (e.g. from 6 to 4 Hz)
+- B. Increase the mean airway pressure
+- C. Increase the frequency to 8 Hz
+- D. Increase FiO₂
+- E. Reduce the bias flow
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** In HFOV, CO₂ clearance is proportional to frequency × tidal volume². A lower frequency gives the piston more time per cycle, so each tidal volume is larger and CO₂ clearance rises (as it does with a higher amplitude or a deliberate cuff leak). Oxygenation depends on mean airway pressure and FiO₂.
+
+**Why not the others:**
+- B, D – These are oxygenation controls.
+- C – A higher frequency gives smaller tidal volumes and **less** CO₂ removal.
+- E – Lower bias flow tends to impair washout of CO₂ from the circuit.
+
+**EDIC trap:** In HFOV, frequency works the "wrong way round" compared with conventional ventilation. Remember also the trials: OSCILLATE (higher mortality, 47 vs 35 %) and OSCAR (no difference).
+
+**Ref:** Ferguson ND, et al. OSCILLATE. *N Engl J Med* 2013;368:795–805; Young D, et al. OSCAR. *N Engl J Med* 2013;368:806–813.
+
+Review: [W37/D2](#W37-D2), [W10/D5](#W10-D5)
+
+</details>
+
+**32.** A 63-year-old woman is 9 days after a percutaneous tracheostomy. She has a single 20-mL episode of bright red blood from the tracheostomy that stops on its own. The tracheostomy tube visibly pulsates in time with her heartbeat. Hb is stable. What is the most appropriate management?
+
+- A. Observe; small bleeds from granulation tissue are common
+- B. Change to a longer tube at the bedside now
+- C. Start tranexamic acid and review in 24 h
+- D. Apply topical adrenaline-soaked gauze around the stoma
+- E. Treat as a possible sentinel bleed from a tracheo-innominate artery fistula: urgent CT angiography and examination in theatre with a thoracic/vascular surgeon available; if massive bleeding occurs, overinflate the cuff and compress the artery through the stoma against the sternum
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** A tracheo-innominate fistula usually appears 1–3 weeks after tracheostomy, often heralded by a small "sentinel" bleed; a pulsating tube suggests the tube lies close to the artery (low placement). Massive haemorrhage is usually fatal without surgery. Temporising measures: cuff hyperinflation, digital compression of the artery against the sternum (Utley manoeuvre), and oral intubation with the cuff placed below the fistula.
+
+**Why not the others:**
+- A – Ignoring a sentinel bleed risks fatal haemorrhage.
+- B – Changing the tube at the bedside can dislodge clot and start massive bleeding.
+- C, D – They do not treat an arterial fistula.
+
+**Ref:** McGrath BA, et al. National Tracheostomy Safety Project guidelines. *Anaesthesia* 2012;67:1025–1041; Grant CA, et al. *Br J Anaesth* 2006;96:127–131.
+
+Review: [W12/D4](#W12-D4)
+
+</details>
+
+**33.** A 38-year-old man is rescued from a house fire after 20 minutes in a smoke-filled room. He has facial burns, singed nasal hair, carbonaceous sputum and a hoarse voice. Regarding inhalation injury:
+
+- A. Fibreoptic bronchoscopy is the standard way to confirm and grade inhalation injury of the airways. — T / F
+- B. Nebulised heparin is strongly recommended for all patients with inhalation injury. — T / F
+- C. Hydroxocobalamin should be considered if a fire victim has persistent shock and a lactate above about 8–10 mmol/L despite resuscitation. — T / F
+- D. A normal initial chest radiograph excludes significant inhalation injury. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Bronchoscopy shows soot, mucosal oedema, erythema and necrosis (e.g. Abbreviated Injury Score grades) and allows therapeutic clearance of casts. Separately, airway threat (stridor, progressive hoarseness, deep facial burns) is an indication for early intubation before oedema peaks.
+- B (False) – Nebulised heparin/N-acetylcysteine has only low-quality, mainly observational support; it is not strongly recommended.
+- C (True) – Hydrogen cyanide from burning plastics and wool blocks cytochrome oxidase; a high lactate in a smoke-exposed patient suggests cyanide toxicity, and hydroxocobalamin (5 g IV) is the antidote of choice. Carbon monoxide is treated with 100 % oxygen (pulse oximetry overestimates SaO₂).
+- D (False) – The chest radiograph is often normal early. Bronchoscopy shows the airway injury (soot, oedema, mucosal necrosis).
+
+**Ref:** Walker PF, et al. *Crit Care* 2015;19:351; ISBI Practice Guidelines Committee. *Burns* 2016;42:953–1021.
+
+Review: [W23/D4](#W23-D4)
+
+</details>
+
+**34.** A 66-year-old man has been ventilated for 12 days for septic shock. He has failed three spontaneous breathing trials with rapid shallow breathing within 10 minutes, despite normal cardiac function, a negative fluid balance, a good cough and a Medical Research Council (MRC) sum score of 44. Right hemidiaphragm ultrasound during the trial shows a thickening fraction of 12 % and an excursion of 6 mm. How should this be interpreted?
+
+- A. A normal diaphragm; failure is due to anxiety
+- B. Diaphragm dysfunction is likely and is contributing to weaning failure (thickening fraction < about 30 % and excursion < about 10 mm predict failure)
+- C. Phrenic nerve transection that needs surgical plication
+- D. The results are invalid because they were measured during a breathing trial
+- E. The findings prove weaning-induced pulmonary oedema
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Ventilator-induced and critical-illness diaphragm dysfunction is common (more common than limb weakness) and is a major cause of weaning failure. A low thickening fraction or excursion during spontaneous breathing supports this. Management: keep the diaphragm active with assisted modes, avoid over-assistance and over-sedation, treat weakness, consider tracheostomy for prolonged weaning.
+
+**Why not the others:**
+- A – The values are clearly abnormal.
+- C – Bilateral weakness after critical illness is the usual mechanism; nerve transection needs a history (e.g. cardiac or neck surgery) and electrophysiology.
+- D – Diaphragm ultrasound is meant to be performed during spontaneous breathing (SBT or pressure support).
+- E – Weaning-induced pulmonary oedema is diagnosed with echo (rising E/e′), BNP or EVLW changes, not with diaphragm ultrasound.
+
+**Ref:** DiNino E, et al. *Thorax* 2014;69:423–427; Dres M, et al. *Am J Respir Crit Care Med* 2017;195:57–66.
+
+Review: [W11/D4](#W11-D4), [W17/D2](#W17-D2)
+
+</details>
+
+**35.** A 55-year-old with pneumonia is on HFNO at 60 L/min, FiO₂ 0.5, with his mouth closed. Which statement best describes the physiological effects of HFNO?
+
+- A. It generates PEEP of about 10–12 cmH₂O whether or not the mouth is open
+- B. It generates a small flow-dependent positive pressure (about 1 cmH₂O per 10 L/min with the mouth closed) and washes out nasopharyngeal dead space, reducing the minute ventilation needed for the same PaCO₂
+- C. The delivered FiO₂ falls far below the set FiO₂ whenever the patient's peak inspiratory flow is lower than the set flow
+- D. It increases the work of breathing by adding expiratory resistance
+- E. It reliably prevents patient self-inflicted lung injury
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** HFNO delivers heated, humidified gas at a flow that usually exceeds the patient's inspiratory flow, so FiO₂ is close to the set value. It produces a modest, flow-dependent pressure (≈ 3–5 cmH₂O at 50–60 L/min with the mouth closed, much less with the mouth open), washes out anatomical dead space and lowers the work of breathing.
+
+**Why not the others:**
+- A – The pressure is small and falls sharply with mouth opening.
+- C – The opposite: FiO₂ falls only when the patient's inspiratory flow **exceeds** the set flow (entrainment of room air).
+- D – HFNO reduces the work of breathing.
+- E – Strong inspiratory efforts can still generate large transpulmonary pressure swings; do not delay intubation when HFNO is failing (ROX index).
+
+**Ref:** Parke RL, McGuinness SP. *Respir Care* 2013;58:1621–1624; Mauri T, et al. *Am J Respir Crit Care Med* 2017;195:1207–1215.
+
+Review: [W11/D3](#W11-D3)
+
+</details>
+
+**36.** Regarding pneumothorax in hospital and in the ICU:
+
+- A. A primary spontaneous pneumothorax with few symptoms can be managed conservatively, whatever its size, if the patient is clinically stable. — T / F
+- B. A pneumothorax in a patient on positive-pressure ventilation should be drained. — T / F
+- C. Re-expansion pulmonary oedema is more likely after rapid re-expansion of a lung that has been collapsed for several days. — T / F
+- D. Needle aspiration is absolutely contraindicated in secondary spontaneous pneumothorax. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – BTS 2023 and the PSP trial (Brown, *NEJM* 2020) support conservative management in selected stable patients with primary pneumothorax.
+- B (True) – Positive pressure can enlarge a pneumothorax and convert it to tension.
+- C (True) – Risk factors include long duration of collapse, a large pneumothorax and rapid drainage or high suction.
+- D (False) – Needle aspiration or a small-bore drain can be used in secondary pneumothorax, although drainage and admission are usual; it is not an absolute contraindication.
+
+**Ref:** Roberts ME, et al. BTS guideline for pleural disease. *Thorax* 2023;78 Suppl 3:s1–s42; Brown SGA, et al. *N Engl J Med* 2020;382:405–415.
+
+Review: [W12/D5](#W12-D5), [W29/D2](#W29-D2)
+
+</details>
+
+**37.** A 40-year-old woman is on femoro-jugular VV-ECMO for influenza ARDS (blood flow 4.5 L/min, sweep gas 6 L/min, oxygenator FiO₂ 1.0). Her SpO₂ falls to 80 %. The pre-oxygenator saturation has risen from 70 % to 88 %, the post-oxygenator PO₂ is 60 kPa, Hb is 10 g/dL and cardiac output is unchanged. A radiograph shows the drainage and return cannula tips about 3 cm apart. What is the most likely cause and the best action?
+
+- A. Oxygenator failure – change the oxygenator
+- B. Increase the sweep gas to 10 L/min
+- C. Recirculation – reposition the cannulae further apart (increasing pump flow alone may worsen it)
+- D. High native cardiac output – start a β-blocker
+- E. Transfuse to Hb 14 g/dL
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** A high pre-oxygenator saturation with a normal post-oxygenator PO₂ means that oxygenated return blood is being drawn straight back into the drainage cannula (recirculation), so less oxygenated blood reaches the patient. Cannulae close together are the classic cause; the fix is to reposition them under echo or fluoroscopy, or to change the configuration.
+
+**Why not the others:**
+- A – A post-oxygenator PO₂ of 60 kPa shows that the oxygenator works.
+- B – Sweep gas mainly controls CO₂ removal; the oxygenator is already fully saturating the blood.
+- D – Cardiac output is unchanged; β-blockade is a rescue option only when a hyperdynamic circulation outstrips ECMO flow.
+- E – A small Hb increase may help oxygen content, but Hb 14 is not a target and does not address recirculation.
+
+**Ref:** Brodie D, Bacchetta M. *N Engl J Med* 2011;365:1905–1914; Combes A, et al. EOLIA. *N Engl J Med* 2018;378:1965–1975.
+
+Review: [W11/D1](#W11-D1)
+
+</details>
+
+**38.** A 52-year-old man with ARDS (PaO₂/FiO₂ 95 mmHg on PEEP 12 cmH₂O, FiO₂ 0.8) after 12 h of optimised ventilation is to be turned prone. Regarding prone positioning:
+
+- A. Sessions should last at least 16 hours per day. — T / F
+- B. It improves oxygenation mainly by making ventilation more homogeneous and recruiting dorsal lung regions, and it can unload the right ventricle. — T / F
+- C. It is contraindicated during VV-ECMO. — T / F
+- D. Pressure injuries of the face and anterior body surfaces are more frequent in prone patients. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – T.**
+
+- A (True) – PROSEVA used sessions of at least 16 h (mean about 17 h) and reduced 28-day mortality from 32.8 % to 16.0 %; ESICM 2023 makes a strong recommendation.
+- B (True) – Prone position makes the stress and strain distribution more even and can relieve acute cor pulmonale.
+- C (False) – Prone positioning is feasible and widely used during VV-ECMO (PRONECMO was neutral on its primary outcome but showed it can be done safely).
+- D (True) – Pressure sores, facial oedema and tube displacement are the main complications.
+
+**Ref:** Guérin C, et al. PROSEVA. *N Engl J Med* 2013;368:2159–2168; Grasselli G, et al. ESICM ARDS guidelines. *Intensive Care Med* 2023;49:727–759; Schmidt M, et al. PRONECMO. *JAMA* 2023;330:2343–2353.
+
+Review: [W10/D4](#W10-D4), [W39/D2](#W39-D2)
+
+</details>
+
+**39.** A 47-year-old woman is on day 7 after coiling of a ruptured anterior communicating artery aneurysm (modified Fisher grade 3). She becomes newly drowsy. Transcranial Doppler shows a right middle cerebral artery (MCA) mean velocity of 185 cm/s and a mean velocity of 37 cm/s in the ipsilateral extracranial internal carotid artery. How should this be interpreted?
+
+- A. Hyperaemia (Lindegaard ratio < 3), not vasospasm
+- B. Mild vasospasm with a Lindegaard ratio of 2
+- C. Transcranial Doppler cannot be interpreted after coiling
+- D. Lindegaard ratio 5: vasospasm is likely; with a new deficit she should be managed as delayed cerebral ischaemia (exclude other causes, cautious induced hypertension, consider angiography and endovascular treatment)
+- E. Lindegaard ratio 9: severe vasospasm needing decompressive craniectomy
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Lindegaard ratio = MCA velocity / extracranial ICA velocity = 185 / 37 = 5. A ratio > 3 suggests vasospasm (> 6 severe), whereas a high MCA velocity with a ratio < 3 suggests hyperaemia. A new deficit between days 3 and 14 is treated as delayed cerebral ischaemia once rebleeding, hydrocephalus, seizures, hyponatraemia and infection are excluded.
+
+**Why not the others:**
+- A, B, E – These are calculation errors.
+- C – Transcranial Doppler is routinely used after coiling or clipping.
+
+**EDIC trap:** The aim in DCI is euvolaemia and a cautious trial of induced hypertension, not prophylactic triple-H therapy. Nimodipine improves outcome but does not reduce angiographic vasospasm.
+
+**Ref:** Hoh BL, et al. AHA/ASA aSAH guideline. *Stroke* 2023;54:e314–e370.
+
+Review: [W15/D2](#W15-D2), [W16/D5](#W16-D5)
+
+</details>
+
+**40.** A 28-year-old with severe traumatic brain injury (GCS 6, acute subdural haematoma evacuated, multiple contusions) is admitted to the ICU. The resident asks about antiseizure prophylaxis. Which statement is most accurate?
+
+- A. Prophylaxis (phenytoin; levetiracetam is widely used as an alternative) is suggested for the first 7 days to reduce early post-traumatic seizures, but it does not prevent late seizures
+- B. Prophylaxis should continue for 6 months to prevent post-traumatic epilepsy
+- C. Prophylaxis reduces mortality after severe TBI
+- D. Prophylaxis is contraindicated because it delays awakening
+- E. Antiseizure drugs should be started only after a first clinical seizure
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** The Brain Trauma Foundation (4th edition) recommends phenytoin to reduce early post-traumatic seizures (< 7 days) when the overall benefit is thought to outweigh the risks (level IIA). Levetiracetam has similar efficacy in observational data and fewer interactions. Prophylaxis does not prevent late seizures (Temkin 1990).
+
+**Why not the others:**
+- B – Long-term prophylaxis does not prevent epilepsy.
+- C – No mortality benefit has been shown.
+- D – Prophylaxis is not contraindicated; sedation is a manageable side effect.
+- E – Early seizures raise ICP and metabolic demand, which is why short-term prophylaxis is suggested in severe TBI.
+
+**Ref:** Carney N, et al. BTF guidelines, 4th edition. *Neurosurgery* 2017;80:6–15; Temkin NR, et al. *N Engl J Med* 1990;323:497–502.
+
+Review: [W15/D1](#W15-D1)
+
+</details>
+
+**41.** A 24-year-old man is having fixation of a tibial fracture under sevoflurane after a rapid sequence induction with suxamethonium. Forty minutes later he develops tachycardia, generalised rigidity and an end-tidal CO₂ that keeps rising although minute ventilation has been doubled; his temperature is 38.9 °C and rising. Regarding malignant hyperthermia:
+
+- A. An unexplained rise in end-tidal CO₂ despite increased ventilation is often the earliest sign, and hyperthermia can be late. — T / F
+- B. Dantrolene 2.5 mg/kg IV should be given, with repeated boluses until the signs resolve. — T / F
+- C. Propofol should be stopped because it is a recognised trigger. — T / F
+- D. Hyperkalaemic arrhythmias should be treated with IV verapamil or diltiazem. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Hypermetabolism produces CO₂ before core temperature rises; masseter spasm after suxamethonium is another early warning.
+- B (True) – Dantrolene blocks calcium release through the ryanodine receptor (RYR1); further 1 mg/kg boluses are given until the signs resolve. Also stop the volatile agent, hyperventilate with 100 % oxygen, use charcoal filters and cool actively.
+- C (False) – Volatile anaesthetics and suxamethonium are the triggers; propofol-based TIVA is the safe alternative.
+- D (False) – Calcium-channel blockers given with dantrolene can cause severe hyperkalaemia and cardiovascular collapse; hyperkalaemia is treated with calcium, insulin–glucose and, if needed, dialysis.
+
+**Ref:** Glahn KPE, et al. European Malignant Hyperthermia Group guideline. *Br J Anaesth* 2020;125:133–140.
+
+Review: [W30/D2](#W30-D2), [W28/D3](#W28-D3)
+
+</details>
+
+**42.** A 24-year-old woman has 2 weeks of anxiety, insomnia and psychotic behaviour, followed by seizures, reduced consciousness, orofacial dyskinesias, fluctuating BP and heart rate, and central hypoventilation that requires intubation. CSF shows 28 lymphocytes/µL with normal glucose; HSV PCR is negative twice; MRI is normal; EEG shows "extreme delta brush". In addition to sending NMDA-receptor antibodies and starting first-line immunotherapy (corticosteroids plus IVIG or plasma exchange), which investigation is most important?
+
+- A. Repeat MRI with gadolinium in 6 weeks
+- B. Pelvic imaging (MRI or ultrasound) for an ovarian teratoma, which should be removed if found
+- C. Muscle biopsy
+- D. Genetic testing for prion disease
+- E. Brain biopsy
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** This is anti-NMDA-receptor encephalitis (psychiatric onset, seizures, dyskinesias, autonomic instability, hypoventilation, lymphocytic CSF, extreme delta brush). In young women an ovarian teratoma is a common trigger, and removing it together with immunotherapy improves outcome. Second-line therapy (rituximab, cyclophosphamide) is used if there is no response.
+
+**Why not the others:**
+- A – MRI is normal in most patients and repeating it does not change treatment.
+- C, D, E – These do not fit the picture and delay the tumour search.
+
+**EDIC trap:** Autoimmune encephalitis is a classic cause of new-onset refractory status epilepticus (NORSE) and can follow HSV encephalitis.
+
+**Ref:** Titulaer MJ, et al. *Lancet Neurol* 2013;12:157–165; Graus F, et al. *Lancet Neurol* 2016;15:391–404.
+
+Review: [W15/D5](#W15-D5), [W03/D2](#W03-D2)
+
+</details>
+
+**43.** A 34-year-old man with a complete C6 spinal cord injury from 4 months ago is in the ICU being weaned after pneumonia. He suddenly complains of a pounding headache, with flushing and sweating above the level of the lesion. BP is 214/118 mmHg (his baseline is 95/60) and HR 48/min. What is the most appropriate first action?
+
+- A. IV labetalol bolus
+- B. Lie him flat and give an IV fluid bolus
+- C. IV atropine for the bradycardia
+- D. CT of the head before any treatment
+- E. Sit him upright, loosen tight clothing and look for and remove the trigger (check the urinary catheter for blockage and the bladder for distension, then the bowel); give a short-acting antihypertensive only if SBP stays ≥ 150 mmHg
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** This is autonomic dysreflexia (injury at or above about T6). A noxious stimulus below the lesion – most often a distended bladder or blocked catheter, then faecal impaction, pressure sores or tight clothing – triggers unopposed sympathetic reflexes, with reflex bradycardia. Sitting up lowers BP orthostatically, and removing the trigger usually ends the episode. If SBP stays ≥ 150 mmHg, a short-acting drug (e.g. nifedipine or nitrate) is given.
+
+**Why not the others:**
+- A – Drug treatment comes after positioning and removing the trigger.
+- B – Lying flat raises BP further.
+- C – The bradycardia is a reflex response to hypertension and resolves when BP falls.
+- D – Imaging delays treatment of a hypertensive emergency that can cause intracranial haemorrhage or seizures.
+
+**Ref:** Consortium for Spinal Cord Medicine. *Evaluation and management of autonomic dysreflexia and other autonomic dysfunctions: clinical practice guideline.* Paralyzed Veterans of America; 2020.
+
+Review: [W17/D1](#W17-D1)
+
+</details>
+
+**44.** A 31-year-old woman on the combined oral contraceptive pill has headache, seizures and a left parietal haemorrhagic venous infarct due to superior sagittal sinus thrombosis. Regarding cerebral venous thrombosis (CVT):
+
+- A. Anticoagulation with heparin (preferably LMWH) is indicated even though there is a haemorrhagic infarct. — T / F
+- B. After the acute phase, a DOAC such as dabigatran is an acceptable alternative to warfarin. — T / F
+- C. In vaccine-induced immune thrombotic thrombocytopenia (VITT) with CVT, heparin and platelet transfusions should be avoided and IVIG given. — T / F
+- D. Endovascular thrombectomy is first-line treatment for every patient with CVT and impaired consciousness. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Haemorrhage in CVT results from venous congestion; anticoagulation stops thrombus growth and is recommended despite it.
+- B (True) – RE-SPECT CVT found dabigatran comparable to warfarin in efficacy and bleeding; DOACs are increasingly used.
+- C (True) – VITT is an anti-PF4 antibody syndrome like HIT: non-heparin anticoagulation (argatroban, fondaparinux, DOAC) plus IVIG.
+- D (False) – In TO-ACT endovascular treatment did not improve outcome; it is reserved for deterioration despite anticoagulation in experienced centres. Decompressive craniectomy is used for impending herniation.
+
+**Ref:** Ferro JM, et al. ESO guideline on CVT. *Eur J Neurol* 2017;24:1203–1213; Ferro JM, et al. RE-SPECT CVT. *JAMA Neurol* 2019;76:1457–1465; Coutinho JM, et al. TO-ACT. *JAMA Neurol* 2020;77:966–973.
+
+Review: [W17/D5](#W17-D5)
+
+</details>
+
+**45.** A 52-year-old woman with alcohol use disorder and malnutrition presented with vomiting and serum Na⁺ 106 mmol/L. After saline, she developed a large water diuresis and her Na⁺ reached 125 mmol/L at 24 h. She improved at first, but on day 5 she develops dysarthria, dysphagia, quadriparesis and emotional lability with preserved consciousness. What is the most likely diagnosis?
+
+- A. Osmotic demyelination syndrome due to overly rapid correction
+- B. Wernicke encephalopathy
+- C. Relapse of hyponatraemic encephalopathy
+- D. Guillain–Barré syndrome
+- E. Delirium tremens
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Na⁺ rose by 19 mmol/L in 24 h – far above the limit of 10 mmol/L (8 mmol/L in high-risk patients: alcohol use, malnutrition, hypokalaemia, liver disease, Na⁺ ≤ 105). The biphasic course with pseudobulbar palsy and quadriparesis 2–6 days later is typical of osmotic demyelination. MRI changes may lag by up to 2 weeks. Prevention: monitor Na⁺ often; if correction is too fast, give free water ± desmopressin to bring Na⁺ down again.
+
+**Why not the others:**
+- B – Wernicke causes confusion, ophthalmoplegia and ataxia, not pseudobulbar palsy with quadriparesis (thiamine is still indicated in this patient).
+- C – Na⁺ is now higher, not lower.
+- D – GBS causes ascending areflexic weakness without dysarthria from a pontine lesion and without emotional lability.
+- E – Delirium tremens occurs 48–96 h after the last drink with agitation and autonomic hyperactivity.
+
+**Ref:** Spasovski G, et al. European clinical practice guideline on hyponatraemia. *Intensive Care Med* 2014;40:320–331; Verbalis JG, et al. *Am J Med* 2013;126 Suppl 1:S1–S42.
+
+Review: [W06/D1](#W06-D1), [W17/D3](#W17-D3)
+
+</details>
+
+**46.** A 63-year-old woman arrives 2 hours after onset of a left MCA syndrome (NIHSS 16); CT angiography shows an M1 occlusion. Regarding acute ischaemic stroke management:
+
+- A. Blood pressure must be below 185/110 mmHg before IV thrombolysis. — T / F
+- B. Tenecteplase is given as a single bolus of 0.25 mg/kg (maximum 25 mg). — T / F
+- C. After successful thrombectomy, an intensive systolic target below 120 mmHg improves functional outcome. — T / F
+- D. Decompressive hemicraniectomy for malignant MCA infarction does not reduce mortality in patients older than 60 years. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Then < 180/105 mmHg for 24 h after thrombolysis.
+- B (True) – Tenecteplase 0.25 mg/kg is non-inferior to alteplase and is easier to give.
+- C (False) – ENCHANTED2/MT and OPTIMAL-BP found worse functional outcome with intensive lowering after thrombectomy.
+- D (False) – DESTINY II (age > 60) showed lower mortality and more survival without severe disability than conservative care, but most survivors had moderate-to-severe disability (mRS 4).
+
+**Ref:** Berge E, et al. ESO thrombolysis guideline. *Eur Stroke J* 2021;6:I–LXII; Yang P, et al. ENCHANTED2/MT. *Lancet* 2022;400:1585–1596; Jüttler E, et al. DESTINY II. *N Engl J Med* 2014;370:1091–1100.
+
+Review: [W15/D4](#W15-D4)
+
+</details>
+
+**47.** A 45-year-old man with polytrauma, including a moderate traumatic brain injury, is ventilated in the ICU. Ketamine is being considered for induction at a planned re-intubation and later as part of analgosedation. Regarding ketamine:
+
+- A. It is an NMDA-receptor antagonist that largely preserves respiratory drive and airway reflexes at analgesic doses. — T / F
+- B. In the 2025 RSI trial (ketamine vs etomidate for emergency intubation of critically ill adults), cardiovascular collapse was more frequent with ketamine. — T / F
+- C. It is contraindicated in TBI because it raises intracranial pressure in ventilated patients. — T / F
+- D. In the 2025 RSI trial, ketamine reduced 28-day mortality compared with etomidate. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – F, D – F.**
+
+- A (True) – Ketamine gives dissociative anaesthesia and analgesia with sympathomimetic effects; subanaesthetic doses are opioid-sparing.
+- B (True) – 22.1 vs 17.0 %, especially in sepsis and high APACHE II. In patients with depleted catecholamines its direct negative inotropic effect can be unmasked.
+- C (False) – In ventilated patients with controlled PaCO₂, ketamine does not raise ICP meaningfully and maintains MAP and CPP; it is acceptable in brain injury.
+- D (False) – 28-day in-hospital mortality was 28.1 vs 29.1 % (no difference); neither drug is clearly superior.
+
+**Ref:** Casey JD, et al. RSI. *N Engl J Med* 2025 (doi:10.1056/NEJMoa2511420); Zeiler FA, et al. *Neurocrit Care* 2014;21:163–173.
+
+Review: [W28/D2](#W28-D2), [W12/D3](#W12-D3)
+
+</details>
+
+**48.** A 36-year-old man who injects heroin subcutaneously ("skin popping") has had diplopia, ptosis and dysphagia for 2 days, followed by descending symmetrical weakness of the arms. He is afebrile and alert, with no sensory loss, dilated poorly reactive pupils and a dry mouth. His forced vital capacity has fallen to 18 mL/kg; CSF is normal. Apart from airway protection and ventilation, what is the most important specific treatment?
+
+- A. IVIG 2 g/kg
+- B. Plasma exchange
+- C. Pyridostigmine
+- D. Botulinum antitoxin as early as possible, with wound debridement and an antibiotic such as penicillin (avoid aminoglycosides)
+- E. High-dose methylprednisolone
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Descending paralysis starting in the cranial nerves, with dilated pupils, autonomic signs, normal sensation and normal CSF, in a person who injects drugs = wound botulism. Antitoxin neutralises circulating toxin and halts progression but does not reverse paralysis that is already established, so it must be given early, on clinical suspicion. Recovery takes weeks to months.
+
+**Why not the others:**
+- A, B – These treat GBS and myasthenia; the toxin acts presynaptically and is not removed in useful amounts.
+- C – Anticholinesterases are not effective.
+- E – Steroids have no role.
+
+**EDIC trap:** Aminoglycosides (and magnesium) can worsen neuromuscular blockade in botulism and myasthenia.
+
+**Ref:** Rao AK, et al. CDC clinical guidelines for botulism. *MMWR Recomm Rep* 2021;70(2):1–30.
+
+Review: [W16/D3](#W16-D3)
+
+</details>
+
+**49.** A 61-year-old man had a respiratory arrest from severe asthma, with return of spontaneous circulation after 9 minutes. On day 6 he is awake, follows commands and has been extubated. Whenever he reaches for a cup, his arms show irregular jerking movements that stop at rest. EEG shows a continuous, reactive background. His family asks whether this is a bad sign. What is the most appropriate response?
+
+- A. This is status myoclonus and predicts a poor outcome, so withdrawal of treatment should be discussed
+- B. Start phenytoin, the drug of choice for post-hypoxic myoclonus
+- C. This is probably Lance–Adams syndrome (chronic post-hypoxic action myoclonus), which is compatible with a good recovery; treat symptomatically (e.g. levetiracetam, valproate or clonazepam)
+- D. No statement can be made until NSE results are available
+- E. Sedate with propofol for 48 h to protect the brain
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Lance–Adams syndrome is action myoclonus in a patient who has regained consciousness, often after a respiratory (hypoxic) arrest. It is not a sign of poor outcome. In contrast, early (≤ 72 h) generalised status myoclonus in a comatose patient with a malignant EEG is one of the predictors of poor outcome.
+
+**Why not the others:**
+- A – He is awake; prognostication criteria for poor outcome apply to comatose patients.
+- B – Phenytoin is ineffective (and can worsen) myoclonus.
+- D – Clinical recovery already shows a good outcome; NSE adds nothing here.
+- E – Sedation is not needed and delays rehabilitation.
+
+**Ref:** Nolan JP, et al. ERC–ESICM 2025 post-resuscitation care. *Resuscitation* 2025;215 Suppl 1:110809; Gupta HV, Caviness JN. *Tremor Other Hyperkinet Mov* 2016;6:409.
+
+Review: [W17/D4](#W17-D4), [W09/D4](#W09-D4)
+
+</details>
+
+**50.** A 60-year-old woman is on day 3 after large-volume 0.9 % saline resuscitation for acute pancreatitis. Arterial gas: pH 7.33, PaCO₂ 4.4 kPa (33 mmHg), HCO₃⁻ 17 mmol/L, base excess −8 mmol/L. Na⁺ 141 mmol/L, Cl⁻ 119 mmol/L, albumin 20 g/L, lactate 2.0 mmol/L. Using the bedside Stewart approach, which interpretation is most accurate?
+
+- A. Pure lactic acidosis
+- B. A large unmeasured-anion acidosis (e.g. ketones) explains most of the base deficit
+- C. A metabolic alkalosis from hypoalbuminaemia is the only disorder
+- D. A primary respiratory acidosis with renal compensation
+- E. A hyperchloraemic acidosis (about −12 mmol/L) partly offset by a hypoalbuminaemic alkalosis (about +6 mmol/L) plus lactate (−2 mmol/L), with no significant unmeasured anions
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Bedside Stewart (Story): sodium–chloride effect = (Na⁺ − Cl⁻) − 34 = 22 − 34 = −12 mmol/L; albumin effect = 0.25 × (42 − 20) ≈ +5.5 (≈ +3 per 10 g/L below 40, i.e. about +6); lactate effect = −2. The sum (about −8) equals the measured base excess, so unmeasured anions are close to zero. Respiratory compensation is appropriate (Winter: 1.5 × 17 + 8 ≈ 33.5 mmHg).
+
+**Why not the others:**
+- A – Lactate explains only 2 of the 8 mmol/L.
+- B – The calculated components already account for the measured base excess.
+- C – Hypoalbuminaemia is present, but it is outweighed by the chloride effect.
+- D – PaCO₂ is low, not high.
+
+**EDIC trap:** Low albumin hides an acidosis – a "nearly normal" base excess can contain two large opposing disorders.
+
+**Ref:** Story DA, et al. *Br J Anaesth* 2004;92:54–60; Kellum JA. *Crit Care* 2000;4:6–14.
+
+Review: [W05/D2](#W05-D2), [W39/D5](#W39-D5)
+
+</details>
+
+**51.** A 59-year-old man on continuous venovenous haemodiafiltration (CVVHDF) with regional citrate anticoagulation has had rising vasopressor needs for 24 h. Regarding citrate in continuous kidney replacement therapy:
+
+- A. A total-to-ionised calcium ratio above 2.5 suggests citrate accumulation. — T / F
+- B. Citrate accumulation typically causes a metabolic alkalosis. — T / F
+- C. The target systemic ionised calcium is 0.25–0.35 mmol/L. — T / F
+- D. Regional citrate is contraindicated in any patient with liver dysfunction. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – Unmetabolised citrate binds calcium, so total calcium rises while ionised calcium falls.
+- B (False) – Accumulation (failure to metabolise citrate, e.g. in shock with high lactate or liver failure) causes a high-anion-gap **acidosis** with low ionised calcium. Metabolic alkalosis occurs when citrate is metabolised normally but the citrate load is too high relative to dialysate/replacement.
+- C (False) – 0.25–0.35 mmol/L is the **post-filter** ionised calcium target; the systemic target is about 1.0–1.2 mmol/L.
+- D (False) – Citrate can be used with caution and closer monitoring in liver dysfunction; severe liver failure with high lactate is a relative contraindication.
+
+**Ref:** Zarbock A, et al. RICH. *JAMA* 2020;324:1629–1639; Schneider AG, et al. *Crit Care* 2017;21:281.
+
+Review: [W18/D3](#W18-D3)
+
+</details>
+
+**52.** A 72-year-old woman on a furosemide infusion for fluid overload becomes oliguric, with creatinine rising from 90 to 190 µmol/L. Plasma: creatinine 190 µmol/L, urea 24 mmol/L. Urine: creatinine 9,500 µmol/L, urea 190 mmol/L, Na⁺ 60 mmol/L. Which interpretation is most appropriate?
+
+- A. A urine Na⁺ of 60 mmol/L proves acute tubular necrosis
+- B. The fractional excretion of urea (FEurea) is about 16 % (< 35 %), which suggests a pre-renal (haemodynamic) mechanism despite the diuretic
+- C. FEurea is about 50 %, which suggests acute tubular necrosis
+- D. FEurea cannot be interpreted in patients on loop diuretics
+- E. A urine-to-plasma creatinine ratio of 50 indicates intrinsic renal injury
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** FEurea = (U-urea / P-urea) ÷ (U-creat / P-creat) × 100 = (190 / 24) ÷ (9,500 / 190) × 100 = 7.9 ÷ 50 × 100 ≈ 16 %. A value < 35 % suggests a pre-renal state. Unlike FENa, FEurea is relatively unaffected by loop diuretics, because urea is reabsorbed mainly in the proximal tubule.
+
+**Why not the others:**
+- A – Loop diuretics raise urinary sodium; urine Na⁺ (and FENa) cannot be interpreted here.
+- C – This is a calculation error.
+- D – This is the situation in which FEurea is most useful.
+- E – A high urine-to-plasma creatinine ratio (> 40) favours a pre-renal state, not intrinsic injury.
+
+**EDIC trap:** These indices only support a pattern; sepsis-associated AKI can show "pre-renal" indices despite tubular injury.
+
+**Ref:** Carvounis CP, et al. *Kidney Int* 2002;62:2223–2229; Kellum JA, et al. *Nat Rev Dis Primers* 2021;7:52.
+
+Review: [W18/D1](#W18-D1)
+
+</details>
+
+**53.** A 64-year-old man has a new ileostomy with an output of 2.5 L/day. Arterial gas: pH 7.29, PaCO₂ 4.0 kPa (30 mmHg), HCO₃⁻ 14 mmol/L. Plasma: Na⁺ 138, K⁺ 3.1, Cl⁻ 114 mmol/L, albumin 38 g/L. Urine: Na⁺ 30, K⁺ 25, Cl⁻ 95 mmol/L. Which interpretation is most accurate?
+
+- A. A normal-anion-gap acidosis from gastrointestinal bicarbonate loss: the negative urine anion gap shows appropriate renal ammonium excretion, and respiratory compensation is adequate
+- B. Distal (type 1) renal tubular acidosis, because the urine anion gap is negative
+- C. A high-anion-gap acidosis from lactate
+- D. A combined metabolic and respiratory acidosis
+- E. Proximal (type 2) renal tubular acidosis from drug toxicity
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Anion gap = 138 − (114 + 14) = 10 mmol/L (normal, albumin normal). Urine anion gap = Na⁺ + K⁺ − Cl⁻ = 30 + 25 − 95 = −40 mmol/L. A negative urine anion gap means plenty of unmeasured urinary cation (ammonium), i.e. the kidney is excreting acid appropriately, so the bicarbonate loss is extrarenal (diarrhoea, high-output stoma or fistula). Winter's formula predicts PaCO₂ = 1.5 × 14 + 8 ± 2 = 27–31 mmHg; 30 mmHg is appropriate.
+
+**Why not the others:**
+- B – Distal RTA has a **positive** urine anion gap (low ammonium excretion) and an inappropriately high urine pH.
+- C – The anion gap is normal.
+- D – PaCO₂ is within the expected range for compensation.
+- E – Proximal RTA is a renal cause; the negative urine anion gap and the stoma losses point to the gut.
+
+**EDIC trap:** The urine anion gap is unreliable when other unmeasured anions are excreted (ketones, hippurate after toluene, β-lactams) and in severe volume depletion with very low urine Na⁺.
+
+**Ref:** Kraut JA, Madias NE. *Nat Rev Nephrol* 2010;6:274–285; Berend K, et al. *N Engl J Med* 2014;371:1434–1445.
+
+Review: [W05/D1](#W05-D1), [W05/D2](#W05-D2)
+
+</details>
+
+**54.** Regarding KDIGO staging of acute kidney injury (still based on KDIGO 2012 until the 2026 update is final):
+
+- A. A rise in creatinine from 80 to 110 µmol/L within 48 h meets the definition of AKI. — T / F
+- B. Urine output < 0.5 mL/kg/h for 12 h defines stage 3. — T / F
+- C. A creatinine of 1.6 times baseline within 7 days defines stage 2. — T / F
+- D. When creatinine and urine output give different stages, the less severe stage is used. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – A rise of ≥ 26.5 µmol/L (0.3 mg/dL) within 48 h is AKI (stage 1).
+- B (False) – < 0.5 mL/kg/h for ≥ 12 h is stage 2. Stage 3 is < 0.3 mL/kg/h for ≥ 24 h or anuria for ≥ 12 h.
+- C (False) – 1.5–1.9 times baseline is stage 1; stage 2 is 2.0–2.9 times.
+- D (False) – The patient is staged by the criterion that gives the **highest** stage.
+
+**Ref:** KDIGO Clinical Practice Guideline for Acute Kidney Injury. *Kidney Int Suppl* 2012;2:1–138.
+
+Review: [W18/D1](#W18-D1), [W37/D3](#W37-D3)
+
+</details>
+
+**55.** A 27-year-old man is admitted after 12 hours trapped under rubble. CK is 92,000 U/L, K⁺ 5.4 mmol/L with a normal ECG, total calcium 1.72 mmol/L, ionised calcium 0.86 mmol/L, phosphate 2.4 mmol/L and creatinine 160 µmol/L. He has no tetany or seizures. What is the most appropriate approach to his calcium?
+
+- A. 10 mL 10 % calcium chloride now, then an infusion to normalise ionised calcium
+- B. IV calcium regardless of the ECG, to prevent arrhythmias
+- C. Sodium bicarbonate to correct the hypocalcaemia
+- D. Do not treat asymptomatic hypocalcaemia (it increases calcium deposition in damaged muscle and later rebound hypercalcaemia); give calcium only for hyperkalaemia with ECG changes, tetany or seizures, and continue isotonic crystalloid
+- E. Oral calcium carbonate
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Early hypocalcaemia in rhabdomyolysis comes from calcium phosphate deposition in injured muscle. Giving calcium adds to the deposits and contributes to hypercalcaemia during recovery (seen in about 20–30 %, especially with AKI). Treatment focuses on early isotonic fluids, hyperkalaemia and compartment syndrome.
+
+**Why not the others:**
+- A, B – Calcium is indicated only for ECG changes of hyperkalaemia or symptomatic hypocalcaemia.
+- C – Bicarbonate lowers ionised calcium further and is of unproven benefit in rhabdomyolysis.
+- E – Oral calcium is not needed for asymptomatic hypocalcaemia.
+
+**Ref:** Bosch X, et al. *N Engl J Med* 2009;361:62–72.
+
+Review: [W18/D4](#W18-D4), [W23/D5](#W23-D5)
+
+</details>
+
+**56.** A 48-year-old woman with Addison's disease, normally on hydrocortisone 10/5/5 mg and fludrocortisone 100 µg daily, needs an emergency laparotomy for perforated diverticulitis. She is hypotensive after induction and needs noradrenaline. Regarding her steroid management:
+
+- A. Hydrocortisone 100 mg IV at induction, followed by 200 mg/24 h (infusion or divided boluses), is appropriate for major surgery and critical illness. — T / F
+- B. Fludrocortisone must be continued at double dose while she receives hydrocortisone 200 mg/24 h. — T / F
+- C. Hyponatraemia with hyperkalaemia, if present, is typical of primary rather than secondary adrenal insufficiency. — T / F
+- D. Dexamethasone would be preferable because it also provides mineralocorticoid cover. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – T, D – F.**
+
+- A (True) – Stress dosing continues while she is critically ill and is then tapered to her usual dose over a few days once she is recovering and eating.
+- B (False) – Hydrocortisone ≥ 50 mg/day provides enough mineralocorticoid activity; fludrocortisone is restarted when the dose is tapered below this.
+- C (True) – Primary disease destroys the zona glomerulosa (aldosterone deficiency); in pituitary (secondary) insufficiency aldosterone is preserved.
+- D (False) – Dexamethasone has no mineralocorticoid activity and is not a substitute in a patient with known Addison's disease.
+
+**Ref:** Woodcock T, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency. *Anaesthesia* 2020;75:654–663; Bornstein SR, et al. *J Clin Endocrinol Metab* 2016;101:364–389.
+
+Review: [W19/D4](#W19-D4)
+
+</details>
+
+**57.** A 54-year-old man with alcohol-related cirrhosis (Child–Pugh B) is referred for hypoxaemia. SpO₂ is 84 % sitting and 92 % lying flat; PaO₂ is 7.2 kPa on air with a wide alveolar–arterial gradient. CT of the chest is normal, with no effusion. Contrast (agitated saline) echocardiography shows microbubbles in the left atrium after four cardiac cycles. What is the most likely diagnosis and its definitive treatment?
+
+- A. Portopulmonary hypertension – sildenafil
+- B. Hepatic hydrothorax – chest drain
+- C. Patent foramen ovale – percutaneous closure
+- D. ARDS – prone positioning
+- E. Hepatopulmonary syndrome – liver transplantation (with supplemental oxygen meanwhile)
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Hepatopulmonary syndrome = liver disease + arterial hypoxaemia + intrapulmonary vascular dilatation. Platypnoea–orthodeoxia (worse when upright) reflects basal shunting. Bubbles that reach the left heart after ≥ 3 cardiac cycles indicate an intrapulmonary shunt. Liver transplantation is the only effective treatment, and severe HPS gives transplant priority in many systems.
+
+**Why not the others:**
+- A – Portopulmonary hypertension causes pulmonary hypertension on echo, not late-appearing bubbles.
+- B – No effusion is present.
+- C – An intracardiac shunt shows bubbles in the left heart within 3 cycles.
+- D – CT is normal.
+
+**Ref:** Krowka MJ, et al. ILTS guidelines on hepatopulmonary syndrome and portopulmonary hypertension. *Transplantation* 2016;100:1440–1452; Rodríguez-Roisin R, Krowka MJ. *N Engl J Med* 2008;358:2378–2387.
+
+Review: [W20/D4](#W20-D4)
+
+</details>
+
+**58.** A 57-year-old woman with decompensated cirrhosis and tense ascites is admitted to the ICU with spontaneous bacterial peritonitis and rising creatinine. Regarding albumin and vasoconstrictors in cirrhosis:
+
+- A. In spontaneous bacterial peritonitis, albumin 1.5 g/kg on day 1 and 1 g/kg on day 3, with antibiotics, reduces renal failure and mortality. — T / F
+- B. After large-volume paracentesis (> 5 L), about 6–8 g of albumin per litre removed is recommended. — T / F
+- C. Hepatorenal syndrome–AKI is treated with terlipressin plus albumin. — T / F
+- D. In the CONFIRM trial, terlipressin was associated with more respiratory failure than placebo. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – T.**
+
+- A (True) – Sort et al. (*NEJM* 1999): renal impairment 10 vs 33 %, hospital mortality 10 vs 29 %.
+- B (True) – Albumin prevents post-paracentesis circulatory dysfunction (EASL 2018: 8 g/L).
+- C (True) – Terlipressin (bolus or infusion) with albumin is first-line; noradrenaline is an alternative in the ICU.
+- D (True) – Respiratory failure was about 14 vs 5 %; avoid terlipressin in volume overload or hypoxaemia (SpO₂ < 90 %) and in ACLF grade 3 with high creatinine.
+
+**EDIC trap:** Albumin is for SBP, large-volume paracentesis and HRS; giving albumin simply to raise a low serum albumin did not help (ATTIRE).
+
+**Ref:** Sort P, et al. *N Engl J Med* 1999;341:403–409; Wong F, et al. CONFIRM. *N Engl J Med* 2021;384:818–828; EASL. *J Hepatol* 2018;69:406–460.
+
+Review: [W20/D4](#W20-D4)
+
+</details>
+
+**59.** A 49-year-old man is on day 16 of severe necrotising pancreatitis. He develops new fever and a rising CRP; CT shows a heterogeneous 12-cm collection in the lesser sac with gas bubbles, partly encapsulated. He is stable on low-dose noradrenaline. What is the most appropriate management?
+
+- A. Immediate open necrosectomy
+- B. No antibiotics until the necrosis is proven to be infected by culture
+- C. Start an antibiotic that penetrates necrosis (e.g. a carbapenem), delay intervention until the collection is walled off (about 4 weeks) if he remains stable, and then use a step-up approach starting with percutaneous or endoscopic transluminal drainage
+- D. ERCP with sphincterotomy
+- E. Stop enteral feeding and start total parenteral nutrition
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Gas in necrosis indicates infection. Antibiotics are started, and intervention is postponed until walled-off necrosis forms because early surgery has high mortality. The step-up approach (PANTER) reduced major complications and death (40 vs 69 %) compared with open necrosectomy. In POINTER, immediate drainage was not better than postponed drainage.
+
+**Why not the others:**
+- A – Early open necrosectomy carries the highest mortality.
+- B – Gas in the collection is enough to diagnose infection; fine-needle aspiration is rarely needed.
+- D – ERCP is for cholangitis or persistent biliary obstruction, which are not described.
+- E – Enteral nutrition is preferred and reduces infectious complications.
+
+**Ref:** van Santvoort HC, et al. PANTER. *N Engl J Med* 2010;362:1491–1502; Boxhoorn L, et al. POINTER. *N Engl J Med* 2021;385:1372–1381.
+
+Review: [W20/D2](#W20-D2)
+
+</details>
+
+**60.** A 71-year-old man with cardiogenic shock from an anterior STEMI had 3 hours of hypotension before revascularisation. On day 2, ALT is 4,850 U/L, AST 6,200 U/L, LDH 5,900 U/L, bilirubin 38 µmol/L and INR 2.1. By day 4, ALT has fallen to 1,600 U/L. He took no paracetamol and viral serology is negative. What is the most likely diagnosis and approach?
+
+- A. Hypoxic (ischaemic) hepatitis – optimise cardiac output and perfusion; transaminases are expected to fall quickly
+- B. Acute viral hepatitis – start antiviral therapy
+- C. Paracetamol toxicity – start N-acetylcysteine and refer for liver transplantation
+- D. Budd–Chiari syndrome – start anticoagulation
+- E. Amiodarone hepatotoxicity – stop all antiarrhythmics
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** Hypoxic hepatitis follows a period of low flow or hypoxaemia: transaminases rise very high (> 20 times the upper limit) within 1–3 days and fall by about 50 % within 72 h, with a very high LDH (ALT/LDH ratio < 1.5). It reflects the severity of the circulatory failure and is associated with high mortality, but the treatment is the underlying cardiac or circulatory problem, not liver-specific therapy.
+
+**Why not the others:**
+- B – Serology is negative, and the timing fits the shock.
+- C – No paracetamol exposure; this is not an indication for transplantation.
+- D – Budd–Chiari presents with ascites, hepatomegaly and pain, with a hepatic vein obstruction on Doppler.
+- E – Amiodarone can raise transaminases, but not to this degree with this rapid fall.
+
+**Ref:** Tapper EB, et al. *Am J Med* 2015;128:1314–1321; Henrion J. *Liver Int* 2012;32:1039–1052.
+
+Review: [W20/D3](#W20-D3)
+
+</details>
+
+**61.** A 19-year-old woman has seronegative (non-paracetamol) acute liver failure with grade 2 encephalopathy. A colleague is discussing transplant listing and medical therapy. Regarding acute liver failure:
+
+- A. In the King's College criteria for non-paracetamol ALF, an INR above 6.5 alone fulfils the criteria. — T / F
+- B. In the King's College criteria for paracetamol ALF, an arterial pH below 7.30 after fluid resuscitation alone fulfils the criteria. — T / F
+- C. IV N-acetylcysteine improved transplant-free survival in non-paracetamol ALF with early (grade I–II) encephalopathy. — T / F
+- D. Lactulose is recommended to lower ammonia in ALF. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – T, C – T, D – F.**
+
+- A (True) – Or any 3 of 5: age < 10 or > 40 y, unfavourable aetiology (seronegative, drug reaction), jaundice > 7 days before encephalopathy, INR > 3.5, bilirubin > 300 µmol/L.
+- B (True) – Or INR > 6.5 plus creatinine > 300 µmol/L plus grade III–IV encephalopathy; the lactate modification (> 3.0 mmol/L after fluids) improves sensitivity. The criteria are specific but not very sensitive.
+- C (True) – Lee et al. (*Gastroenterology* 2009): benefit confined to early-grade encephalopathy, which is why NAC is widely given in non-paracetamol ALF.
+- D (False) – Lactulose has no proven benefit in ALF and can cause bowel distension that hinders transplant surgery; ammonia is lowered with CRRT.
+
+**Ref:** EASL Clinical Practice Guidelines on acute liver failure. *J Hepatol* 2017;66:1047–1081; Lee WM, et al. *Gastroenterology* 2009;137:856–864; O'Grady JG, et al. *Gastroenterology* 1989;97:439–445.
+
+Review: [W20/D3](#W20-D3)
+
+</details>
+
+**62.** A 58-year-old man with severe acute pancreatitis on day 3 has an intra-abdominal pressure of 22 mmHg, MAP 70 mmHg and oliguria. All of the following are appropriate first-line measures to reduce intra-abdominal pressure EXCEPT:
+
+- A. Nasogastric and rectal decompression
+- B. Raising the head of the bed to 45° to reduce intra-abdominal pressure
+- C. Optimising analgesia and sedation, and a brief trial of neuromuscular blockade
+- D. Avoiding a positive fluid balance after initial resuscitation
+- E. Percutaneous catheter drainage of a large volume of free intraperitoneal fluid
+
+<details><summary>Answer</summary>
+
+**B.**
+
+**Why B:** Raising the head of the bed **increases** intra-abdominal pressure. The World Society of the Abdominal Compartment Syndrome suggests considering body position and avoiding head elevation above about 20–30° when intra-abdominal hypertension is severe. Here the abdominal perfusion pressure is 70 − 22 = 48 mmHg (target ≥ 60), and with new organ dysfunction this is abdominal compartment syndrome (IAP > 20 mmHg).
+
+**Why not the others:**
+- A – Evacuating intraluminal contents is first-tier.
+- C – Better abdominal wall compliance lowers IAP.
+- D – Fluid overload is a major driver of secondary intra-abdominal hypertension.
+- E – Percutaneous drainage of intraperitoneal fluid may avoid laparotomy.
+
+**Ref:** Kirkpatrick AW, et al. WSACS guidelines. *Intensive Care Med* 2013;39:1190–1206.
+
+Review: [W20/D5](#W20-D5)
+
+</details>
+
+**63.** A 58-year-old man ventilated for 4 days after an emergency laparotomy is on nasogastric feeding at 50 mL/h. His gastric residual volume was 180 mL over 6 h, bowel sounds are absent and he is on low-dose noradrenaline (0.08 µg/kg/min) with a lactate of 1.3 mmol/L. Regarding feeding intolerance:
+
+- A. When a prokinetic is needed, IV erythromycin is the first-line agent, for a short course (24–72 h). — T / F
+- B. Enteral feeding should be stopped whenever the gastric residual volume exceeds 150–200 mL. — T / F
+- C. Absent bowel sounds are a contraindication to continuing enteral nutrition. — T / F
+- D. Every ventilated patient on vasopressors must be fed post-pylorically. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – ESPEN/ESICM: erythromycin first, metoclopramide second or in combination; limit the duration because of tachyphylaxis and QT prolongation.
+- B (False) – Feeding is delayed only when GRV exceeds about 500 mL/6 h; lower volumes are normal.
+- C (False) – Bowel sounds correlate poorly with gut function; EN is continued unless there are signs of obstruction, ischaemia or uncontrolled shock.
+- D (False) – Post-pyloric feeding is for persistent gastric intolerance despite prokinetics or high aspiration risk. Low-dose EN is acceptable once shock is controlled (vasopressors stable or falling, lactate normal).
+
+**Ref:** Reintam Blaser A, et al. ESICM guidelines on early enteral nutrition. *Intensive Care Med* 2017;43:380–398; Singer P, et al. ESPEN ICU guideline. *Clin Nutr* 2023;42:1671–1689.
+
+Review: [W21/D1](#W21-D1), [W21/D5](#W21-D5)
+
+</details>
+
+**64.** A 45-year-old man with a recent Epstein–Barr virus infection has had fever of 40 °C for 10 days despite antibiotics. He has hepatosplenomegaly, Hb 72 g/L, platelets 22 × 10⁹/L, neutrophils 0.6 × 10⁹/L, ferritin 38,000 µg/L, triglycerides 5.1 mmol/L, fibrinogen 0.9 g/L and ALT 380 U/L. Cultures are negative. What is the most likely diagnosis and next step?
+
+- A. Sepsis with DIC – broaden antibiotics only
+- B. Thrombotic thrombocytopenic purpura – plasma exchange
+- C. Adult-onset Still's disease – NSAIDs
+- D. Secondary haemophagocytic lymphohistiocytosis (HLH) – calculate the HScore, perform a bone-marrow aspirate and soluble CD25, and start early treatment with haematology (dexamethasone ± etoposide, and treatment of the trigger)
+- E. Acute leukaemia – start induction chemotherapy
+
+<details><summary>Answer</summary>
+
+**D.**
+
+**Why D:** Persistent fever, organomegaly, cytopenias, very high ferritin, hypertriglyceridaemia and hypofibrinogenaemia after a viral trigger strongly suggest HLH – uncontrolled activation of macrophages and T cells. The HScore estimates its probability. Untreated, ICU mortality is very high, so treatment (corticosteroids, often etoposide; anakinra or IVIG in selected cases) should not wait for every criterion.
+
+**Why not the others:**
+- A – Sepsis is the main differential, but cultures are negative and the ferritin is extreme.
+- B – TTP causes schistocytes, low ADAMTS13 and usually a normal fibrinogen, without organomegaly.
+- C – Still's disease is a cause of a similar picture (macrophage activation syndrome) but does not explain the EBV trigger and needs exclusion of HLH first.
+- E – No blasts are described; marrow examination will look for both.
+
+**Ref:** La Rosée P, et al. *Blood* 2019;133:2465–2477; Fardet L, et al. *Arthritis Rheumatol* 2014;66:2613–2620.
+
+Review: [W22/D3](#W22-D3), [W25/D4](#W25-D4)
+
+</details>
+
+**65.** A 62-year-old ventilated after hepatic resection receives 2 units of plasma for bleeding. Ninety minutes after the second unit, his PaO₂/FiO₂ falls from 300 to 95 mmHg with new bilateral infiltrates, BP 78/45 mmHg, temperature 38.4 °C and CVP 6 mmHg. Echo shows normal LV function. Furosemide 40 mg IV has had no effect. What is the most likely diagnosis and management?
+
+- A. Transfusion-associated circulatory overload – more diuretic
+- B. Anaphylaxis – IM adrenaline
+- C. Acute haemolytic reaction – check ABO compatibility and give IV fluids
+- D. Transfusion-transmitted bacterial sepsis – broad-spectrum antibiotics only
+- E. Transfusion-related acute lung injury (TRALI) – stop the transfusion, give supportive care (lung-protective ventilation, vasopressors), avoid diuretics and report to the blood bank
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** TRALI = new hypoxaemia with bilateral infiltrates within 6 h of transfusion, without left atrial hypertension. Fever and hypotension are typical, and it does not respond to diuretics. Plasma-rich products from donors with anti-HLA or anti-HNA antibodies (often multiparous women) are the classic cause. Treatment is supportive; the blood service investigates the donors.
+
+**Why not the others:**
+- A – TACO causes hypertension, high filling pressures, raised BNP and responds to diuretics.
+- B – No urticaria, bronchospasm or angioedema is described.
+- C – Plasma rarely causes acute haemolysis, and the picture is pulmonary.
+- D – Bacterial contamination (mostly platelets) causes fever and shock but not acute bilateral infiltrates as the main feature; cultures of the product and patient are sent if suspected.
+
+**Ref:** Vlaar APJ, et al. *Transfusion* 2019;59:2465–2476; Semple JW, et al. *Blood* 2019;133:1840–1853.
+
+Review: [W22/D1](#W22-D1)
+
+</details>
+
+**66.** A 23-year-old man with newly diagnosed acute myeloid leukaemia has a white cell count of 210 × 10⁹/L, confusion, SpO₂ 88 % on air with bilateral infiltrates, Hb 6.8 g/dL, platelets 14 × 10⁹/L, K⁺ 6.8 mmol/L (ECG normal) and creatinine 140 µmol/L. All of the following are appropriate EXCEPT:
+
+- A. Transfusing red cells to Hb above 10 g/dL to improve oxygen delivery
+- B. Urgent cytoreduction (hydroxycarbamide or induction chemotherapy), with leukapheresis in selected cases
+- C. Tumour lysis prevention with hydration and rasburicase
+- D. Checking potassium on a whole-blood (blood-gas) sample to exclude pseudohyperkalaemia
+- E. Platelet transfusion to keep platelets above about 20–30 × 10⁹/L
+
+<details><summary>Answer</summary>
+
+**A.**
+
+**Why A:** In hyperleukocytosis with leukostasis, blood viscosity is high; red-cell transfusion increases it further and can worsen cerebral and pulmonary leukostasis. Red cells are given cautiously (lower targets, slowly) until the white count falls.
+
+**Why not the others:**
+- B – Rapid cytoreduction is the key treatment.
+- C – Very high risk of tumour lysis syndrome.
+- D – Cell lysis in the test tube (and very high WBC) can cause spurious hyperkalaemia; arterial PaO₂ can also be falsely low because leukocytes consume oxygen in the sample.
+- E – Platelets add little viscosity and reduce the risk of intracranial haemorrhage.
+
+**Ref:** Ganzel C, et al. *Blood Rev* 2012;26:117–122; Röllig C, Ehninger G. *Blood* 2015;125:3246–3252.
+
+Review: [W25/D4](#W25-D4), [W25/D5](#W25-D5)
+
+</details>
+
+**67.** In a randomised trial of stress-ulcer prophylaxis in ventilated patients, clinically important upper GI bleeding occurred in 3.5 % of the placebo group and 1.0 % of the pantoprazole group, with no difference in mortality. How many patients need to be treated to prevent one bleed?
+
+- A. 4
+- B. 29
+- C. 40
+- D. 71
+- E. 100
+
+<details><summary>Answer</summary>
+
+**C.**
+
+**Why C:** Absolute risk reduction = 3.5 % − 1.0 % = 2.5 % = 0.025; NNT = 1 / 0.025 = 40. These are the results of REVISE (2024).
+
+**Why not the others:**
+- A – 1 / 0.25 – confuses 2.5 % with 25 %.
+- B – 1 / 0.035 – uses the control event rate instead of the difference.
+- D – 71 % is the **relative** risk reduction (2.5 / 3.5), not an NNT.
+- E – 1 / 0.01 – uses the intervention event rate.
+
+**EDIC trap:** A large relative reduction (71 %) can hide a modest absolute effect – always convert to ARR and NNT, and look at the outcomes that matter (mortality unchanged).
+
+**Ref:** Cook DJ, et al. REVISE. *N Engl J Med* 2024;391:9–20.
+
+Review: [W33/D3](#W33-D3), [W21/D3](#W21-D3)
+
+</details>
+
+**68.** A 66-year-old man with septic shock needs a central venous catheter for noradrenaline. The resident plans the insertion. Regarding central venous catheters:
+
+- A. Real-time ultrasound guidance reduces mechanical complications for the internal jugular route but has no role for the subclavian route. — T / F
+- B. Routine replacement of central venous catheters every 7 days reduces catheter-related bloodstream infection. — T / F
+- C. In CLEAN, povidone-iodine–alcohol skin antisepsis gave fewer catheter infections than chlorhexidine–alcohol. — T / F
+- D. In 3SITES, the femoral site had the lowest rate of catheter-related bloodstream infection. — T / F
+
+<details><summary>Answer</summary>
+
+**A – F, B – F, C – F, D – F.**
+
+- A (False) – Ultrasound guidance also reduces arterial puncture, haematoma and pneumothorax for subclavian/axillary access (e.g. Fragou, *Crit Care Med* 2011), and it is recommended for all sites.
+- B (False) – Scheduled replacement (over a guidewire or at a new site) does not reduce infection and adds mechanical risk; catheters are removed when no longer needed or when infection is suspected.
+- C (False) – The opposite: chlorhexidine–alcohol reduced catheter-related infections (HR about 0.2).
+- D (False) – The **subclavian** site had the fewest bloodstream infections and thromboses (with more pneumothoraces); femoral had the most.
+
+**Ref:** Parienti JJ, et al. 3SITES. *N Engl J Med* 2015;373:1220–1229; Mimoz O, et al. CLEAN. *Lancet* 2015;386:2069–2077; Fragou M, et al. *Crit Care Med* 2011;39:1607–1612; O'Grady NP, et al. CDC guidelines for intravascular catheter-related infections. *Clin Infect Dis* 2011;52:e162–e193.
+
+Review: [W29/D1](#W29-D1), [W03/D1](#W03-D1)
+
+</details>
+
+**69.** A 79-year-old woman with advanced dementia (Clinical Frailty Scale 8) is on day 21 of ventilation after aspiration pneumonia, with several failed weaning trials and new AKI that would need kidney replacement therapy. The team considers further escalation potentially inappropriate. Her son insists that "everything must be done". What is the most appropriate next step?
+
+- A. Withdraw ventilation tomorrow, because the medical decision is final
+- B. Do whatever the son asks to avoid conflict
+- C. Apply to the court immediately
+- D. Start KRT and promise long-term ventilation
+- E. Hold a structured family meeting to explore the patient's own values and wishes, offer a second medical opinion and an ethics consultation, consider a time-limited trial with explicit goals, and involve palliative care while current treatment continues during the process
+
+<details><summary>Answer</summary>
+
+**E.**
+
+**Why E:** Most conflicts arise from communication failures. Consensus policies (ATS/AACN/ACCP/ESICM/SCCM 2015; ESICM 2024) recommend a stepwise process: repeated communication focused on what the patient would have wanted, second opinion, ethics consultation, time-limited trials and, if conflict persists, a fair institutional process. Courts are a last resort.
+
+**Why not the others:**
+- A – A unilateral decision without a fair process damages trust; treatment continues while the process runs (except for strictly futile interventions).
+- B – Clinicians are not obliged to give treatment that is potentially inappropriate; the son is a surrogate who should represent the patient's values, not his own.
+- C – Legal action is the last step, after institutional processes.
+- D – Promising long-term ventilation ignores the prognosis and the patient's likely wishes.
+
+**Ref:** Bosslet GT, et al. *Am J Respir Crit Care Med* 2015;191:1318–1330; Kesecioglu J, et al. ESICM guidelines on end of life and palliative care. *Intensive Care Med* 2024;50:1740–1766.
+
+Review: [W31/D1](#W31-D1), [W31/D2](#W31-D2)
+
+</details>
+
+**70.** A 30-year-old man with a pelvic fracture and a splenic laceration arrives 75 minutes after injury with BP 76/40 mmHg, HR 138/min and lactate 7 mmol/L. He has no head injury. Regarding damage-control resuscitation:
+
+- A. Tranexamic acid should be given now, as he is within 3 hours of injury. — T / F
+- B. Permissive hypotension would be equally appropriate if he also had a severe traumatic brain injury. — T / F
+- C. In PROPPR, a 1:1:1 ratio of plasma, platelets and red cells significantly reduced 24-hour and 30-day all-cause mortality. — T / F
+- D. At least 2 L of crystalloid should be given before blood products. — T / F
+
+<details><summary>Answer</summary>
+
+**A – T, B – F, C – F, D – F.**
+
+- A (True) – CRASH-2: 1 g over 10 min, then 1 g over 8 h; benefit is greatest when given early and there is harm after 3 h.
+- B (False) – In TBI, hypotension doubles mortality, so a higher MAP (≥ 80 mmHg) is targeted.
+- C (False) – PROPPR found no significant difference in 24-h or 30-day mortality; fewer patients died from exsanguination at 24 h and more achieved haemostasis with 1:1:1.
+- D (False) – Crystalloid is minimised (dilutional coagulopathy, acidosis, hypothermia); blood products are given early.
+
+**Ref:** Rossaint R, et al. European guideline on management of major bleeding and coagulopathy following trauma, 6th edition. *Crit Care* 2023;27:80; CRASH-2. *Lancet* 2010;376:23–32; Holcomb JB, et al. PROPPR. *JAMA* 2015;313:471–482.
+
+Review: [W23/D1](#W23-D1), [W23/D2](#W23-D2)
+
+</details>
