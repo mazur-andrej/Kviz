@@ -4386,7 +4386,7 @@ Review: [W12/D2](#W12-D2)
 
 - A (False) – Aspiration pneumonia is treated as standard CAP; anaerobic cover is added only for lung abscess or empyema.
 - B (True) – During influenza season, oseltamivir can be started empirically when PCR is unavailable.
-- C (True) – ERS/ESICM 2023 suggests adding a macrolide, rather than a fluoroquinolone, to a β-lactam (conditional, low certainty).
+- C (True) – ERS/ESICM 2023 suggests adding a macrolide, rather than a fluoroquinolone, to a β-lactam (conditional, very low certainty).
 - D (False) – Procalcitonin helps to shorten antibiotic duration, not to decide whether to start antibiotics.
 
 **Ref:** Martin-Loeches I, et al. ERS/ESICM/ESCMID/ALAT. *Intensive Care Med* 2023;49:615–632; Metlay JP, et al. *Am J Respir Crit Care Med* 2019;200:e45–e67.
@@ -6703,7 +6703,7 @@ Review: [W18/D1](#W18-D1)
 - C (True) – PrevAKI: AKI 55.1 vs 71.7 % (ARR 16.6 %). The bundle avoids nephrotoxins, stops ACE inhibitors/ARBs for 48 h, optimises volume and perfusion and avoids hyperglycaemia.
 - D (False) – BICARICU-2 (n = 640): day-90 mortality 62.1 vs 61.7 %. The BICAR-ICU AKIN 2–3 subgroup signal was not confirmed.
 
-**Ref:** Meersch M, et al. PrevAKI. *Intensive Care Med* 2017;43:1551–1561; Ostermann M, et al. ADQI biomarkers. *JAMA Netw Open* 2020;3:e2019209; Jaber S, et al. BICARICU-2. *JAMA* 2025;334:2000–2010.
+**Ref:** Meersch M, et al. PrevAKI. *Intensive Care Med* 2017;43:1551–1561; Ostermann M, et al. ADQI biomarkers. *JAMA Netw Open* 2020;3:e2019209; Jung B, et al. BICARICU-2. *JAMA* 2025;334:2000–2010.
 
 Review: [W18/D1](#W18-D1)
 
