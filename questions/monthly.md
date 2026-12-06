@@ -11491,7 +11491,7 @@ Review: [W30/D1](#W30-D1)
 - D – "Cool first, transport second" applies when immersion is available; evaporative cooling is far slower (0.03–0.1 °C/min).
 - E – Ice packs are slower still and are a fallback.
 
-**Ref:** Lipman GS, et al. WMS heat illness 2024. *Wilderness Environ Med* 2024;35(1 Suppl):112S–127S; Epstein Y, Yanovich R. *N Engl J Med* 2019;380:2449–2459.
+**Ref:** Eifling KP, et al. WMS heat illness 2024. *Wilderness Environ Med* 2024;35(1 Suppl):112S–127S; Epstein Y, Yanovich R. *N Engl J Med* 2019;380:2449–2459.
 
 Review: [W30/D2](#W30-D2)
 
@@ -13316,7 +13316,7 @@ Review: [W34/D1](#W34-D1)
 
 - A (True) – 3.4 % vs 3.0 % (RR 1.1; 95 % CI 0.88–1.4), with no mortality difference; either fluid is acceptable.
 - B (False) – In 2026 there was insufficient evidence to choose: adrenaline suits low-output "cold" shock, noradrenaline vasodilated "warm" shock. Dopamine is no longer used (Ventura 2015).
-- C (True) – Based on FEAST (48-h mortality 10.6 % and 10.5 % with boluses vs 7.3 % without); the only high-certainty recommendation in the guideline.
+- C (True) – Based on FEAST (48-h mortality 10.6 % and 10.5 % with boluses vs 7.3 % without); one of only three recommendations in the guideline based on high or moderate certainty evidence.
 - D (True) – Conditional, moderate certainty; balanced crystalloids are weakly preferred to saline.
 
 **Ref:** Weiss SL, et al. *Pediatr Crit Care Med* 2026; Maitland K, et al. FEAST. *N Engl J Med* 2011;364:2483–2495; Balamuth F, et al. PRoMPT BOLUS. *N Engl J Med* 2026.
@@ -14802,7 +14802,7 @@ Review: [W23/D4](#W23-D4)
 - D – Diaphragm ultrasound is meant to be performed during spontaneous breathing (SBT or pressure support).
 - E – Weaning-induced pulmonary oedema is diagnosed with echo (rising E/e′), BNP or EVLW changes, not with diaphragm ultrasound.
 
-**Ref:** DiNino E, et al. *Thorax* 2014;69:423–427; Dres M, et al. *Am J Respir Crit Care Med* 2017;195:57–66.
+**Ref:** DiNino E, et al. *Thorax* 2014;69:431–435; Dres M, et al. *Am J Respir Crit Care Med* 2017;195:57–66.
 
 Review: [W11/D4](#W11-D4), [W17/D2](#W17-D2)
 
