@@ -1041,7 +1041,7 @@ Review: [W03/D4](#W03-D4)
 
 - A (True) – SOD is oropharyngeal paste (e.g. colistin, tobramycin, amphotericin B) with surveillance cultures; SDD adds a gastric suspension and a short IV antibiotic course.
 - B (False) – The SuDDICU ecological assessment did **not** confirm unit-level non-inferiority for resistant organisms.
-- C (False) – At patient level SuDDICU **reduced** bacteraemia (5.6 % vs 8.1 %) and resistant-organism cultures (20.9 % vs 32.5 %), although hospital mortality was not significantly lower.
+- C (False) – At patient level SuDDICU **reduced** bacteraemia (5.6 % vs 8.1 %) and resistant-organism cultures (23.1 % vs 34.6 %), although hospital mortality was not significantly lower.
 - D (False) – In the Hammond meta-analysis the mortality benefit was confined to regimens **with** an IV component (RR 0.84 vs 1.01).
 
 **Ref:** SuDDICU Investigators. *JAMA* 2022;328:1911–1921; Hammond NE, et al. *JAMA* 2022;328:1922–1934.
